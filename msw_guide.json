@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-29T06:30:05-05:00",
+  "fetched_at": "2026-11-29T06:35:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Thursday's Child",
     "time": null,
-    "remaining": "34 min left",
+    "remaining": "29 min left",
     "status": "now"
   },
   "upcoming": [
