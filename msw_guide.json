@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-11-29T07:55:06-05:00",
+  "fetched_at": "2026-11-29T08:00:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder, Plain and Simple",
+    "title": "Tainted Lady",
     "time": null,
-    "remaining": "3 min left",
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Tainted Lady",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Skinny According to Nick Cullhane",
       "time": null,
@@ -53,6 +47,12 @@
     },
     {
       "title": "Judge Not",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Terminal Connection",
       "time": null,
       "remaining": null,
       "status": "upcoming"
