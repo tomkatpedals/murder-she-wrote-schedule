@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-11-29T18:30:06-05:00",
+  "fetched_at": "2026-11-29T18:35:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "The List of Uri Lermentov",
+    "title": "Danse Diabolique",
     "time": null,
-    "remaining": "0 min left",
+    "remaining": "46 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Danse Diabolique",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Witch's Curse",
       "time": null,
@@ -53,6 +47,12 @@
     },
     {
       "title": "Programmed for Murder",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Day of the Dead",
       "time": null,
       "remaining": null,
       "status": "upcoming"
