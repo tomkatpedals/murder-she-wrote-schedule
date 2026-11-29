@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-28T23:25:06-05:00",
+  "fetched_at": "2026-11-28T23:30:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Family Doctor",
     "time": null,
-    "remaining": "29 min left",
+    "remaining": "24 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "Where Have You Gone, Billy Boy?",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Thursday's Child",
       "time": null,
       "remaining": null,
       "status": "upcoming"
