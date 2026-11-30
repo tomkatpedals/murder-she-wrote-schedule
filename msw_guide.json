@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-30T03:25:06-05:00",
+  "fetched_at": "2026-11-30T03:30:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Badge of Honor",
     "time": null,
-    "remaining": "44 min left",
+    "remaining": "39 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "Night of the Coyote",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Sugar and Spice, Malice and Vice",
       "time": null,
       "remaining": null,
       "status": "upcoming"
