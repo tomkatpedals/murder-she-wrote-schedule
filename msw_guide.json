@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-11-30T19:10:07-05:00",
+  "fetched_at": "2026-11-30T19:15:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Threshold of Fear",
+    "title": "The Big Kill",
     "time": null,
-    "remaining": "0 min left",
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Big Kill",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dead to Rights",
       "time": null,
