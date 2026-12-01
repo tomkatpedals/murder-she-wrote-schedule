@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-01T01:10:05-05:00",
+  "fetched_at": "2026-12-01T01:35:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death in Hong Kong",
+    "title": "For Whom the Ball Tolls",
     "time": null,
-    "remaining": "9 min left",
+    "remaining": "37 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "For Whom the Ball Tolls",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Legacy of Borbey House",
       "time": null,
@@ -53,6 +47,12 @@
     },
     {
       "title": "Murder at a Discount",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in White",
       "time": null,
       "remaining": null,
       "status": "upcoming"
