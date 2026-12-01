@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-01T02:25:05-05:00",
+  "fetched_at": "2026-12-01T02:30:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "The Legacy of Borbey House",
     "time": null,
-    "remaining": "39 min left",
+    "remaining": "34 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "Murder in White",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Northern Explosion",
       "time": null,
       "remaining": null,
       "status": "upcoming"
