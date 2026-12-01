@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-01T12:40:05-05:00",
+  "fetched_at": "2026-12-01T12:45:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Deadly Assets",
+    "title": "Murder on the Thirtieth Floor",
     "time": null,
-    "remaining": "4 min left",
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder on the Thirtieth Floor",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Time to Die",
       "time": null,
