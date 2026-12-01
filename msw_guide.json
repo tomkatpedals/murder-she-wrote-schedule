@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-01T07:25:05-05:00",
+  "fetched_at": "2026-12-01T07:30:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Love and Hate in Cabot Cove",
+    "title": "Murder at a Discount",
     "time": null,
-    "remaining": "3 min left",
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder at a Discount",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in White",
       "time": null,
@@ -53,6 +47,12 @@
     },
     {
       "title": "Time to Die",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Dying Game",
       "time": null,
       "remaining": null,
       "status": "upcoming"
