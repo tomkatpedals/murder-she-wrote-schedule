@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-02T08:00:05-05:00",
+  "fetched_at": "2026-12-02T08:05:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Twice Dead",
+    "title": "Film Flam",
     "time": null,
-    "remaining": "0 min left",
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Film Flam",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder a la Mode",
       "time": null,
@@ -53,6 +47,12 @@
     },
     {
       "title": "Home Care",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Nailed",
       "time": null,
       "remaining": null,
       "status": "upcoming"
