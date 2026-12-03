@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-03T17:55:06-05:00",
+  "fetched_at": "2026-12-03T18:05:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "We're Off to Kill the Wizard",
     "time": null,
-    "remaining": "17 min left",
+    "remaining": "7 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "Paint Me a Murder",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Tough Guys Don't Die",
       "time": null,
       "remaining": null,
       "status": "upcoming"
