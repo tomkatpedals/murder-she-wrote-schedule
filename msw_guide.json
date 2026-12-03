@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-03T13:25:05-05:00",
+  "fetched_at": "2026-12-03T13:30:06-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Birds of a Feather",
     "time": null,
-    "remaining": "16 min left",
+    "remaining": "11 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "Death Casts a Spell",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Capitol Offense",
       "time": null,
       "remaining": null,
       "status": "upcoming"
