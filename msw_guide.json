@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-04T03:19:38-05:00",
+  "fetched_at": "2026-12-04T03:24:38-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Murder Takes the Bus",
     "time": null,
-    "remaining": "51 min left",
+    "remaining": "46 min left",
     "status": "now"
   },
   "upcoming": [
