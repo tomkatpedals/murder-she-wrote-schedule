@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-04T18:29:42-05:00",
+  "fetched_at": "2026-12-04T18:34:41-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Trial by Error",
+    "title": "Keep the Home Fries Burning",
     "time": null,
-    "remaining": "4 min left",
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Keep the Home Fries Burning",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Powder Keg",
       "time": null,
