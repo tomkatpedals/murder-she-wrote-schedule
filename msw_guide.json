@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-04T05:14:38-05:00",
+  "fetched_at": "2026-12-04T05:19:38-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Murder at the Oasis",
     "time": null,
-    "remaining": "44 min left",
+    "remaining": "39 min left",
     "status": "now"
   },
   "upcoming": [
