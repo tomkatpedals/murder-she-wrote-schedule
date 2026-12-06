@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-06T14:54:44-05:00",
+  "fetched_at": "2026-12-06T14:59:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Benedict Arnold Slipped Here",
+    "title": "Just Another Fish Story",
     "time": null,
-    "remaining": "1 min left",
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Just Another Fish Story",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Showdown in Saskatchewan",
       "time": null,
