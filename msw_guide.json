@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-06T07:29:43-05:00",
+  "fetched_at": "2026-12-06T07:34:43-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Indian Giver",
     "time": null,
-    "remaining": "16 min left",
+    "remaining": "11 min left",
     "status": "now"
   },
   "upcoming": [
@@ -47,6 +47,12 @@
     },
     {
       "title": "A Very Good Year for Murder",
+      "time": null,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Benedict Arnold Slipped Here",
       "time": null,
       "remaining": null,
       "status": "upcoming"
