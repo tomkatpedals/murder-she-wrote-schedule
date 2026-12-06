@@ -1,20 +1,14 @@
 {
-  "fetched_at": "2026-12-06T01:29:43-05:00",
+  "fetched_at": "2026-12-06T01:34:43-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
-    "title": "Witness for the Defense",
+    "title": "Old Habits Die Hard",
     "time": null,
-    "remaining": "0 min left",
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Old Habits Die Hard",
-      "time": null,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Way to Dusty Death",
       "time": null,
