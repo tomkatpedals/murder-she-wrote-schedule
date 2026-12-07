@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-07T11:24:45-05:00",
+  "fetched_at": "2026-12-07T11:29:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "timezone": "America/New_York",
   "now": {
     "title": "Double Exposure",
     "time": null,
-    "remaining": "7 min left",
+    "remaining": "2 min left",
     "status": "now"
   },
   "upcoming": [
