@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-07T16:54:44-05:00",
+  "fetched_at": "2026-12-07T16:59:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Grand Old Lady",
-    "original_title": "The Grand Old Lady",
+    "title": "The Error of Her Ways",
+    "original_title": "The Error of Her Ways",
     "season": 6,
-    "episode": 3,
-    "time": "4:02 PM",
-    "start_at": "2026-12-07T16:02:00-05:00",
-    "end_at": "2026-12-07T16:56:00-05:00",
-    "start_ms": 1796677320000,
-    "end_ms": 1796680560000,
-    "remaining": "2 min left",
+    "episode": 4,
+    "time": "4:56 PM",
+    "start_at": "2026-12-07T16:56:00-05:00",
+    "end_at": "2026-12-07T17:50:00-05:00",
+    "start_ms": 1796680560000,
+    "end_ms": 1796683800000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Error of Her Ways",
-      "original_title": "The Error of Her Ways",
-      "season": 6,
-      "episode": 4,
-      "time": "4:56 PM",
-      "start_at": "2026-12-07T16:56:00-05:00",
-      "end_at": "2026-12-07T17:50:00-05:00",
-      "start_ms": 1796680560000,
-      "end_ms": 1796683800000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Jack and Bill",
       "original_title": "Jack and Bill",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T00:06:00-05:00",
       "start_ms": 1796703060000,
       "end_ms": 1796706360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Good-bye Charlie",
+      "original_title": "Good-bye Charlie",
+      "season": 6,
+      "episode": 12,
+      "time": "12:06 AM",
+      "start_at": "2026-12-08T00:06:00-05:00",
+      "end_at": "2026-12-08T00:59:00-05:00",
+      "start_ms": 1796706360000,
+      "end_ms": 1796709540000,
       "remaining": null,
       "status": "upcoming"
     }
