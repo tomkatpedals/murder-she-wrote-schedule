@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-07T15:04:44-05:00",
+  "fetched_at": "2026-12-07T15:09:44-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Appointment in Athens",
-    "original_title": "Appointment in Athens",
+    "title": "Seal of the Confessional",
+    "original_title": "Seal of the Confessional",
     "season": 6,
-    "episode": 1,
-    "time": "2:15 PM",
-    "start_at": "2026-12-07T14:15:00-05:00",
-    "end_at": "2026-12-07T15:08:00-05:00",
-    "start_ms": 1796670900000,
-    "end_ms": 1796674080000,
-    "remaining": "4 min left",
+    "episode": 2,
+    "time": "3:08 PM",
+    "start_at": "2026-12-07T15:08:00-05:00",
+    "end_at": "2026-12-07T16:02:00-05:00",
+    "start_ms": 1796674080000,
+    "end_ms": 1796677320000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Seal of the Confessional",
-      "original_title": "Seal of the Confessional",
-      "season": 6,
-      "episode": 2,
-      "time": "3:08 PM",
-      "start_at": "2026-12-07T15:08:00-05:00",
-      "end_at": "2026-12-07T16:02:00-05:00",
-      "start_ms": 1796674080000,
-      "end_ms": 1796677320000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Grand Old Lady",
       "original_title": "The Grand Old Lady",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-07T22:17:00-05:00",
       "start_ms": 1796696580000,
       "end_ms": 1796699820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Class Act",
+      "original_title": "Class Act",
+      "season": 6,
+      "episode": 10,
+      "time": "10:17 PM",
+      "start_at": "2026-12-07T22:17:00-05:00",
+      "end_at": "2026-12-07T23:11:00-05:00",
+      "start_ms": 1796699820000,
+      "end_ms": 1796703060000,
       "remaining": null,
       "status": "upcoming"
     }
