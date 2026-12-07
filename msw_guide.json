@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-07T15:59:45-05:00",
+  "fetched_at": "2026-12-07T16:04:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Seal of the Confessional",
-    "original_title": "Seal of the Confessional",
+    "title": "The Grand Old Lady",
+    "original_title": "The Grand Old Lady",
     "season": 6,
-    "episode": 2,
-    "time": "3:08 PM",
-    "start_at": "2026-12-07T15:08:00-05:00",
-    "end_at": "2026-12-07T16:02:00-05:00",
-    "start_ms": 1796674080000,
-    "end_ms": 1796677320000,
-    "remaining": "3 min left",
+    "episode": 3,
+    "time": "4:02 PM",
+    "start_at": "2026-12-07T16:02:00-05:00",
+    "end_at": "2026-12-07T16:56:00-05:00",
+    "start_ms": 1796677320000,
+    "end_ms": 1796680560000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Grand Old Lady",
-      "original_title": "The Grand Old Lady",
-      "season": 6,
-      "episode": 3,
-      "time": "4:02 PM",
-      "start_at": "2026-12-07T16:02:00-05:00",
-      "end_at": "2026-12-07T16:56:00-05:00",
-      "start_ms": 1796677320000,
-      "end_ms": 1796680560000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Error of Her Ways",
       "original_title": "The Error of Her Ways",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-07T23:11:00-05:00",
       "start_ms": 1796699820000,
       "end_ms": 1796703060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Town Father",
+      "original_title": "Town Father",
+      "season": 6,
+      "episode": 11,
+      "time": "11:11 PM",
+      "start_at": "2026-12-07T23:11:00-05:00",
+      "end_at": "2026-12-08T00:06:00-05:00",
+      "start_ms": 1796703060000,
+      "end_ms": 1796706360000,
       "remaining": null,
       "status": "upcoming"
     }
