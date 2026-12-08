@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-07T20:24:45-05:00",
+  "fetched_at": "2026-12-07T20:39:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Night of the Tarantula",
-    "original_title": "Night of the Tarantula",
+    "title": "When the Fat Lady Sings",
+    "original_title": "When the Fat Lady Sings",
     "season": 6,
-    "episode": 7,
-    "time": "7:37 PM",
-    "start_at": "2026-12-07T19:37:00-05:00",
-    "end_at": "2026-12-07T20:29:00-05:00",
-    "start_ms": 1796690220000,
-    "end_ms": 1796693340000,
-    "remaining": "5 min left",
+    "episode": 8,
+    "time": "8:29 PM",
+    "start_at": "2026-12-07T20:29:00-05:00",
+    "end_at": "2026-12-07T21:23:00-05:00",
+    "start_ms": 1796693340000,
+    "end_ms": 1796696580000,
+    "remaining": "44 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "When the Fat Lady Sings",
-      "original_title": "When the Fat Lady Sings",
-      "season": 6,
-      "episode": 8,
-      "time": "8:29 PM",
-      "start_at": "2026-12-07T20:29:00-05:00",
-      "end_at": "2026-12-07T21:23:00-05:00",
-      "start_ms": 1796693340000,
-      "end_ms": 1796696580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Test of Wills",
       "original_title": "Test of Wills",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T03:40:00-05:00",
       "start_ms": 1796715960000,
       "end_ms": 1796719200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Big Show of 1965",
+      "original_title": "The Big Show of 1965",
+      "season": 6,
+      "episode": 16,
+      "time": "3:40 AM",
+      "start_at": "2026-12-08T03:40:00-05:00",
+      "end_at": "2026-12-08T04:33:00-05:00",
+      "start_ms": 1796719200000,
+      "end_ms": 1796722380000,
       "remaining": null,
       "status": "upcoming"
     }
