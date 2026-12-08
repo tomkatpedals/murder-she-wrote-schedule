@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T00:54:45-05:00",
+  "fetched_at": "2026-12-08T00:59:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Good-bye Charlie",
-    "original_title": "Good-bye Charlie",
+    "title": "If the Shoe Fits",
+    "original_title": "If the Shoe Fits",
     "season": 6,
-    "episode": 12,
-    "time": "12:06 AM",
-    "start_at": "2026-12-08T00:06:00-05:00",
-    "end_at": "2026-12-08T00:59:00-05:00",
-    "start_ms": 1796706360000,
-    "end_ms": 1796709540000,
-    "remaining": "5 min left",
+    "episode": 13,
+    "time": "12:59 AM",
+    "start_at": "2026-12-08T00:59:00-05:00",
+    "end_at": "2026-12-08T01:53:00-05:00",
+    "start_ms": 1796709540000,
+    "end_ms": 1796712780000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "If the Shoe Fits",
-      "original_title": "If the Shoe Fits",
-      "season": 6,
-      "episode": 13,
-      "time": "12:59 AM",
-      "start_at": "2026-12-08T00:59:00-05:00",
-      "end_at": "2026-12-08T01:53:00-05:00",
-      "start_ms": 1796709540000,
-      "end_ms": 1796712780000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "How to Make a Killing Without Really Trying",
       "original_title": "How to Make a Killing Without Really Trying",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T08:10:00-05:00",
       "start_ms": 1796732100000,
       "end_ms": 1796735400000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Szechuan Dragon",
+      "original_title": "The Szechuan Dragon",
+      "season": 6,
+      "episode": 21,
+      "time": "8:10 AM",
+      "start_at": "2026-12-08T08:10:00-05:00",
+      "end_at": "2026-12-08T09:03:00-05:00",
+      "start_ms": 1796735400000,
+      "end_ms": 1796738580000,
       "remaining": null,
       "status": "upcoming"
     }
