@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T15:24:46-05:00",
+  "fetched_at": "2026-12-08T15:29:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
@@ -13,7 +13,7 @@
     "end_at": "2026-12-08T16:11:00-05:00",
     "start_ms": 1796761080000,
     "end_ms": 1796764260000,
-    "remaining": "47 min left",
+    "remaining": "42 min left",
     "status": "now"
   },
   "upcoming": [
