@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T04:29:45-05:00",
+  "fetched_at": "2026-12-08T04:34:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Big Show of 1965",
-    "original_title": "The Big Show of 1965",
+    "title": "Murder -- According to Maggie",
+    "original_title": "Murder -- According to Maggie",
     "season": 6,
-    "episode": 16,
-    "time": "3:40 AM",
-    "start_at": "2026-12-08T03:40:00-05:00",
-    "end_at": "2026-12-08T04:33:00-05:00",
-    "start_ms": 1796719200000,
-    "end_ms": 1796722380000,
-    "remaining": "4 min left",
+    "episode": 17,
+    "time": "4:33 AM",
+    "start_at": "2026-12-08T04:33:00-05:00",
+    "end_at": "2026-12-08T05:28:00-05:00",
+    "start_ms": 1796722380000,
+    "end_ms": 1796725680000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder -- According to Maggie",
-      "original_title": "Murder -- According to Maggie",
-      "season": 6,
-      "episode": 17,
-      "time": "4:33 AM",
-      "start_at": "2026-12-08T04:33:00-05:00",
-      "end_at": "2026-12-08T05:28:00-05:00",
-      "start_ms": 1796722380000,
-      "end_ms": 1796725680000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "O'Malley's Luck",
       "original_title": "O'Malley's Luck",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T11:43:00-05:00",
       "start_ms": 1796745000000,
       "end_ms": 1796748180000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "See You in Court, Baby",
+      "original_title": "See You in Court, Baby",
+      "season": 7,
+      "episode": 3,
+      "time": "11:43 AM",
+      "start_at": "2026-12-08T11:43:00-05:00",
+      "end_at": "2026-12-08T12:37:00-05:00",
+      "start_ms": 1796748180000,
+      "end_ms": 1796751420000,
       "remaining": null,
       "status": "upcoming"
     }
