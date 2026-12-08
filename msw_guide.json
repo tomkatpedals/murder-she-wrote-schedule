@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-07T22:14:46-05:00",
+  "fetched_at": "2026-12-07T22:19:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Test of Wills",
-    "original_title": "Test of Wills",
+    "title": "Class Act",
+    "original_title": "Class Act",
     "season": 6,
-    "episode": 9,
-    "time": "9:23 PM",
-    "start_at": "2026-12-07T21:23:00-05:00",
-    "end_at": "2026-12-07T22:17:00-05:00",
-    "start_ms": 1796696580000,
-    "end_ms": 1796699820000,
-    "remaining": "3 min left",
+    "episode": 10,
+    "time": "10:17 PM",
+    "start_at": "2026-12-07T22:17:00-05:00",
+    "end_at": "2026-12-07T23:11:00-05:00",
+    "start_ms": 1796699820000,
+    "end_ms": 1796703060000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Class Act",
-      "original_title": "Class Act",
-      "season": 6,
-      "episode": 10,
-      "time": "10:17 PM",
-      "start_at": "2026-12-07T22:17:00-05:00",
-      "end_at": "2026-12-07T23:11:00-05:00",
-      "start_ms": 1796699820000,
-      "end_ms": 1796703060000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Town Father",
       "original_title": "Town Father",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T05:28:00-05:00",
       "start_ms": 1796722380000,
       "end_ms": 1796725680000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "O'Malley's Luck",
+      "original_title": "O'Malley's Luck",
+      "season": 6,
+      "episode": 18,
+      "time": "5:28 AM",
+      "start_at": "2026-12-08T05:28:00-05:00",
+      "end_at": "2026-12-08T06:22:00-05:00",
+      "start_ms": 1796725680000,
+      "end_ms": 1796728920000,
       "remaining": null,
       "status": "upcoming"
     }
