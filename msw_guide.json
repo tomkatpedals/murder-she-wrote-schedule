@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T08:59:46-05:00",
+  "fetched_at": "2026-12-08T09:04:45-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Szechuan Dragon",
-    "original_title": "The Szechuan Dragon",
+    "title": "The Sicilian Encounter",
+    "original_title": "The Sicilian Encounter",
     "season": 6,
-    "episode": 21,
-    "time": "8:10 AM",
-    "start_at": "2026-12-08T08:10:00-05:00",
-    "end_at": "2026-12-08T09:03:00-05:00",
-    "start_ms": 1796735400000,
-    "end_ms": 1796738580000,
-    "remaining": "4 min left",
+    "episode": 22,
+    "time": "9:03 AM",
+    "start_at": "2026-12-08T09:03:00-05:00",
+    "end_at": "2026-12-08T09:57:00-05:00",
+    "start_ms": 1796738580000,
+    "end_ms": 1796741820000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Sicilian Encounter",
-      "original_title": "The Sicilian Encounter",
-      "season": 6,
-      "episode": 22,
-      "time": "9:03 AM",
-      "start_at": "2026-12-08T09:03:00-05:00",
-      "end_at": "2026-12-08T09:57:00-05:00",
-      "start_ms": 1796738580000,
-      "end_ms": 1796741820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Trials & Tribulations",
       "original_title": "Trials & Tribulations",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T16:11:00-05:00",
       "start_ms": 1796761080000,
       "end_ms": 1796764260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Great Twain Robbery",
+      "original_title": "The Great Twain Robbery",
+      "season": 7,
+      "episode": 8,
+      "time": "4:11 PM",
+      "start_at": "2026-12-08T16:11:00-05:00",
+      "end_at": "2026-12-08T17:06:00-05:00",
+      "start_ms": 1796764260000,
+      "end_ms": 1796767560000,
       "remaining": null,
       "status": "upcoming"
     }
