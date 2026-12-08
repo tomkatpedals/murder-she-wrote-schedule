@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T09:54:45-05:00",
+  "fetched_at": "2026-12-08T09:59:47-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Sicilian Encounter",
-    "original_title": "The Sicilian Encounter",
-    "season": 6,
-    "episode": 22,
-    "time": "9:03 AM",
-    "start_at": "2026-12-08T09:03:00-05:00",
-    "end_at": "2026-12-08T09:57:00-05:00",
-    "start_ms": 1796738580000,
-    "end_ms": 1796741820000,
-    "remaining": "3 min left",
+    "title": "Trials & Tribulations",
+    "original_title": "Trials & Tribulations",
+    "season": 7,
+    "episode": 1,
+    "time": "9:57 AM",
+    "start_at": "2026-12-08T09:57:00-05:00",
+    "end_at": "2026-12-08T10:50:00-05:00",
+    "start_ms": 1796741820000,
+    "end_ms": 1796745000000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Trials & Tribulations",
-      "original_title": "Trials & Tribulations",
-      "season": 7,
-      "episode": 1,
-      "time": "9:57 AM",
-      "start_at": "2026-12-08T09:57:00-05:00",
-      "end_at": "2026-12-08T10:50:00-05:00",
-      "start_ms": 1796741820000,
-      "end_ms": 1796745000000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Deadly Misunderstanding",
       "original_title": "Deadly Misunderstanding",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-08T17:06:00-05:00",
       "start_ms": 1796764260000,
       "end_ms": 1796767560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Ballad for a Blue Lady",
+      "original_title": "Ballad for a Blue Lady",
+      "season": 7,
+      "episode": 9,
+      "time": "5:06 PM",
+      "start_at": "2026-12-08T17:06:00-05:00",
+      "end_at": "2026-12-08T17:59:00-05:00",
+      "start_ms": 1796767560000,
+      "end_ms": 1796770740000,
       "remaining": null,
       "status": "upcoming"
     }
