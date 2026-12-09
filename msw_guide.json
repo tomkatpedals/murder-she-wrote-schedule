@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T22:24:47-05:00",
+  "fetched_at": "2026-12-08T22:29:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Who Killed J.B. Fletcher?",
-    "original_title": "Who Killed J.B. Fletcher?",
+    "title": "The Taxman Cometh",
+    "original_title": "The Taxman Cometh",
     "season": 7,
-    "episode": 14,
-    "time": "9:35 PM",
-    "start_at": "2026-12-08T21:35:00-05:00",
-    "end_at": "2026-12-08T22:29:00-05:00",
-    "start_ms": 1796783700000,
-    "end_ms": 1796786940000,
-    "remaining": "5 min left",
+    "episode": 15,
+    "time": "10:29 PM",
+    "start_at": "2026-12-08T22:29:00-05:00",
+    "end_at": "2026-12-08T23:22:00-05:00",
+    "start_ms": 1796786940000,
+    "end_ms": 1796790120000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Taxman Cometh",
-      "original_title": "The Taxman Cometh",
-      "season": 7,
-      "episode": 15,
-      "time": "10:29 PM",
-      "start_at": "2026-12-08T22:29:00-05:00",
-      "end_at": "2026-12-08T23:22:00-05:00",
-      "start_ms": 1796786940000,
-      "end_ms": 1796790120000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "From the Horse's Mouth",
       "original_title": "From the Horse's Mouth",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T05:38:00-05:00",
       "start_ms": 1796809440000,
       "end_ms": 1796812680000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Bite the Big Apple",
+      "original_title": "Bite the Big Apple",
+      "season": 8,
+      "episode": 1,
+      "time": "5:38 AM",
+      "start_at": "2026-12-09T05:38:00-05:00",
+      "end_at": "2026-12-09T06:30:00-05:00",
+      "start_ms": 1796812680000,
+      "end_ms": 1796815800000,
       "remaining": null,
       "status": "upcoming"
     }
