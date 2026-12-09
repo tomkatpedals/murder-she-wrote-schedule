@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T16:04:48-05:00",
+  "fetched_at": "2026-12-09T16:09:49-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Witch's Curse",
-    "original_title": "The Witch's Curse",
+    "title": "Incident in Lot No. 7",
+    "original_title": "Incident in Lot No. 7",
     "season": 8,
-    "episode": 12,
-    "time": "3:14 PM",
-    "start_at": "2026-12-09T15:14:00-05:00",
-    "end_at": "2026-12-09T16:07:00-05:00",
-    "start_ms": 1796847240000,
-    "end_ms": 1796850420000,
-    "remaining": "3 min left",
+    "episode": 13,
+    "time": "4:07 PM",
+    "start_at": "2026-12-09T16:07:00-05:00",
+    "end_at": "2026-12-09T16:59:00-05:00",
+    "start_ms": 1796850420000,
+    "end_ms": 1796853540000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Incident in Lot No. 7",
-      "original_title": "Incident in Lot No. 7",
-      "season": 8,
-      "episode": 13,
-      "time": "4:07 PM",
-      "start_at": "2026-12-09T16:07:00-05:00",
-      "end_at": "2026-12-09T16:59:00-05:00",
-      "start_ms": 1796850420000,
-      "end_ms": 1796853540000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Monte Carlo Murders",
       "original_title": "The Monte Carlo Murders",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T23:09:00-05:00",
       "start_ms": 1796872560000,
       "end_ms": 1796875740000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Badge of Honor",
+      "original_title": "Badge of Honor",
+      "season": 8,
+      "episode": 21,
+      "time": "11:09 PM",
+      "start_at": "2026-12-09T23:09:00-05:00",
+      "end_at": "2026-12-10T00:02:00-05:00",
+      "start_ms": 1796875740000,
+      "end_ms": 1796878920000,
       "remaining": null,
       "status": "upcoming"
     }
