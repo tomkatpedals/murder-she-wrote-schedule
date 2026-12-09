@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T05:34:48-05:00",
+  "fetched_at": "2026-12-09T05:39:47-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Skinny According to Nick Cullhane",
-    "original_title": "The Skinny According to Nick Cullhane",
-    "season": 7,
-    "episode": 22,
-    "time": "4:44 AM",
-    "start_at": "2026-12-09T04:44:00-05:00",
-    "end_at": "2026-12-09T05:38:00-05:00",
-    "start_ms": 1796809440000,
-    "end_ms": 1796812680000,
-    "remaining": "4 min left",
+    "title": "Bite the Big Apple",
+    "original_title": "Bite the Big Apple",
+    "season": 8,
+    "episode": 1,
+    "time": "5:38 AM",
+    "start_at": "2026-12-09T05:38:00-05:00",
+    "end_at": "2026-12-09T06:30:00-05:00",
+    "start_ms": 1796812680000,
+    "end_ms": 1796815800000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Bite the Big Apple",
-      "original_title": "Bite the Big Apple",
-      "season": 8,
-      "episode": 1,
-      "time": "5:38 AM",
-      "start_at": "2026-12-09T05:38:00-05:00",
-      "end_at": "2026-12-09T06:30:00-05:00",
-      "start_ms": 1796812680000,
-      "end_ms": 1796815800000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Night Fears",
       "original_title": "Night Fears",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T12:37:00-05:00",
       "start_ms": 1796834700000,
       "end_ms": 1796837820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Committee",
+      "original_title": "The Committee",
+      "season": 8,
+      "episode": 9,
+      "time": "12:37 PM",
+      "start_at": "2026-12-09T12:37:00-05:00",
+      "end_at": "2026-12-09T13:30:00-05:00",
+      "start_ms": 1796837820000,
+      "end_ms": 1796841000000,
       "remaining": null,
       "status": "upcoming"
     }
