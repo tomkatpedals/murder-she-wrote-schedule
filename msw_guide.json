@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T09:04:49-05:00",
+  "fetched_at": "2026-12-09T09:09:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Thicker Than Water",
-    "original_title": "Thicker Than Water",
+    "title": "Lines of Excellence",
+    "original_title": "Lines of Excellence",
     "season": 8,
-    "episode": 4,
-    "time": "8:16 AM",
-    "start_at": "2026-12-09T08:16:00-05:00",
-    "end_at": "2026-12-09T09:08:00-05:00",
-    "start_ms": 1796822160000,
-    "end_ms": 1796825280000,
-    "remaining": "4 min left",
+    "episode": 5,
+    "time": "9:08 AM",
+    "start_at": "2026-12-09T09:08:00-05:00",
+    "end_at": "2026-12-09T10:00:00-05:00",
+    "start_ms": 1796825280000,
+    "end_ms": 1796828400000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Lines of Excellence",
-      "original_title": "Lines of Excellence",
-      "season": 8,
-      "episode": 5,
-      "time": "9:08 AM",
-      "start_at": "2026-12-09T09:08:00-05:00",
-      "end_at": "2026-12-09T10:00:00-05:00",
-      "start_ms": 1796825280000,
-      "end_ms": 1796828400000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Judge Not",
       "original_title": "Judge Not",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T16:07:00-05:00",
       "start_ms": 1796847240000,
       "end_ms": 1796850420000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Incident in Lot No. 7",
+      "original_title": "Incident in Lot No. 7",
+      "season": 8,
+      "episode": 13,
+      "time": "4:07 PM",
+      "start_at": "2026-12-09T16:07:00-05:00",
+      "end_at": "2026-12-09T16:59:00-05:00",
+      "start_ms": 1796850420000,
+      "end_ms": 1796853540000,
       "remaining": null,
       "status": "upcoming"
     }
