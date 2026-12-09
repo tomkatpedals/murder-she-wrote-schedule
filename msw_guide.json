@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T01:59:47-05:00",
+  "fetched_at": "2026-12-09T02:04:47-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Where Have You Gone, Billy Boy?",
-    "original_title": "Where Have You Gone, Billy Boy?",
+    "title": "Thursday's Child",
+    "original_title": "Thursday's Child",
     "season": 7,
-    "episode": 18,
-    "time": "1:09 AM",
-    "start_at": "2026-12-09T01:09:00-05:00",
-    "end_at": "2026-12-09T02:03:00-05:00",
-    "start_ms": 1796796540000,
-    "end_ms": 1796799780000,
-    "remaining": "4 min left",
+    "episode": 19,
+    "time": "2:03 AM",
+    "start_at": "2026-12-09T02:03:00-05:00",
+    "end_at": "2026-12-09T02:57:00-05:00",
+    "start_ms": 1796799780000,
+    "end_ms": 1796803020000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Thursday's Child",
-      "original_title": "Thursday's Child",
-      "season": 7,
-      "episode": 19,
-      "time": "2:03 AM",
-      "start_at": "2026-12-09T02:03:00-05:00",
-      "end_at": "2026-12-09T02:57:00-05:00",
-      "start_ms": 1796799780000,
-      "end_ms": 1796803020000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder, Plain and Simple",
       "original_title": "Murder, Plain and Simple",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T09:08:00-05:00",
       "start_ms": 1796822160000,
       "end_ms": 1796825280000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Lines of Excellence",
+      "original_title": "Lines of Excellence",
+      "season": 8,
+      "episode": 5,
+      "time": "9:08 AM",
+      "start_at": "2026-12-09T09:08:00-05:00",
+      "end_at": "2026-12-09T10:00:00-05:00",
+      "start_ms": 1796825280000,
+      "end_ms": 1796828400000,
       "remaining": null,
       "status": "upcoming"
     }
