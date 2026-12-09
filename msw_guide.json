@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T20:39:47-05:00",
+  "fetched_at": "2026-12-08T20:44:47-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Suspicion of Murder",
-    "original_title": "Suspicion of Murder",
+    "title": "Moving Violation",
+    "original_title": "Moving Violation",
     "season": 7,
-    "episode": 12,
-    "time": "7:47 PM",
-    "start_at": "2026-12-08T19:47:00-05:00",
-    "end_at": "2026-12-08T20:41:00-05:00",
-    "start_ms": 1796777220000,
-    "end_ms": 1796780460000,
-    "remaining": "2 min left",
+    "episode": 13,
+    "time": "8:41 PM",
+    "start_at": "2026-12-08T20:41:00-05:00",
+    "end_at": "2026-12-08T21:35:00-05:00",
+    "start_ms": 1796780460000,
+    "end_ms": 1796783700000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Moving Violation",
-      "original_title": "Moving Violation",
-      "season": 7,
-      "episode": 13,
-      "time": "8:41 PM",
-      "start_at": "2026-12-08T20:41:00-05:00",
-      "end_at": "2026-12-08T21:35:00-05:00",
-      "start_ms": 1796780460000,
-      "end_ms": 1796783700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Who Killed J.B. Fletcher?",
       "original_title": "Who Killed J.B. Fletcher?",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T03:51:00-05:00",
       "start_ms": 1796803020000,
       "end_ms": 1796806260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Tainted Lady",
+      "original_title": "Tainted Lady",
+      "season": 7,
+      "episode": 21,
+      "time": "3:51 AM",
+      "start_at": "2026-12-09T03:51:00-05:00",
+      "end_at": "2026-12-09T04:44:00-05:00",
+      "start_ms": 1796806260000,
+      "end_ms": 1796809440000,
       "remaining": null,
       "status": "upcoming"
     }
