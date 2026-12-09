@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-08T21:34:46-05:00",
+  "fetched_at": "2026-12-08T21:39:46-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Moving Violation",
-    "original_title": "Moving Violation",
+    "title": "Who Killed J.B. Fletcher?",
+    "original_title": "Who Killed J.B. Fletcher?",
     "season": 7,
-    "episode": 13,
-    "time": "8:41 PM",
-    "start_at": "2026-12-08T20:41:00-05:00",
-    "end_at": "2026-12-08T21:35:00-05:00",
-    "start_ms": 1796780460000,
-    "end_ms": 1796783700000,
-    "remaining": "1 min left",
+    "episode": 14,
+    "time": "9:35 PM",
+    "start_at": "2026-12-08T21:35:00-05:00",
+    "end_at": "2026-12-08T22:29:00-05:00",
+    "start_ms": 1796783700000,
+    "end_ms": 1796786940000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Who Killed J.B. Fletcher?",
-      "original_title": "Who Killed J.B. Fletcher?",
-      "season": 7,
-      "episode": 14,
-      "time": "9:35 PM",
-      "start_at": "2026-12-08T21:35:00-05:00",
-      "end_at": "2026-12-08T22:29:00-05:00",
-      "start_ms": 1796783700000,
-      "end_ms": 1796786940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Taxman Cometh",
       "original_title": "The Taxman Cometh",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T04:44:00-05:00",
       "start_ms": 1796806260000,
       "end_ms": 1796809440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Skinny According to Nick Cullhane",
+      "original_title": "The Skinny According to Nick Cullhane",
+      "season": 7,
+      "episode": 22,
+      "time": "4:44 AM",
+      "start_at": "2026-12-09T04:44:00-05:00",
+      "end_at": "2026-12-09T05:38:00-05:00",
+      "start_ms": 1796809440000,
+      "end_ms": 1796812680000,
       "remaining": null,
       "status": "upcoming"
     }
