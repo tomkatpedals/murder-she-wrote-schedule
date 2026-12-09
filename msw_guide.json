@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T03:49:48-05:00",
+  "fetched_at": "2026-12-09T03:54:48-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder, Plain and Simple",
-    "original_title": "Murder, Plain and Simple",
+    "title": "Tainted Lady",
+    "original_title": "Tainted Lady",
     "season": 7,
-    "episode": 20,
-    "time": "2:57 AM",
-    "start_at": "2026-12-09T02:57:00-05:00",
-    "end_at": "2026-12-09T03:51:00-05:00",
-    "start_ms": 1796803020000,
-    "end_ms": 1796806260000,
-    "remaining": "2 min left",
+    "episode": 21,
+    "time": "3:51 AM",
+    "start_at": "2026-12-09T03:51:00-05:00",
+    "end_at": "2026-12-09T04:44:00-05:00",
+    "start_ms": 1796806260000,
+    "end_ms": 1796809440000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Tainted Lady",
-      "original_title": "Tainted Lady",
-      "season": 7,
-      "episode": 21,
-      "time": "3:51 AM",
-      "start_at": "2026-12-09T03:51:00-05:00",
-      "end_at": "2026-12-09T04:44:00-05:00",
-      "start_ms": 1796806260000,
-      "end_ms": 1796809440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Skinny According to Nick Cullhane",
       "original_title": "The Skinny According to Nick Cullhane",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-09T10:53:00-05:00",
       "start_ms": 1796828400000,
       "end_ms": 1796831580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Terminal Connection",
+      "original_title": "Terminal Connection",
+      "season": 8,
+      "episode": 7,
+      "time": "10:53 AM",
+      "start_at": "2026-12-09T10:53:00-05:00",
+      "end_at": "2026-12-09T11:45:00-05:00",
+      "start_ms": 1796831580000,
+      "end_ms": 1796834700000,
       "remaining": null,
       "status": "upcoming"
     }
