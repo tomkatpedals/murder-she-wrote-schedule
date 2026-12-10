@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T16:44:50-05:00",
+  "fetched_at": "2026-12-10T16:49:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Dead to Rights",
-    "original_title": "Dead to Rights",
+    "title": "Lone Witness",
+    "original_title": "Lone Witness",
     "season": 9,
-    "episode": 18,
-    "time": "3:56 PM",
-    "start_at": "2026-12-10T15:56:00-05:00",
-    "end_at": "2026-12-10T16:49:00-05:00",
-    "start_ms": 1796936160000,
-    "end_ms": 1796939340000,
-    "remaining": "5 min left",
+    "episode": 19,
+    "time": "4:49 PM",
+    "start_at": "2026-12-10T16:49:00-05:00",
+    "end_at": "2026-12-10T17:43:00-05:00",
+    "start_ms": 1796939340000,
+    "end_ms": 1796942580000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Lone Witness",
-      "original_title": "Lone Witness",
-      "season": 9,
-      "episode": 19,
-      "time": "4:49 PM",
-      "start_at": "2026-12-10T16:49:00-05:00",
-      "end_at": "2026-12-10T17:43:00-05:00",
-      "start_ms": 1796939340000,
-      "end_ms": 1796942580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Ship of Thieves",
       "original_title": "Ship of Thieves",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T23:50:00-05:00",
       "start_ms": 1796961420000,
       "end_ms": 1796964600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Virtual Murder",
+      "original_title": "A Virtual Murder",
+      "season": 10,
+      "episode": 5,
+      "time": "11:50 PM",
+      "start_at": "2026-12-10T23:50:00-05:00",
+      "end_at": "2026-12-11T00:41:00-05:00",
+      "start_ms": 1796964600000,
+      "end_ms": 1796967660000,
       "remaining": null,
       "status": "upcoming"
     }
