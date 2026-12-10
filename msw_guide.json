@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-09T21:19:49-05:00",
+  "fetched_at": "2026-12-09T21:24:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Programmed for Murder",
-    "original_title": "Programmed for Murder",
+    "title": "Day of the Dead",
+    "original_title": "Day of the Dead",
     "season": 8,
-    "episode": 18,
-    "time": "8:30 PM",
-    "start_at": "2026-12-09T20:30:00-05:00",
-    "end_at": "2026-12-09T21:23:00-05:00",
-    "start_ms": 1796866200000,
-    "end_ms": 1796869380000,
-    "remaining": "4 min left",
+    "episode": 19,
+    "time": "9:23 PM",
+    "start_at": "2026-12-09T21:23:00-05:00",
+    "end_at": "2026-12-09T22:16:00-05:00",
+    "start_ms": 1796869380000,
+    "end_ms": 1796872560000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Day of the Dead",
-      "original_title": "Day of the Dead",
-      "season": 8,
-      "episode": 19,
-      "time": "9:23 PM",
-      "start_at": "2026-12-09T21:23:00-05:00",
-      "end_at": "2026-12-09T22:16:00-05:00",
-      "start_ms": 1796869380000,
-      "end_ms": 1796872560000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Angel of Death",
       "original_title": "Angel of Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T04:26:00-05:00",
       "start_ms": 1796891520000,
       "end_ms": 1796894760000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Dead File",
+      "original_title": "The Dead File",
+      "season": 9,
+      "episode": 5,
+      "time": "4:26 AM",
+      "start_at": "2026-12-10T04:26:00-05:00",
+      "end_at": "2026-12-10T05:19:00-05:00",
+      "start_ms": 1796894760000,
+      "end_ms": 1796897940000,
       "remaining": null,
       "status": "upcoming"
     }
