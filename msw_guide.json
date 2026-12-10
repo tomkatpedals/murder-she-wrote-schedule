@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T12:24:51-05:00",
+  "fetched_at": "2026-12-10T12:29:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Dead Eye",
-    "original_title": "Dead Eye",
+    "title": "Killer Radio",
+    "original_title": "Killer Radio",
     "season": 9,
-    "episode": 13,
-    "time": "11:32 AM",
-    "start_at": "2026-12-10T11:32:00-05:00",
-    "end_at": "2026-12-10T12:25:00-05:00",
-    "start_ms": 1796920320000,
-    "end_ms": 1796923500000,
-    "remaining": "1 min left",
+    "episode": 14,
+    "time": "12:25 PM",
+    "start_at": "2026-12-10T12:25:00-05:00",
+    "end_at": "2026-12-10T13:17:00-05:00",
+    "start_ms": 1796923500000,
+    "end_ms": 1796926620000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Killer Radio",
-      "original_title": "Killer Radio",
-      "season": 9,
-      "episode": 14,
-      "time": "12:25 PM",
-      "start_at": "2026-12-10T12:25:00-05:00",
-      "end_at": "2026-12-10T13:17:00-05:00",
-      "start_ms": 1796923500000,
-      "end_ms": 1796926620000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Petrified Florist",
       "original_title": "The Petrified Florist",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T19:28:00-05:00",
       "start_ms": 1796945640000,
       "end_ms": 1796948880000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Love's Deadly Desire",
+      "original_title": "Love's Deadly Desire",
+      "season": 9,
+      "episode": 22,
+      "time": "7:28 PM",
+      "start_at": "2026-12-10T19:28:00-05:00",
+      "end_at": "2026-12-10T20:20:00-05:00",
+      "start_ms": 1796948880000,
+      "end_ms": 1796952000000,
       "remaining": null,
       "status": "upcoming"
     }
