@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T07:59:50-05:00",
+  "fetched_at": "2026-12-10T08:04:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Classic Murder",
-    "original_title": "The Classic Murder",
+    "title": "A Christmas Secret",
+    "original_title": "A Christmas Secret",
     "season": 9,
-    "episode": 8,
-    "time": "7:07 AM",
-    "start_at": "2026-12-10T07:07:00-05:00",
-    "end_at": "2026-12-10T08:00:00-05:00",
-    "start_ms": 1796904420000,
-    "end_ms": 1796907600000,
-    "remaining": "1 min left",
+    "episode": 9,
+    "time": "8:00 AM",
+    "start_at": "2026-12-10T08:00:00-05:00",
+    "end_at": "2026-12-10T08:53:00-05:00",
+    "start_ms": 1796907600000,
+    "end_ms": 1796910780000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Christmas Secret",
-      "original_title": "A Christmas Secret",
-      "season": 9,
-      "episode": 9,
-      "time": "8:00 AM",
-      "start_at": "2026-12-10T08:00:00-05:00",
-      "end_at": "2026-12-10T08:53:00-05:00",
-      "start_ms": 1796907600000,
-      "end_ms": 1796910780000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Sound of Murder",
       "original_title": "The Sound of Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T15:03:00-05:00",
       "start_ms": 1796929800000,
       "end_ms": 1796932980000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Big Kill",
+      "original_title": "The Big Kill",
+      "season": 9,
+      "episode": 17,
+      "time": "3:03 PM",
+      "start_at": "2026-12-10T15:03:00-05:00",
+      "end_at": "2026-12-10T15:56:00-05:00",
+      "start_ms": 1796932980000,
+      "end_ms": 1796936160000,
       "remaining": null,
       "status": "upcoming"
     }
