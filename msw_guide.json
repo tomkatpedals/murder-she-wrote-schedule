@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T07:04:50-05:00",
+  "fetched_at": "2026-12-10T07:09:54-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Sugar and Spice, Malice and Vice",
-    "original_title": "Sugar and Spice, Malice and Vice",
+    "title": "The Classic Murder",
+    "original_title": "The Classic Murder",
     "season": 9,
-    "episode": 7,
-    "time": "6:14 AM",
-    "start_at": "2026-12-10T06:14:00-05:00",
-    "end_at": "2026-12-10T07:07:00-05:00",
-    "start_ms": 1796901240000,
-    "end_ms": 1796904420000,
-    "remaining": "3 min left",
+    "episode": 8,
+    "time": "7:07 AM",
+    "start_at": "2026-12-10T07:07:00-05:00",
+    "end_at": "2026-12-10T08:00:00-05:00",
+    "start_ms": 1796904420000,
+    "end_ms": 1796907600000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Classic Murder",
-      "original_title": "The Classic Murder",
-      "season": 9,
-      "episode": 8,
-      "time": "7:07 AM",
-      "start_at": "2026-12-10T07:07:00-05:00",
-      "end_at": "2026-12-10T08:00:00-05:00",
-      "start_ms": 1796904420000,
-      "end_ms": 1796907600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Christmas Secret",
       "original_title": "A Christmas Secret",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T14:10:00-05:00",
       "start_ms": 1796926620000,
       "end_ms": 1796929800000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Threshold of Fear",
+      "original_title": "Threshold of Fear",
+      "season": 9,
+      "episode": 16,
+      "time": "2:10 PM",
+      "start_at": "2026-12-10T14:10:00-05:00",
+      "end_at": "2026-12-10T15:03:00-05:00",
+      "start_ms": 1796929800000,
+      "end_ms": 1796932980000,
       "remaining": null,
       "status": "upcoming"
     }
