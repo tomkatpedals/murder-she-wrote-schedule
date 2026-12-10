@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T11:29:50-05:00",
+  "fetched_at": "2026-12-10T11:34:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Double Jeopardy",
-    "original_title": "Double Jeopardy",
+    "title": "Dead Eye",
+    "original_title": "Dead Eye",
     "season": 9,
-    "episode": 12,
-    "time": "10:39 AM",
-    "start_at": "2026-12-10T10:39:00-05:00",
-    "end_at": "2026-12-10T11:32:00-05:00",
-    "start_ms": 1796917140000,
-    "end_ms": 1796920320000,
-    "remaining": "3 min left",
+    "episode": 13,
+    "time": "11:32 AM",
+    "start_at": "2026-12-10T11:32:00-05:00",
+    "end_at": "2026-12-10T12:25:00-05:00",
+    "start_ms": 1796920320000,
+    "end_ms": 1796923500000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Dead Eye",
-      "original_title": "Dead Eye",
-      "season": 9,
-      "episode": 13,
-      "time": "11:32 AM",
-      "start_at": "2026-12-10T11:32:00-05:00",
-      "end_at": "2026-12-10T12:25:00-05:00",
-      "start_ms": 1796920320000,
-      "end_ms": 1796923500000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Killer Radio",
       "original_title": "Killer Radio",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T18:34:00-05:00",
       "start_ms": 1796942580000,
       "end_ms": 1796945640000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Survivor",
+      "original_title": "The Survivor",
+      "season": 9,
+      "episode": 21,
+      "time": "6:34 PM",
+      "start_at": "2026-12-10T18:34:00-05:00",
+      "end_at": "2026-12-10T19:28:00-05:00",
+      "start_ms": 1796945640000,
+      "end_ms": 1796948880000,
       "remaining": null,
       "status": "upcoming"
     }
