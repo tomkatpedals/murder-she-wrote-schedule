@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T05:14:49-05:00",
+  "fetched_at": "2026-12-10T05:19:49-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Dead File",
-    "original_title": "The Dead File",
+    "title": "Night of the Coyote",
+    "original_title": "Night of the Coyote",
     "season": 9,
-    "episode": 5,
-    "time": "4:26 AM",
-    "start_at": "2026-12-10T04:26:00-05:00",
-    "end_at": "2026-12-10T05:19:00-05:00",
-    "start_ms": 1796894760000,
-    "end_ms": 1796897940000,
-    "remaining": "5 min left",
+    "episode": 6,
+    "time": "5:19 AM",
+    "start_at": "2026-12-10T05:19:00-05:00",
+    "end_at": "2026-12-10T06:14:00-05:00",
+    "start_ms": 1796897940000,
+    "end_ms": 1796901240000,
+    "remaining": "55 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Night of the Coyote",
-      "original_title": "Night of the Coyote",
-      "season": 9,
-      "episode": 6,
-      "time": "5:19 AM",
-      "start_at": "2026-12-10T05:19:00-05:00",
-      "end_at": "2026-12-10T06:14:00-05:00",
-      "start_ms": 1796897940000,
-      "end_ms": 1796901240000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Sugar and Spice, Malice and Vice",
       "original_title": "Sugar and Spice, Malice and Vice",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T12:25:00-05:00",
       "start_ms": 1796920320000,
       "end_ms": 1796923500000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Killer Radio",
+      "original_title": "Killer Radio",
+      "season": 9,
+      "episode": 14,
+      "time": "12:25 PM",
+      "start_at": "2026-12-10T12:25:00-05:00",
+      "end_at": "2026-12-10T13:17:00-05:00",
+      "start_ms": 1796923500000,
+      "end_ms": 1796926620000,
       "remaining": null,
       "status": "upcoming"
     }
