@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T08:49:49-05:00",
+  "fetched_at": "2026-12-10T08:54:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Christmas Secret",
-    "original_title": "A Christmas Secret",
+    "title": "The Sound of Murder",
+    "original_title": "The Sound of Murder",
     "season": 9,
-    "episode": 9,
-    "time": "8:00 AM",
-    "start_at": "2026-12-10T08:00:00-05:00",
-    "end_at": "2026-12-10T08:53:00-05:00",
-    "start_ms": 1796907600000,
-    "end_ms": 1796910780000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "8:53 AM",
+    "start_at": "2026-12-10T08:53:00-05:00",
+    "end_at": "2026-12-10T09:46:00-05:00",
+    "start_ms": 1796910780000,
+    "end_ms": 1796913960000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Sound of Murder",
-      "original_title": "The Sound of Murder",
-      "season": 9,
-      "episode": 10,
-      "time": "8:53 AM",
-      "start_at": "2026-12-10T08:53:00-05:00",
-      "end_at": "2026-12-10T09:46:00-05:00",
-      "start_ms": 1796910780000,
-      "end_ms": 1796913960000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Final Curtain",
       "original_title": "Final Curtain",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T15:56:00-05:00",
       "start_ms": 1796932980000,
       "end_ms": 1796936160000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dead to Rights",
+      "original_title": "Dead to Rights",
+      "season": 9,
+      "episode": 18,
+      "time": "3:56 PM",
+      "start_at": "2026-12-10T15:56:00-05:00",
+      "end_at": "2026-12-10T16:49:00-05:00",
+      "start_ms": 1796936160000,
+      "end_ms": 1796939340000,
       "remaining": null,
       "status": "upcoming"
     }
