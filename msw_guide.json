@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T14:59:50-05:00",
+  "fetched_at": "2026-12-10T15:04:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Threshold of Fear",
-    "original_title": "Threshold of Fear",
+    "title": "The Big Kill",
+    "original_title": "The Big Kill",
     "season": 9,
-    "episode": 16,
-    "time": "2:10 PM",
-    "start_at": "2026-12-10T14:10:00-05:00",
-    "end_at": "2026-12-10T15:03:00-05:00",
-    "start_ms": 1796929800000,
-    "end_ms": 1796932980000,
-    "remaining": "4 min left",
+    "episode": 17,
+    "time": "3:03 PM",
+    "start_at": "2026-12-10T15:03:00-05:00",
+    "end_at": "2026-12-10T15:56:00-05:00",
+    "start_ms": 1796932980000,
+    "end_ms": 1796936160000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Big Kill",
-      "original_title": "The Big Kill",
-      "season": 9,
-      "episode": 17,
-      "time": "3:03 PM",
-      "start_at": "2026-12-10T15:03:00-05:00",
-      "end_at": "2026-12-10T15:56:00-05:00",
-      "start_ms": 1796932980000,
-      "end_ms": 1796936160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dead to Rights",
       "original_title": "Dead to Rights",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T22:05:00-05:00",
       "start_ms": 1796955120000,
       "end_ms": 1796958300000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Legacy of Borbey House",
+      "original_title": "The Legacy of Borbey House",
+      "season": 10,
+      "episode": 3,
+      "time": "10:05 PM",
+      "start_at": "2026-12-10T22:05:00-05:00",
+      "end_at": "2026-12-10T22:57:00-05:00",
+      "start_ms": 1796958300000,
+      "end_ms": 1796961420000,
       "remaining": null,
       "status": "upcoming"
     }
