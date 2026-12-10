@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T14:09:50-05:00",
+  "fetched_at": "2026-12-10T14:14:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Petrified Florist",
-    "original_title": "The Petrified Florist",
+    "title": "Threshold of Fear",
+    "original_title": "Threshold of Fear",
     "season": 9,
-    "episode": 15,
-    "time": "1:17 PM",
-    "start_at": "2026-12-10T13:17:00-05:00",
-    "end_at": "2026-12-10T14:10:00-05:00",
-    "start_ms": 1796926620000,
-    "end_ms": 1796929800000,
-    "remaining": "1 min left",
+    "episode": 16,
+    "time": "2:10 PM",
+    "start_at": "2026-12-10T14:10:00-05:00",
+    "end_at": "2026-12-10T15:03:00-05:00",
+    "start_ms": 1796929800000,
+    "end_ms": 1796932980000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Threshold of Fear",
-      "original_title": "Threshold of Fear",
-      "season": 9,
-      "episode": 16,
-      "time": "2:10 PM",
-      "start_at": "2026-12-10T14:10:00-05:00",
-      "end_at": "2026-12-10T15:03:00-05:00",
-      "start_ms": 1796929800000,
-      "end_ms": 1796932980000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Big Kill",
       "original_title": "The Big Kill",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-10T21:12:00-05:00",
       "start_ms": 1796952000000,
       "end_ms": 1796955120000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "For Whom the Ball Tolls",
+      "original_title": "For Whom the Ball Tolls",
+      "season": 10,
+      "episode": 2,
+      "time": "9:12 PM",
+      "start_at": "2026-12-10T21:12:00-05:00",
+      "end_at": "2026-12-10T22:05:00-05:00",
+      "start_ms": 1796955120000,
+      "end_ms": 1796958300000,
       "remaining": null,
       "status": "upcoming"
     }
