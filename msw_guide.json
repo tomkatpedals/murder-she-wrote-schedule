@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T18:29:50-05:00",
+  "fetched_at": "2026-12-10T18:34:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Ship of Thieves",
-    "original_title": "Ship of Thieves",
+    "title": "The Survivor",
+    "original_title": "The Survivor",
     "season": 9,
-    "episode": 20,
-    "time": "5:43 PM",
-    "start_at": "2026-12-10T17:43:00-05:00",
-    "end_at": "2026-12-10T18:34:00-05:00",
-    "start_ms": 1796942580000,
-    "end_ms": 1796945640000,
-    "remaining": "5 min left",
+    "episode": 21,
+    "time": "6:34 PM",
+    "start_at": "2026-12-10T18:34:00-05:00",
+    "end_at": "2026-12-10T19:28:00-05:00",
+    "start_ms": 1796945640000,
+    "end_ms": 1796948880000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Survivor",
-      "original_title": "The Survivor",
-      "season": 9,
-      "episode": 21,
-      "time": "6:34 PM",
-      "start_at": "2026-12-10T18:34:00-05:00",
-      "end_at": "2026-12-10T19:28:00-05:00",
-      "start_ms": 1796945640000,
-      "end_ms": 1796948880000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Love's Deadly Desire",
       "original_title": "Love's Deadly Desire",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T01:35:00-05:00",
       "start_ms": 1796967660000,
       "end_ms": 1796970900000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Killing in Cork",
+      "original_title": "A Killing in Cork",
+      "season": 10,
+      "episode": 7,
+      "time": "1:35 AM",
+      "start_at": "2026-12-11T01:35:00-05:00",
+      "end_at": "2026-12-11T02:27:00-05:00",
+      "start_ms": 1796970900000,
+      "end_ms": 1796974020000,
       "remaining": null,
       "status": "upcoming"
     }
