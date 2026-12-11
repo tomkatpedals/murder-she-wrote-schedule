@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T06:49:51-05:00",
+  "fetched_at": "2026-12-11T06:54:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Proof in the Pudding",
-    "original_title": "Proof in the Pudding",
+    "title": "Portrait of Death",
+    "original_title": "Portrait of Death",
     "season": 10,
-    "episode": 12,
-    "time": "6:01 AM",
-    "start_at": "2026-12-11T06:01:00-05:00",
-    "end_at": "2026-12-11T06:52:00-05:00",
-    "start_ms": 1796986860000,
-    "end_ms": 1796989920000,
-    "remaining": "3 min left",
+    "episode": 13,
+    "time": "6:52 AM",
+    "start_at": "2026-12-11T06:52:00-05:00",
+    "end_at": "2026-12-11T07:45:00-05:00",
+    "start_ms": 1796989920000,
+    "end_ms": 1796993100000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Portrait of Death",
-      "original_title": "Portrait of Death",
-      "season": 10,
-      "episode": 13,
-      "time": "6:52 AM",
-      "start_at": "2026-12-11T06:52:00-05:00",
-      "end_at": "2026-12-11T07:45:00-05:00",
-      "start_ms": 1796989920000,
-      "end_ms": 1796993100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Deadly Assets",
       "original_title": "Deadly Assets",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T13:50:00-05:00",
       "start_ms": 1797011820000,
       "end_ms": 1797015000000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Wheel of Death",
+      "original_title": "Wheel of Death",
+      "season": 10,
+      "episode": 21,
+      "time": "1:50 PM",
+      "start_at": "2026-12-11T13:50:00-05:00",
+      "end_at": "2026-12-11T14:42:00-05:00",
+      "start_ms": 1797015000000,
+      "end_ms": 1797018120000,
       "remaining": null,
       "status": "upcoming"
     }
