@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T08:34:52-05:00",
+  "fetched_at": "2026-12-11T08:39:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Deadly Assets",
-    "original_title": "Deadly Assets",
+    "title": "Murder on the Thirtieth Floor",
+    "original_title": "Murder on the Thirtieth Floor",
     "season": 10,
-    "episode": 14,
-    "time": "7:45 AM",
-    "start_at": "2026-12-11T07:45:00-05:00",
-    "end_at": "2026-12-11T08:37:00-05:00",
-    "start_ms": 1796993100000,
-    "end_ms": 1796996220000,
-    "remaining": "3 min left",
+    "episode": 15,
+    "time": "8:37 AM",
+    "start_at": "2026-12-11T08:37:00-05:00",
+    "end_at": "2026-12-11T09:29:00-05:00",
+    "start_ms": 1796996220000,
+    "end_ms": 1796999340000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder on the Thirtieth Floor",
-      "original_title": "Murder on the Thirtieth Floor",
-      "season": 10,
-      "episode": 15,
-      "time": "8:37 AM",
-      "start_at": "2026-12-11T08:37:00-05:00",
-      "end_at": "2026-12-11T09:29:00-05:00",
-      "start_ms": 1796996220000,
-      "end_ms": 1796999340000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Time to Die",
       "original_title": "Time to Die",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T15:35:00-05:00",
       "start_ms": 1797018120000,
       "end_ms": 1797021300000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Nest of Vipers",
+      "original_title": "A Nest of Vipers",
+      "season": 11,
+      "episode": 1,
+      "time": "3:35 PM",
+      "start_at": "2026-12-11T15:35:00-05:00",
+      "end_at": "2026-12-11T16:27:00-05:00",
+      "start_ms": 1797021300000,
+      "end_ms": 1797024420000,
       "remaining": null,
       "status": "upcoming"
     }
