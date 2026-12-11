@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T18:04:51-05:00",
+  "fetched_at": "2026-12-11T18:14:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death in Hawaii",
-    "original_title": "Death in Hawaii",
+    "title": "Dear Deadly",
+    "original_title": "Dear Deadly",
     "season": 11,
-    "episode": 4,
-    "time": "5:21 PM",
-    "start_at": "2026-12-11T17:21:00-05:00",
-    "end_at": "2026-12-11T18:12:00-05:00",
-    "start_ms": 1797027660000,
-    "end_ms": 1797030720000,
-    "remaining": "8 min left",
+    "episode": 5,
+    "time": "6:12 PM",
+    "start_at": "2026-12-11T18:12:00-05:00",
+    "end_at": "2026-12-11T19:04:00-05:00",
+    "start_ms": 1797030720000,
+    "end_ms": 1797033840000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Dear Deadly",
-      "original_title": "Dear Deadly",
-      "season": 11,
-      "episode": 5,
-      "time": "6:12 PM",
-      "start_at": "2026-12-11T18:12:00-05:00",
-      "end_at": "2026-12-11T19:04:00-05:00",
-      "start_ms": 1797030720000,
-      "end_ms": 1797033840000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Murder Channel",
       "original_title": "The Murder Channel",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T01:14:00-05:00",
       "start_ms": 1797052980000,
       "end_ms": 1797056040000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death 'n Denial",
+      "original_title": "Death 'n Denial",
+      "season": 11,
+      "episode": 13,
+      "time": "1:14 AM",
+      "start_at": "2026-12-12T01:14:00-05:00",
+      "end_at": "2026-12-12T02:08:00-05:00",
+      "start_ms": 1797056040000,
+      "end_ms": 1797059280000,
       "remaining": null,
       "status": "upcoming"
     }
