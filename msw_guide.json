@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T04:09:54-05:00",
+  "fetched_at": "2026-12-11T04:14:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder at a Discount",
-    "original_title": "Murder at a Discount",
+    "title": "Murder in White",
+    "original_title": "Murder in White",
     "season": 10,
-    "episode": 9,
-    "time": "3:21 AM",
-    "start_at": "2026-12-11T03:21:00-05:00",
-    "end_at": "2026-12-11T04:14:00-05:00",
-    "start_ms": 1796977260000,
-    "end_ms": 1796980440000,
-    "remaining": "5 min left",
+    "episode": 10,
+    "time": "4:14 AM",
+    "start_at": "2026-12-11T04:14:00-05:00",
+    "end_at": "2026-12-11T05:07:00-05:00",
+    "start_ms": 1796980440000,
+    "end_ms": 1796983620000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in White",
-      "original_title": "Murder in White",
-      "season": 10,
-      "episode": 10,
-      "time": "4:14 AM",
-      "start_at": "2026-12-11T04:14:00-05:00",
-      "end_at": "2026-12-11T05:07:00-05:00",
-      "start_ms": 1796980440000,
-      "end_ms": 1796983620000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Northern Explosion",
       "original_title": "Northern Explosion",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T11:13:00-05:00",
       "start_ms": 1797002400000,
       "end_ms": 1797005580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Trouble With Seth",
+      "original_title": "The Trouble With Seth",
+      "season": 10,
+      "episode": 18,
+      "time": "11:13 AM",
+      "start_at": "2026-12-11T11:13:00-05:00",
+      "end_at": "2026-12-11T12:05:00-05:00",
+      "start_ms": 1797005580000,
+      "end_ms": 1797008700000,
       "remaining": null,
       "status": "upcoming"
     }
