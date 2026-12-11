@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T22:04:51-05:00",
+  "fetched_at": "2026-12-10T22:09:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "For Whom the Ball Tolls",
-    "original_title": "For Whom the Ball Tolls",
+    "title": "The Legacy of Borbey House",
+    "original_title": "The Legacy of Borbey House",
     "season": 10,
-    "episode": 2,
-    "time": "9:12 PM",
-    "start_at": "2026-12-10T21:12:00-05:00",
-    "end_at": "2026-12-10T22:05:00-05:00",
-    "start_ms": 1796955120000,
-    "end_ms": 1796958300000,
-    "remaining": "1 min left",
+    "episode": 3,
+    "time": "10:05 PM",
+    "start_at": "2026-12-10T22:05:00-05:00",
+    "end_at": "2026-12-10T22:57:00-05:00",
+    "start_ms": 1796958300000,
+    "end_ms": 1796961420000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Legacy of Borbey House",
-      "original_title": "The Legacy of Borbey House",
-      "season": 10,
-      "episode": 3,
-      "time": "10:05 PM",
-      "start_at": "2026-12-10T22:05:00-05:00",
-      "end_at": "2026-12-10T22:57:00-05:00",
-      "start_ms": 1796958300000,
-      "end_ms": 1796961420000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Phantom Killer",
       "original_title": "The Phantom Killer",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T05:07:00-05:00",
       "start_ms": 1796980440000,
       "end_ms": 1796983620000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Northern Explosion",
+      "original_title": "Northern Explosion",
+      "season": 10,
+      "episode": 11,
+      "time": "5:07 AM",
+      "start_at": "2026-12-11T05:07:00-05:00",
+      "end_at": "2026-12-11T06:01:00-05:00",
+      "start_ms": 1796983620000,
+      "end_ms": 1796986860000,
       "remaining": null,
       "status": "upcoming"
     }
