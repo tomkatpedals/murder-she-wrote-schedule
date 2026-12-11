@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T05:04:54-05:00",
+  "fetched_at": "2026-12-11T05:09:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder in White",
-    "original_title": "Murder in White",
+    "title": "Northern Explosion",
+    "original_title": "Northern Explosion",
     "season": 10,
-    "episode": 10,
-    "time": "4:14 AM",
-    "start_at": "2026-12-11T04:14:00-05:00",
-    "end_at": "2026-12-11T05:07:00-05:00",
-    "start_ms": 1796980440000,
-    "end_ms": 1796983620000,
-    "remaining": "3 min left",
+    "episode": 11,
+    "time": "5:07 AM",
+    "start_at": "2026-12-11T05:07:00-05:00",
+    "end_at": "2026-12-11T06:01:00-05:00",
+    "start_ms": 1796983620000,
+    "end_ms": 1796986860000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Northern Explosion",
-      "original_title": "Northern Explosion",
-      "season": 10,
-      "episode": 11,
-      "time": "5:07 AM",
-      "start_at": "2026-12-11T05:07:00-05:00",
-      "end_at": "2026-12-11T06:01:00-05:00",
-      "start_ms": 1796983620000,
-      "end_ms": 1796986860000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Proof in the Pudding",
       "original_title": "Proof in the Pudding",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T12:05:00-05:00",
       "start_ms": 1797005580000,
       "end_ms": 1797008700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Roadkill",
+      "original_title": "Roadkill",
+      "season": 10,
+      "episode": 19,
+      "time": "12:05 PM",
+      "start_at": "2026-12-11T12:05:00-05:00",
+      "end_at": "2026-12-11T12:57:00-05:00",
+      "start_ms": 1797008700000,
+      "end_ms": 1797011820000,
       "remaining": null,
       "status": "upcoming"
     }
