@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-10T21:09:50-05:00",
+  "fetched_at": "2026-12-10T21:14:51-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death in Hong Kong",
-    "original_title": "Death in Hong Kong",
+    "title": "For Whom the Ball Tolls",
+    "original_title": "For Whom the Ball Tolls",
     "season": 10,
-    "episode": 1,
-    "time": "8:20 PM",
-    "start_at": "2026-12-10T20:20:00-05:00",
-    "end_at": "2026-12-10T21:12:00-05:00",
-    "start_ms": 1796952000000,
-    "end_ms": 1796955120000,
-    "remaining": "3 min left",
+    "episode": 2,
+    "time": "9:12 PM",
+    "start_at": "2026-12-10T21:12:00-05:00",
+    "end_at": "2026-12-10T22:05:00-05:00",
+    "start_ms": 1796955120000,
+    "end_ms": 1796958300000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "For Whom the Ball Tolls",
-      "original_title": "For Whom the Ball Tolls",
-      "season": 10,
-      "episode": 2,
-      "time": "9:12 PM",
-      "start_at": "2026-12-10T21:12:00-05:00",
-      "end_at": "2026-12-10T22:05:00-05:00",
-      "start_ms": 1796955120000,
-      "end_ms": 1796958300000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Legacy of Borbey House",
       "original_title": "The Legacy of Borbey House",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T04:14:00-05:00",
       "start_ms": 1796977260000,
       "end_ms": 1796980440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in White",
+      "original_title": "Murder in White",
+      "season": 10,
+      "episode": 10,
+      "time": "4:14 AM",
+      "start_at": "2026-12-11T04:14:00-05:00",
+      "end_at": "2026-12-11T05:07:00-05:00",
+      "start_ms": 1796980440000,
+      "end_ms": 1796983620000,
       "remaining": null,
       "status": "upcoming"
     }
