@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T00:39:50-05:00",
+  "fetched_at": "2026-12-11T00:44:50-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Virtual Murder",
-    "original_title": "A Virtual Murder",
+    "title": "Bloodlines",
+    "original_title": "Bloodlines",
     "season": 10,
-    "episode": 5,
-    "time": "11:50 PM",
-    "start_at": "2026-12-10T23:50:00-05:00",
-    "end_at": "2026-12-11T00:41:00-05:00",
-    "start_ms": 1796964600000,
-    "end_ms": 1796967660000,
-    "remaining": "2 min left",
+    "episode": 6,
+    "time": "12:41 AM",
+    "start_at": "2026-12-11T00:41:00-05:00",
+    "end_at": "2026-12-11T01:35:00-05:00",
+    "start_ms": 1796967660000,
+    "end_ms": 1796970900000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Bloodlines",
-      "original_title": "Bloodlines",
-      "season": 10,
-      "episode": 6,
-      "time": "12:41 AM",
-      "start_at": "2026-12-11T00:41:00-05:00",
-      "end_at": "2026-12-11T01:35:00-05:00",
-      "start_ms": 1796967660000,
-      "end_ms": 1796970900000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Killing in Cork",
       "original_title": "A Killing in Cork",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-11T07:45:00-05:00",
       "start_ms": 1796989920000,
       "end_ms": 1796993100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Deadly Assets",
+      "original_title": "Deadly Assets",
+      "season": 10,
+      "episode": 14,
+      "time": "7:45 AM",
+      "start_at": "2026-12-11T07:45:00-05:00",
+      "end_at": "2026-12-11T08:37:00-05:00",
+      "start_ms": 1796993100000,
+      "end_ms": 1796996220000,
       "remaining": null,
       "status": "upcoming"
     }
