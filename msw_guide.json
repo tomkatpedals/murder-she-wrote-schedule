@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T13:29:54-05:00",
+  "fetched_at": "2026-12-12T13:34:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Secret of Gila Junction",
-    "original_title": "The Secret of Gila Junction",
+    "title": "Nan's Ghost",
+    "original_title": "Nan's Ghost",
     "season": 12,
-    "episode": 3,
-    "time": "12:40 PM",
-    "start_at": "2026-12-12T12:40:00-05:00",
-    "end_at": "2026-12-12T13:33:00-05:00",
-    "start_ms": 1797097200000,
-    "end_ms": 1797100380000,
-    "remaining": "4 min left",
+    "episode": 6,
+    "time": "1:33 PM",
+    "start_at": "2026-12-12T13:33:00-05:00",
+    "end_at": "2026-12-12T14:26:00-05:00",
+    "start_ms": 1797100380000,
+    "end_ms": 1797103560000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Nan's Ghost",
-      "original_title": "Nan's Ghost",
-      "season": 12,
-      "episode": 6,
-      "time": "1:33 PM",
-      "start_at": "2026-12-12T13:33:00-05:00",
-      "end_at": "2026-12-12T14:26:00-05:00",
-      "start_ms": 1797100380000,
-      "end_ms": 1797103560000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Nan's Ghost",
       "original_title": "Nan's Ghost",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T20:27:00-05:00",
       "start_ms": 1797122160000,
       "end_ms": 1797125220000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in Tempo",
+      "original_title": "Murder in Tempo",
+      "season": 12,
+      "episode": 14,
+      "time": "8:27 PM",
+      "start_at": "2026-12-12T20:27:00-05:00",
+      "end_at": "2026-12-12T21:19:00-05:00",
+      "start_ms": 1797125220000,
+      "end_ms": 1797128340000,
       "remaining": null,
       "status": "upcoming"
     }
