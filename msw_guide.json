@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T06:24:54-05:00",
+  "fetched_at": "2026-12-12T06:29:54-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Dream Team",
-    "original_title": "The Dream Team",
+    "title": "School for Murder",
+    "original_title": "School for Murder",
     "season": 11,
-    "episode": 18,
-    "time": "5:37 AM",
-    "start_at": "2026-12-12T05:37:00-05:00",
-    "end_at": "2026-12-12T06:29:00-05:00",
-    "start_ms": 1797071820000,
-    "end_ms": 1797074940000,
-    "remaining": "5 min left",
+    "episode": 19,
+    "time": "6:29 AM",
+    "start_at": "2026-12-12T06:29:00-05:00",
+    "end_at": "2026-12-12T07:23:00-05:00",
+    "start_ms": 1797074940000,
+    "end_ms": 1797078180000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "School for Murder",
-      "original_title": "School for Murder",
-      "season": 11,
-      "episode": 19,
-      "time": "6:29 AM",
-      "start_at": "2026-12-12T06:29:00-05:00",
-      "end_at": "2026-12-12T07:23:00-05:00",
-      "start_ms": 1797074940000,
-      "end_ms": 1797078180000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Another Killing in Cork",
       "original_title": "Another Killing in Cork",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T13:33:00-05:00",
       "start_ms": 1797097200000,
       "end_ms": 1797100380000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Nan's Ghost",
+      "original_title": "Nan's Ghost",
+      "season": 12,
+      "episode": 6,
+      "time": "1:33 PM",
+      "start_at": "2026-12-12T13:33:00-05:00",
+      "end_at": "2026-12-12T14:26:00-05:00",
+      "start_ms": 1797100380000,
+      "end_ms": 1797103560000,
       "remaining": null,
       "status": "upcoming"
     }
