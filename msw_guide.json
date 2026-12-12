@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T21:39:53-05:00",
+  "fetched_at": "2026-12-11T21:44:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Crimson Harvest",
-    "original_title": "Crimson Harvest",
+    "title": "Murder by Twos",
+    "original_title": "Murder by Twos",
     "season": 11,
-    "episode": 8,
-    "time": "8:48 PM",
-    "start_at": "2026-12-11T20:48:00-05:00",
-    "end_at": "2026-12-11T21:42:00-05:00",
-    "start_ms": 1797040080000,
-    "end_ms": 1797043320000,
-    "remaining": "3 min left",
+    "episode": 9,
+    "time": "9:42 PM",
+    "start_at": "2026-12-11T21:42:00-05:00",
+    "end_at": "2026-12-11T22:36:00-05:00",
+    "start_ms": 1797043320000,
+    "end_ms": 1797046560000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder by Twos",
-      "original_title": "Murder by Twos",
-      "season": 11,
-      "episode": 9,
-      "time": "9:42 PM",
-      "start_at": "2026-12-11T21:42:00-05:00",
-      "end_at": "2026-12-11T22:36:00-05:00",
-      "start_ms": 1797043320000,
-      "end_ms": 1797046560000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder of the Month Club",
       "original_title": "Murder of the Month Club",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T04:47:00-05:00",
       "start_ms": 1797065580000,
       "end_ms": 1797068820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder a la Mode",
+      "original_title": "Murder a la Mode",
+      "season": 11,
+      "episode": 17,
+      "time": "4:47 AM",
+      "start_at": "2026-12-12T04:47:00-05:00",
+      "end_at": "2026-12-12T05:37:00-05:00",
+      "start_ms": 1797068820000,
+      "end_ms": 1797071820000,
       "remaining": null,
       "status": "upcoming"
     }
