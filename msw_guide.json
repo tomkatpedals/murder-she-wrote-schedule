@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T07:19:54-05:00",
+  "fetched_at": "2026-12-12T07:24:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "School for Murder",
-    "original_title": "School for Murder",
+    "title": "Another Killing in Cork",
+    "original_title": "Another Killing in Cork",
     "season": 11,
-    "episode": 19,
-    "time": "6:29 AM",
-    "start_at": "2026-12-12T06:29:00-05:00",
-    "end_at": "2026-12-12T07:23:00-05:00",
-    "start_ms": 1797074940000,
-    "end_ms": 1797078180000,
-    "remaining": "4 min left",
+    "episode": 20,
+    "time": "7:23 AM",
+    "start_at": "2026-12-12T07:23:00-05:00",
+    "end_at": "2026-12-12T08:16:00-05:00",
+    "start_ms": 1797078180000,
+    "end_ms": 1797081360000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Another Killing in Cork",
-      "original_title": "Another Killing in Cork",
-      "season": 11,
-      "episode": 20,
-      "time": "7:23 AM",
-      "start_at": "2026-12-12T07:23:00-05:00",
-      "end_at": "2026-12-12T08:16:00-05:00",
-      "start_ms": 1797078180000,
-      "end_ms": 1797081360000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Game, Set, Murder",
       "original_title": "Game, Set, Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T14:26:00-05:00",
       "start_ms": 1797100380000,
       "end_ms": 1797103560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Nan's Ghost",
+      "original_title": "Nan's Ghost",
+      "season": 12,
+      "episode": 7,
+      "time": "2:26 PM",
+      "start_at": "2026-12-12T14:26:00-05:00",
+      "end_at": "2026-12-12T15:17:00-05:00",
+      "start_ms": 1797103560000,
+      "end_ms": 1797106620000,
       "remaining": null,
       "status": "upcoming"
     }
