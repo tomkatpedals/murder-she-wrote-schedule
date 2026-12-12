@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T14:24:53-05:00",
+  "fetched_at": "2026-12-12T14:29:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
@@ -7,29 +7,16 @@
     "title": "Nan's Ghost",
     "original_title": "Nan's Ghost",
     "season": 12,
-    "episode": 6,
-    "time": "1:33 PM",
-    "start_at": "2026-12-12T13:33:00-05:00",
-    "end_at": "2026-12-12T14:26:00-05:00",
-    "start_ms": 1797100380000,
-    "end_ms": 1797103560000,
-    "remaining": "2 min left",
+    "episode": 7,
+    "time": "2:26 PM",
+    "start_at": "2026-12-12T14:26:00-05:00",
+    "end_at": "2026-12-12T15:17:00-05:00",
+    "start_ms": 1797103560000,
+    "end_ms": 1797106620000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Nan's Ghost",
-      "original_title": "Nan's Ghost",
-      "season": 12,
-      "episode": 7,
-      "time": "2:26 PM",
-      "start_at": "2026-12-12T14:26:00-05:00",
-      "end_at": "2026-12-12T15:17:00-05:00",
-      "start_ms": 1797103560000,
-      "end_ms": 1797106620000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Shooting in Rome",
       "original_title": "Shooting in Rome",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T21:19:00-05:00",
       "start_ms": 1797125220000,
       "end_ms": 1797128340000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Dark Side of the Door",
+      "original_title": "The Dark Side of the Door",
+      "season": 12,
+      "episode": 15,
+      "time": "9:19 PM",
+      "start_at": "2026-12-12T21:19:00-05:00",
+      "end_at": "2026-12-12T22:12:00-05:00",
+      "start_ms": 1797128340000,
+      "end_ms": 1797131520000,
       "remaining": null,
       "status": "upcoming"
     }
