@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T11:44:53-05:00",
+  "fetched_at": "2026-12-12T11:49:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Nailed",
-    "original_title": "Nailed",
+    "title": "A Quaking in Aspen",
+    "original_title": "A Quaking in Aspen",
     "season": 12,
-    "episode": 1,
-    "time": "10:53 AM",
-    "start_at": "2026-12-12T10:53:00-05:00",
-    "end_at": "2026-12-12T11:46:00-05:00",
-    "start_ms": 1797090780000,
-    "end_ms": 1797093960000,
-    "remaining": "2 min left",
+    "episode": 2,
+    "time": "11:46 AM",
+    "start_at": "2026-12-12T11:46:00-05:00",
+    "end_at": "2026-12-12T12:40:00-05:00",
+    "start_ms": 1797093960000,
+    "end_ms": 1797097200000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Quaking in Aspen",
-      "original_title": "A Quaking in Aspen",
-      "season": 12,
-      "episode": 2,
-      "time": "11:46 AM",
-      "start_at": "2026-12-12T11:46:00-05:00",
-      "end_at": "2026-12-12T12:40:00-05:00",
-      "start_ms": 1797093960000,
-      "end_ms": 1797097200000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Secret of Gila Junction",
       "original_title": "The Secret of Gila Junction",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T18:45:00-05:00",
       "start_ms": 1797115980000,
       "end_ms": 1797119100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Kendo Killing",
+      "original_title": "Kendo Killing",
+      "season": 12,
+      "episode": 12,
+      "time": "6:45 PM",
+      "start_at": "2026-12-12T18:45:00-05:00",
+      "end_at": "2026-12-12T19:36:00-05:00",
+      "start_ms": 1797119100000,
+      "end_ms": 1797122160000,
       "remaining": null,
       "status": "upcoming"
     }
