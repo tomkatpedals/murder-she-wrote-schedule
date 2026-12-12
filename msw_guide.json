@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T05:34:54-05:00",
+  "fetched_at": "2026-12-12T05:39:54-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder a la Mode",
-    "original_title": "Murder a la Mode",
+    "title": "The Dream Team",
+    "original_title": "The Dream Team",
     "season": 11,
-    "episode": 17,
-    "time": "4:47 AM",
-    "start_at": "2026-12-12T04:47:00-05:00",
-    "end_at": "2026-12-12T05:37:00-05:00",
-    "start_ms": 1797068820000,
-    "end_ms": 1797071820000,
-    "remaining": "3 min left",
+    "episode": 18,
+    "time": "5:37 AM",
+    "start_at": "2026-12-12T05:37:00-05:00",
+    "end_at": "2026-12-12T06:29:00-05:00",
+    "start_ms": 1797071820000,
+    "end_ms": 1797074940000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Dream Team",
-      "original_title": "The Dream Team",
-      "season": 11,
-      "episode": 18,
-      "time": "5:37 AM",
-      "start_at": "2026-12-12T05:37:00-05:00",
-      "end_at": "2026-12-12T06:29:00-05:00",
-      "start_ms": 1797071820000,
-      "end_ms": 1797074940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "School for Murder",
       "original_title": "School for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T12:40:00-05:00",
       "start_ms": 1797093960000,
       "end_ms": 1797097200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Secret of Gila Junction",
+      "original_title": "The Secret of Gila Junction",
+      "season": 12,
+      "episode": 3,
+      "time": "12:40 PM",
+      "start_at": "2026-12-12T12:40:00-05:00",
+      "end_at": "2026-12-12T13:33:00-05:00",
+      "start_ms": 1797097200000,
+      "end_ms": 1797100380000,
       "remaining": null,
       "status": "upcoming"
     }
