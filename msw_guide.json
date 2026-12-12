@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-11T22:34:52-05:00",
+  "fetched_at": "2026-12-11T22:39:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder by Twos",
-    "original_title": "Murder by Twos",
+    "title": "Murder of the Month Club",
+    "original_title": "Murder of the Month Club",
     "season": 11,
-    "episode": 9,
-    "time": "9:42 PM",
-    "start_at": "2026-12-11T21:42:00-05:00",
-    "end_at": "2026-12-11T22:36:00-05:00",
-    "start_ms": 1797043320000,
-    "end_ms": 1797046560000,
-    "remaining": "2 min left",
+    "episode": 10,
+    "time": "10:36 PM",
+    "start_at": "2026-12-11T22:36:00-05:00",
+    "end_at": "2026-12-11T23:29:00-05:00",
+    "start_ms": 1797046560000,
+    "end_ms": 1797049740000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder of the Month Club",
-      "original_title": "Murder of the Month Club",
-      "season": 11,
-      "episode": 10,
-      "time": "10:36 PM",
-      "start_at": "2026-12-11T22:36:00-05:00",
-      "end_at": "2026-12-11T23:29:00-05:00",
-      "start_ms": 1797046560000,
-      "end_ms": 1797049740000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "An Egg to Die For",
       "original_title": "An Egg to Die For",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T05:37:00-05:00",
       "start_ms": 1797068820000,
       "end_ms": 1797071820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Dream Team",
+      "original_title": "The Dream Team",
+      "season": 11,
+      "episode": 18,
+      "time": "5:37 AM",
+      "start_at": "2026-12-12T05:37:00-05:00",
+      "end_at": "2026-12-12T06:29:00-05:00",
+      "start_ms": 1797071820000,
+      "end_ms": 1797074940000,
       "remaining": null,
       "status": "upcoming"
     }
