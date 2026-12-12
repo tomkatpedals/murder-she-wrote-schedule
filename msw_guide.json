@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T01:09:53-05:00",
+  "fetched_at": "2026-12-12T01:14:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Scent of Murder",
-    "original_title": "The Scent of Murder",
+    "title": "Death 'n Denial",
+    "original_title": "Death 'n Denial",
     "season": 11,
-    "episode": 12,
-    "time": "12:23 AM",
-    "start_at": "2026-12-12T00:23:00-05:00",
-    "end_at": "2026-12-12T01:14:00-05:00",
-    "start_ms": 1797052980000,
-    "end_ms": 1797056040000,
-    "remaining": "5 min left",
+    "episode": 13,
+    "time": "1:14 AM",
+    "start_at": "2026-12-12T01:14:00-05:00",
+    "end_at": "2026-12-12T02:08:00-05:00",
+    "start_ms": 1797056040000,
+    "end_ms": 1797059280000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death 'n Denial",
-      "original_title": "Death 'n Denial",
-      "season": 11,
-      "episode": 13,
-      "time": "1:14 AM",
-      "start_at": "2026-12-12T01:14:00-05:00",
-      "end_at": "2026-12-12T02:08:00-05:00",
-      "start_ms": 1797056040000,
-      "end_ms": 1797059280000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in High-C",
       "original_title": "Murder in High-C",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T08:16:00-05:00",
       "start_ms": 1797078180000,
       "end_ms": 1797081360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Game, Set, Murder",
+      "original_title": "Game, Set, Murder",
+      "season": 11,
+      "episode": 21,
+      "time": "8:16 AM",
+      "start_at": "2026-12-12T08:16:00-05:00",
+      "end_at": "2026-12-12T09:08:00-05:00",
+      "start_ms": 1797081360000,
+      "end_ms": 1797084480000,
       "remaining": null,
       "status": "upcoming"
     }
