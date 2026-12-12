@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T02:59:53-05:00",
+  "fetched_at": "2026-12-12T03:04:52-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder in High-C",
-    "original_title": "Murder in High-C",
+    "title": "Twice Dead",
+    "original_title": "Twice Dead",
     "season": 11,
-    "episode": 14,
-    "time": "2:08 AM",
-    "start_at": "2026-12-12T02:08:00-05:00",
-    "end_at": "2026-12-12T03:01:00-05:00",
-    "start_ms": 1797059280000,
-    "end_ms": 1797062460000,
-    "remaining": "2 min left",
+    "episode": 15,
+    "time": "3:01 AM",
+    "start_at": "2026-12-12T03:01:00-05:00",
+    "end_at": "2026-12-12T03:53:00-05:00",
+    "start_ms": 1797062460000,
+    "end_ms": 1797065580000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Twice Dead",
-      "original_title": "Twice Dead",
-      "season": 11,
-      "episode": 15,
-      "time": "3:01 AM",
-      "start_at": "2026-12-12T03:01:00-05:00",
-      "end_at": "2026-12-12T03:53:00-05:00",
-      "start_ms": 1797062460000,
-      "end_ms": 1797065580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Film Flam",
       "original_title": "Film Flam",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T10:00:00-05:00",
       "start_ms": 1797084480000,
       "end_ms": 1797087600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Home Care",
+      "original_title": "Home Care",
+      "season": 12,
+      "episode": 5,
+      "time": "10:00 AM",
+      "start_at": "2026-12-12T10:00:00-05:00",
+      "end_at": "2026-12-12T10:53:00-05:00",
+      "start_ms": 1797087600000,
+      "end_ms": 1797090780000,
       "remaining": null,
       "status": "upcoming"
     }
