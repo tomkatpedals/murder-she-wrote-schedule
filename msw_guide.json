@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T09:59:53-05:00",
+  "fetched_at": "2026-12-12T10:04:54-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Big Easy Murder",
-    "original_title": "Big Easy Murder",
+    "title": "Home Care",
+    "original_title": "Home Care",
     "season": 12,
-    "episode": 4,
-    "time": "9:08 AM",
-    "start_at": "2026-12-12T09:08:00-05:00",
-    "end_at": "2026-12-12T10:00:00-05:00",
-    "start_ms": 1797084480000,
-    "end_ms": 1797087600000,
-    "remaining": "1 min left",
+    "episode": 5,
+    "time": "10:00 AM",
+    "start_at": "2026-12-12T10:00:00-05:00",
+    "end_at": "2026-12-12T10:53:00-05:00",
+    "start_ms": 1797087600000,
+    "end_ms": 1797090780000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Home Care",
-      "original_title": "Home Care",
-      "season": 12,
-      "episode": 5,
-      "time": "10:00 AM",
-      "start_at": "2026-12-12T10:00:00-05:00",
-      "end_at": "2026-12-12T10:53:00-05:00",
-      "start_ms": 1797087600000,
-      "end_ms": 1797090780000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Nailed",
       "original_title": "Nailed",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-12T17:02:00-05:00",
       "start_ms": 1797109800000,
       "end_ms": 1797112920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Frozen Stiff",
+      "original_title": "Frozen Stiff",
+      "season": 12,
+      "episode": 10,
+      "time": "5:02 PM",
+      "start_at": "2026-12-12T17:02:00-05:00",
+      "end_at": "2026-12-12T17:53:00-05:00",
+      "start_ms": 1797112920000,
+      "end_ms": 1797115980000,
       "remaining": null,
       "status": "upcoming"
     }
