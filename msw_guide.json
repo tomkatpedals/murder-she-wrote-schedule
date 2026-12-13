@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T13:10:01-05:00",
+  "fetched_at": "2026-12-13T13:15:00-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Hit, Run and Homicide",
-    "original_title": "Hit, Run and Homicide",
+    "title": "We're Off to Kill the Wizard",
+    "original_title": "We're Off to Kill the Wizard",
     "season": 1,
-    "episode": 8,
-    "time": "12:17 PM",
-    "start_at": "2026-12-13T12:17:00-05:00",
-    "end_at": "2026-12-13T13:11:00-05:00",
-    "start_ms": 1797182220000,
-    "end_ms": 1797185460000,
-    "remaining": "1 min left",
+    "episode": 9,
+    "time": "1:11 PM",
+    "start_at": "2026-12-13T13:11:00-05:00",
+    "end_at": "2026-12-13T14:05:00-05:00",
+    "start_ms": 1797185460000,
+    "end_ms": 1797188700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "We're Off to Kill the Wizard",
-      "original_title": "We're Off to Kill the Wizard",
-      "season": 1,
-      "episode": 9,
-      "time": "1:11 PM",
-      "start_at": "2026-12-13T13:11:00-05:00",
-      "end_at": "2026-12-13T14:05:00-05:00",
-      "start_ms": 1797185460000,
-      "end_ms": 1797188700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death Takes a Curtain Call",
       "original_title": "Death Takes a Curtain Call",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T20:25:00-05:00",
       "start_ms": 1797208260000,
       "end_ms": 1797211500000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Tough Guys Don't Die",
+      "original_title": "Tough Guys Don't Die",
+      "season": 1,
+      "episode": 17,
+      "time": "8:25 PM",
+      "start_at": "2026-12-13T20:25:00-05:00",
+      "end_at": "2026-12-13T21:19:00-05:00",
+      "start_ms": 1797211500000,
+      "end_ms": 1797214740000,
       "remaining": null,
       "status": "upcoming"
     }
