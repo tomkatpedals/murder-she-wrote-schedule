@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T05:59:58-05:00",
+  "fetched_at": "2026-12-13T06:04:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death by Demographics",
-    "original_title": "Death by Demographics",
-    "season": 12,
-    "episode": 24,
-    "time": "5:08 AM",
-    "start_at": "2026-12-13T05:08:00-05:00",
-    "end_at": "2026-12-13T06:00:00-05:00",
-    "start_ms": 1797156480000,
-    "end_ms": 1797159600000,
-    "remaining": "1 min left",
+    "title": "The Murder of Sherlock Holmes",
+    "original_title": "The Murder of Sherlock Holmes",
+    "season": 1,
+    "episode": 1,
+    "time": "6:00 AM",
+    "start_at": "2026-12-13T06:00:00-05:00",
+    "end_at": "2026-12-13T06:52:00-05:00",
+    "start_ms": 1797159600000,
+    "end_ms": 1797162720000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Murder of Sherlock Holmes",
-      "original_title": "The Murder of Sherlock Holmes",
-      "season": 1,
-      "episode": 1,
-      "time": "6:00 AM",
-      "start_at": "2026-12-13T06:00:00-05:00",
-      "end_at": "2026-12-13T06:52:00-05:00",
-      "start_ms": 1797159600000,
-      "end_ms": 1797162720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Murder of Sherlock Holmes",
       "original_title": "The Murder of Sherlock Holmes",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T13:11:00-05:00",
       "start_ms": 1797182220000,
       "end_ms": 1797185460000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "We're Off to Kill the Wizard",
+      "original_title": "We're Off to Kill the Wizard",
+      "season": 1,
+      "episode": 9,
+      "time": "1:11 PM",
+      "start_at": "2026-12-13T13:11:00-05:00",
+      "end_at": "2026-12-13T14:05:00-05:00",
+      "start_ms": 1797185460000,
+      "end_ms": 1797188700000,
       "remaining": null,
       "status": "upcoming"
     }
