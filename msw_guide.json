@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T18:35:00-05:00",
+  "fetched_at": "2026-12-13T18:40:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder to a Jazz Beat",
-    "original_title": "Murder to a Jazz Beat",
+    "title": "My Johnny Lies Over the Ocean",
+    "original_title": "My Johnny Lies Over the Ocean",
     "season": 1,
-    "episode": 14,
-    "time": "5:42 PM",
-    "start_at": "2026-12-13T17:42:00-05:00",
-    "end_at": "2026-12-13T18:36:00-05:00",
-    "start_ms": 1797201720000,
-    "end_ms": 1797204960000,
-    "remaining": "1 min left",
+    "episode": 15,
+    "time": "6:36 PM",
+    "start_at": "2026-12-13T18:36:00-05:00",
+    "end_at": "2026-12-13T19:31:00-05:00",
+    "start_ms": 1797204960000,
+    "end_ms": 1797208260000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "My Johnny Lies Over the Ocean",
-      "original_title": "My Johnny Lies Over the Ocean",
-      "season": 1,
-      "episode": 15,
-      "time": "6:36 PM",
-      "start_at": "2026-12-13T18:36:00-05:00",
-      "end_at": "2026-12-13T19:31:00-05:00",
-      "start_ms": 1797204960000,
-      "end_ms": 1797208260000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Paint Me a Murder",
       "original_title": "Paint Me a Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T01:51:00-05:00",
       "start_ms": 1797227820000,
       "end_ms": 1797231060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Funeral at Fifty-Mile",
+      "original_title": "Funeral at Fifty-Mile",
+      "season": 1,
+      "episode": 23,
+      "time": "1:51 AM",
+      "start_at": "2026-12-14T01:51:00-05:00",
+      "end_at": "2026-12-14T02:46:00-05:00",
+      "start_ms": 1797231060000,
+      "end_ms": 1797234360000,
       "remaining": null,
       "status": "upcoming"
     }
