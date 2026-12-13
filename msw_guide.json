@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T23:54:54-05:00",
+  "fetched_at": "2026-12-12T23:59:53-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Something Foul in Flappieville",
-    "original_title": "Something Foul in Flappieville",
+    "title": "Track of a Soldier",
+    "original_title": "Track of a Soldier",
     "season": 12,
-    "episode": 17,
-    "time": "11:04 PM",
-    "start_at": "2026-12-12T23:04:00-05:00",
-    "end_at": "2026-12-12T23:56:00-05:00",
-    "start_ms": 1797134640000,
-    "end_ms": 1797137760000,
-    "remaining": "2 min left",
+    "episode": 18,
+    "time": "11:56 PM",
+    "start_at": "2026-12-12T23:56:00-05:00",
+    "end_at": "2026-12-13T00:48:00-05:00",
+    "start_ms": 1797137760000,
+    "end_ms": 1797140880000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Track of a Soldier",
-      "original_title": "Track of a Soldier",
-      "season": 12,
-      "episode": 18,
-      "time": "11:56 PM",
-      "start_at": "2026-12-12T23:56:00-05:00",
-      "end_at": "2026-12-13T00:48:00-05:00",
-      "start_ms": 1797137760000,
-      "end_ms": 1797140880000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Evidence of Malice",
       "original_title": "Evidence of Malice",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T06:52:00-05:00",
       "start_ms": 1797159600000,
       "end_ms": 1797162720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Murder of Sherlock Holmes",
+      "original_title": "The Murder of Sherlock Holmes",
+      "season": 1,
+      "episode": 1,
+      "time": "6:52 AM",
+      "start_at": "2026-12-13T06:52:00-05:00",
+      "end_at": "2026-12-13T07:45:00-05:00",
+      "start_ms": 1797162720000,
+      "end_ms": 1797165900000,
       "remaining": null,
       "status": "upcoming"
     }
