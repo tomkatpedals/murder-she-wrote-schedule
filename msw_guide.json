@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T12:14:58-05:00",
+  "fetched_at": "2026-12-13T12:19:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Lovers and Other Killers",
-    "original_title": "Lovers and Other Killers",
+    "title": "Hit, Run and Homicide",
+    "original_title": "Hit, Run and Homicide",
     "season": 1,
-    "episode": 7,
-    "time": "11:22 AM",
-    "start_at": "2026-12-13T11:22:00-05:00",
-    "end_at": "2026-12-13T12:17:00-05:00",
-    "start_ms": 1797178920000,
-    "end_ms": 1797182220000,
-    "remaining": "3 min left",
+    "episode": 8,
+    "time": "12:17 PM",
+    "start_at": "2026-12-13T12:17:00-05:00",
+    "end_at": "2026-12-13T13:11:00-05:00",
+    "start_ms": 1797182220000,
+    "end_ms": 1797185460000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Hit, Run and Homicide",
-      "original_title": "Hit, Run and Homicide",
-      "season": 1,
-      "episode": 8,
-      "time": "12:17 PM",
-      "start_at": "2026-12-13T12:17:00-05:00",
-      "end_at": "2026-12-13T13:11:00-05:00",
-      "start_ms": 1797182220000,
-      "end_ms": 1797185460000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "We're Off to Kill the Wizard",
       "original_title": "We're Off to Kill the Wizard",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T19:31:00-05:00",
       "start_ms": 1797204960000,
       "end_ms": 1797208260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Paint Me a Murder",
+      "original_title": "Paint Me a Murder",
+      "season": 1,
+      "episode": 16,
+      "time": "7:31 PM",
+      "start_at": "2026-12-13T19:31:00-05:00",
+      "end_at": "2026-12-13T20:25:00-05:00",
+      "start_ms": 1797208260000,
+      "end_ms": 1797211500000,
       "remaining": null,
       "status": "upcoming"
     }
