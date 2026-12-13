@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-12T22:09:54-05:00",
+  "fetched_at": "2026-12-12T22:14:54-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Dark Side of the Door",
-    "original_title": "The Dark Side of the Door",
+    "title": "Murder Among Friends",
+    "original_title": "Murder Among Friends",
     "season": 12,
-    "episode": 15,
-    "time": "9:19 PM",
-    "start_at": "2026-12-12T21:19:00-05:00",
-    "end_at": "2026-12-12T22:12:00-05:00",
-    "start_ms": 1797128340000,
-    "end_ms": 1797131520000,
-    "remaining": "3 min left",
+    "episode": 16,
+    "time": "10:12 PM",
+    "start_at": "2026-12-12T22:12:00-05:00",
+    "end_at": "2026-12-12T23:04:00-05:00",
+    "start_ms": 1797131520000,
+    "end_ms": 1797134640000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder Among Friends",
-      "original_title": "Murder Among Friends",
-      "season": 12,
-      "episode": 16,
-      "time": "10:12 PM",
-      "start_at": "2026-12-12T22:12:00-05:00",
-      "end_at": "2026-12-12T23:04:00-05:00",
-      "start_ms": 1797131520000,
-      "end_ms": 1797134640000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Something Foul in Flappieville",
       "original_title": "Something Foul in Flappieville",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T05:08:00-05:00",
       "start_ms": 1797153360000,
       "end_ms": 1797156480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death by Demographics",
+      "original_title": "Death by Demographics",
+      "season": 12,
+      "episode": 24,
+      "time": "5:08 AM",
+      "start_at": "2026-12-13T05:08:00-05:00",
+      "end_at": "2026-12-13T06:00:00-05:00",
+      "start_ms": 1797156480000,
+      "end_ms": 1797159600000,
       "remaining": null,
       "status": "upcoming"
     }
