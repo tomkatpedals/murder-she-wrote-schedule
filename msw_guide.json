@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T04:14:56-05:00",
+  "fetched_at": "2026-12-13T04:19:56-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "What You Don't Know Can Kill You",
-    "original_title": "What You Don't Know Can Kill You",
+    "title": "Mrs. Parker's Revenge",
+    "original_title": "Mrs. Parker's Revenge",
     "season": 12,
-    "episode": 22,
-    "time": "3:24 AM",
-    "start_at": "2026-12-13T03:24:00-05:00",
-    "end_at": "2026-12-13T04:16:00-05:00",
-    "start_ms": 1797150240000,
-    "end_ms": 1797153360000,
-    "remaining": "2 min left",
+    "episode": 23,
+    "time": "4:16 AM",
+    "start_at": "2026-12-13T04:16:00-05:00",
+    "end_at": "2026-12-13T05:08:00-05:00",
+    "start_ms": 1797153360000,
+    "end_ms": 1797156480000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Mrs. Parker's Revenge",
-      "original_title": "Mrs. Parker's Revenge",
-      "season": 12,
-      "episode": 23,
-      "time": "4:16 AM",
-      "start_at": "2026-12-13T04:16:00-05:00",
-      "end_at": "2026-12-13T05:08:00-05:00",
-      "start_ms": 1797153360000,
-      "end_ms": 1797156480000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death by Demographics",
       "original_title": "Death by Demographics",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T11:22:00-05:00",
       "start_ms": 1797175680000,
       "end_ms": 1797178920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Lovers and Other Killers",
+      "original_title": "Lovers and Other Killers",
+      "season": 1,
+      "episode": 7,
+      "time": "11:22 AM",
+      "start_at": "2026-12-13T11:22:00-05:00",
+      "end_at": "2026-12-13T12:17:00-05:00",
+      "start_ms": 1797178920000,
+      "end_ms": 1797182220000,
       "remaining": null,
       "status": "upcoming"
     }
