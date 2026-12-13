@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T06:49:59-05:00",
+  "fetched_at": "2026-12-13T06:54:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
@@ -8,28 +8,15 @@
     "original_title": "The Murder of Sherlock Holmes",
     "season": 1,
     "episode": 1,
-    "time": "6:00 AM",
-    "start_at": "2026-12-13T06:00:00-05:00",
-    "end_at": "2026-12-13T06:52:00-05:00",
-    "start_ms": 1797159600000,
-    "end_ms": 1797162720000,
-    "remaining": "3 min left",
+    "time": "6:52 AM",
+    "start_at": "2026-12-13T06:52:00-05:00",
+    "end_at": "2026-12-13T07:45:00-05:00",
+    "start_ms": 1797162720000,
+    "end_ms": 1797165900000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Murder of Sherlock Holmes",
-      "original_title": "The Murder of Sherlock Holmes",
-      "season": 1,
-      "episode": 1,
-      "time": "6:52 AM",
-      "start_at": "2026-12-13T06:52:00-05:00",
-      "end_at": "2026-12-13T07:45:00-05:00",
-      "start_ms": 1797162720000,
-      "end_ms": 1797165900000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Deadly Lady",
       "original_title": "Deadly Lady",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T14:05:00-05:00",
       "start_ms": 1797185460000,
       "end_ms": 1797188700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death Takes a Curtain Call",
+      "original_title": "Death Takes a Curtain Call",
+      "season": 1,
+      "episode": 10,
+      "time": "2:05 PM",
+      "start_at": "2026-12-13T14:05:00-05:00",
+      "end_at": "2026-12-13T14:59:00-05:00",
+      "start_ms": 1797188700000,
+      "end_ms": 1797191940000,
       "remaining": null,
       "status": "upcoming"
     }
