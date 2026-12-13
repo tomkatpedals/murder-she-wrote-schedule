@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T14:00:00-05:00",
+  "fetched_at": "2026-12-13T14:10:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "We're Off to Kill the Wizard",
-    "original_title": "We're Off to Kill the Wizard",
+    "title": "Death Takes a Curtain Call",
+    "original_title": "Death Takes a Curtain Call",
     "season": 1,
-    "episode": 9,
-    "time": "1:11 PM",
-    "start_at": "2026-12-13T13:11:00-05:00",
-    "end_at": "2026-12-13T14:05:00-05:00",
-    "start_ms": 1797185460000,
-    "end_ms": 1797188700000,
-    "remaining": "5 min left",
+    "episode": 10,
+    "time": "2:05 PM",
+    "start_at": "2026-12-13T14:05:00-05:00",
+    "end_at": "2026-12-13T14:59:00-05:00",
+    "start_ms": 1797188700000,
+    "end_ms": 1797191940000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death Takes a Curtain Call",
-      "original_title": "Death Takes a Curtain Call",
-      "season": 1,
-      "episode": 10,
-      "time": "2:05 PM",
-      "start_at": "2026-12-13T14:05:00-05:00",
-      "end_at": "2026-12-13T14:59:00-05:00",
-      "start_ms": 1797188700000,
-      "end_ms": 1797191940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death Casts a Spell",
       "original_title": "Death Casts a Spell",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T21:19:00-05:00",
       "start_ms": 1797211500000,
       "end_ms": 1797214740000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Sudden Death",
+      "original_title": "Sudden Death",
+      "season": 1,
+      "episode": 18,
+      "time": "9:19 PM",
+      "start_at": "2026-12-13T21:19:00-05:00",
+      "end_at": "2026-12-13T22:13:00-05:00",
+      "start_ms": 1797214740000,
+      "end_ms": 1797217980000,
       "remaining": null,
       "status": "upcoming"
     }
