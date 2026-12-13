@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T05:04:57-05:00",
+  "fetched_at": "2026-12-13T05:09:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Mrs. Parker's Revenge",
-    "original_title": "Mrs. Parker's Revenge",
+    "title": "Death by Demographics",
+    "original_title": "Death by Demographics",
     "season": 12,
-    "episode": 23,
-    "time": "4:16 AM",
-    "start_at": "2026-12-13T04:16:00-05:00",
-    "end_at": "2026-12-13T05:08:00-05:00",
-    "start_ms": 1797153360000,
-    "end_ms": 1797156480000,
-    "remaining": "4 min left",
+    "episode": 24,
+    "time": "5:08 AM",
+    "start_at": "2026-12-13T05:08:00-05:00",
+    "end_at": "2026-12-13T06:00:00-05:00",
+    "start_ms": 1797156480000,
+    "end_ms": 1797159600000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death by Demographics",
-      "original_title": "Death by Demographics",
-      "season": 12,
-      "episode": 24,
-      "time": "5:08 AM",
-      "start_at": "2026-12-13T05:08:00-05:00",
-      "end_at": "2026-12-13T06:00:00-05:00",
-      "start_ms": 1797156480000,
-      "end_ms": 1797159600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Murder of Sherlock Holmes",
       "original_title": "The Murder of Sherlock Holmes",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T12:17:00-05:00",
       "start_ms": 1797178920000,
       "end_ms": 1797182220000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Hit, Run and Homicide",
+      "original_title": "Hit, Run and Homicide",
+      "season": 1,
+      "episode": 8,
+      "time": "12:17 PM",
+      "start_at": "2026-12-13T12:17:00-05:00",
+      "end_at": "2026-12-13T13:11:00-05:00",
+      "start_ms": 1797182220000,
+      "end_ms": 1797185460000,
       "remaining": null,
       "status": "upcoming"
     }
