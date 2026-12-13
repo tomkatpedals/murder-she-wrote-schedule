@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T09:29:58-05:00",
+  "fetched_at": "2026-12-13T09:44:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Birds of a Feather",
-    "original_title": "Birds of a Feather",
+    "title": "Hooray for Homicide",
+    "original_title": "Hooray for Homicide",
     "season": 1,
-    "episode": 4,
-    "time": "8:40 AM",
-    "start_at": "2026-12-13T08:40:00-05:00",
-    "end_at": "2026-12-13T09:34:00-05:00",
-    "start_ms": 1797169200000,
-    "end_ms": 1797172440000,
-    "remaining": "5 min left",
+    "episode": 5,
+    "time": "9:34 AM",
+    "start_at": "2026-12-13T09:34:00-05:00",
+    "end_at": "2026-12-13T10:28:00-05:00",
+    "start_ms": 1797172440000,
+    "end_ms": 1797175680000,
+    "remaining": "44 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Hooray for Homicide",
-      "original_title": "Hooray for Homicide",
-      "season": 1,
-      "episode": 5,
-      "time": "9:34 AM",
-      "start_at": "2026-12-13T09:34:00-05:00",
-      "end_at": "2026-12-13T10:28:00-05:00",
-      "start_ms": 1797172440000,
-      "end_ms": 1797175680000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "It's a Dog's Life",
       "original_title": "It's a Dog's Life",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T16:48:00-05:00",
       "start_ms": 1797195240000,
       "end_ms": 1797198480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Broadway Malady",
+      "original_title": "Broadway Malady",
+      "season": 1,
+      "episode": 13,
+      "time": "4:48 PM",
+      "start_at": "2026-12-13T16:48:00-05:00",
+      "end_at": "2026-12-13T17:42:00-05:00",
+      "start_ms": 1797198480000,
+      "end_ms": 1797201720000,
       "remaining": null,
       "status": "upcoming"
     }
