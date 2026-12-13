@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T08:39:58-05:00",
+  "fetched_at": "2026-12-13T08:44:58-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Deadly Lady",
-    "original_title": "Deadly Lady",
+    "title": "Birds of a Feather",
+    "original_title": "Birds of a Feather",
     "season": 1,
-    "episode": 3,
-    "time": "7:45 AM",
-    "start_at": "2026-12-13T07:45:00-05:00",
-    "end_at": "2026-12-13T08:40:00-05:00",
-    "start_ms": 1797165900000,
-    "end_ms": 1797169200000,
-    "remaining": "1 min left",
+    "episode": 4,
+    "time": "8:40 AM",
+    "start_at": "2026-12-13T08:40:00-05:00",
+    "end_at": "2026-12-13T09:34:00-05:00",
+    "start_ms": 1797169200000,
+    "end_ms": 1797172440000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Birds of a Feather",
-      "original_title": "Birds of a Feather",
-      "season": 1,
-      "episode": 4,
-      "time": "8:40 AM",
-      "start_at": "2026-12-13T08:40:00-05:00",
-      "end_at": "2026-12-13T09:34:00-05:00",
-      "start_ms": 1797169200000,
-      "end_ms": 1797172440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Hooray for Homicide",
       "original_title": "Hooray for Homicide",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-13T15:54:00-05:00",
       "start_ms": 1797191940000,
       "end_ms": 1797195240000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Capitol Offense",
+      "original_title": "Capitol Offense",
+      "season": 1,
+      "episode": 12,
+      "time": "3:54 PM",
+      "start_at": "2026-12-13T15:54:00-05:00",
+      "end_at": "2026-12-13T16:48:00-05:00",
+      "start_ms": 1797195240000,
+      "end_ms": 1797198480000,
       "remaining": null,
       "status": "upcoming"
     }
