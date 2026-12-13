@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T16:45:01-05:00",
+  "fetched_at": "2026-12-13T16:50:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Capitol Offense",
-    "original_title": "Capitol Offense",
+    "title": "Broadway Malady",
+    "original_title": "Broadway Malady",
     "season": 1,
-    "episode": 12,
-    "time": "3:54 PM",
-    "start_at": "2026-12-13T15:54:00-05:00",
-    "end_at": "2026-12-13T16:48:00-05:00",
-    "start_ms": 1797195240000,
-    "end_ms": 1797198480000,
-    "remaining": "3 min left",
+    "episode": 13,
+    "time": "4:48 PM",
+    "start_at": "2026-12-13T16:48:00-05:00",
+    "end_at": "2026-12-13T17:42:00-05:00",
+    "start_ms": 1797198480000,
+    "end_ms": 1797201720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Broadway Malady",
-      "original_title": "Broadway Malady",
-      "season": 1,
-      "episode": 13,
-      "time": "4:48 PM",
-      "start_at": "2026-12-13T16:48:00-05:00",
-      "end_at": "2026-12-13T17:42:00-05:00",
-      "start_ms": 1797198480000,
-      "end_ms": 1797201720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder to a Jazz Beat",
       "original_title": "Murder to a Jazz Beat",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T00:03:00-05:00",
       "start_ms": 1797221280000,
       "end_ms": 1797224580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Armed Response",
+      "original_title": "Armed Response",
+      "season": 1,
+      "episode": 21,
+      "time": "12:03 AM",
+      "start_at": "2026-12-14T00:03:00-05:00",
+      "end_at": "2026-12-14T00:57:00-05:00",
+      "start_ms": 1797224580000,
+      "end_ms": 1797227820000,
       "remaining": null,
       "status": "upcoming"
     }
