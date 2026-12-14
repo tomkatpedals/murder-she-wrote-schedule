@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T07:15:02-05:00",
+  "fetched_at": "2026-12-14T07:20:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Sing a Song of Murder",
-    "original_title": "Sing a Song of Murder",
+    "title": "Reflections of the Mind",
+    "original_title": "Reflections of the Mind",
     "season": 2,
-    "episode": 5,
-    "time": "6:22 AM",
-    "start_at": "2026-12-14T06:22:00-05:00",
-    "end_at": "2026-12-14T07:16:00-05:00",
-    "start_ms": 1797247320000,
-    "end_ms": 1797250560000,
-    "remaining": "1 min left",
+    "episode": 6,
+    "time": "7:16 AM",
+    "start_at": "2026-12-14T07:16:00-05:00",
+    "end_at": "2026-12-14T08:10:00-05:00",
+    "start_ms": 1797250560000,
+    "end_ms": 1797253800000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Reflections of the Mind",
-      "original_title": "Reflections of the Mind",
-      "season": 2,
-      "episode": 6,
-      "time": "7:16 AM",
-      "start_at": "2026-12-14T07:16:00-05:00",
-      "end_at": "2026-12-14T08:10:00-05:00",
-      "start_ms": 1797250560000,
-      "end_ms": 1797253800000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Lady in the Lake",
       "original_title": "A Lady in the Lake",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T14:26:00-05:00",
       "start_ms": 1797273240000,
       "end_ms": 1797276360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Keep the Home Fries Burning",
+      "original_title": "Keep the Home Fries Burning",
+      "season": 2,
+      "episode": 14,
+      "time": "2:26 PM",
+      "start_at": "2026-12-14T14:26:00-05:00",
+      "end_at": "2026-12-14T15:20:00-05:00",
+      "start_ms": 1797276360000,
+      "end_ms": 1797279600000,
       "remaining": null,
       "status": "upcoming"
     }
