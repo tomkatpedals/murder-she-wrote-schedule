@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T23:05:02-05:00",
+  "fetched_at": "2026-12-13T23:10:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Footnote to Murder",
-    "original_title": "Footnote to Murder",
+    "title": "Murder Takes the Bus",
+    "original_title": "Murder Takes the Bus",
     "season": 1,
-    "episode": 19,
-    "time": "10:13 PM",
-    "start_at": "2026-12-13T22:13:00-05:00",
-    "end_at": "2026-12-13T23:08:00-05:00",
-    "start_ms": 1797217980000,
-    "end_ms": 1797221280000,
-    "remaining": "3 min left",
+    "episode": 20,
+    "time": "11:08 PM",
+    "start_at": "2026-12-13T23:08:00-05:00",
+    "end_at": "2026-12-14T00:03:00-05:00",
+    "start_ms": 1797221280000,
+    "end_ms": 1797224580000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder Takes the Bus",
-      "original_title": "Murder Takes the Bus",
-      "season": 1,
-      "episode": 20,
-      "time": "11:08 PM",
-      "start_at": "2026-12-13T23:08:00-05:00",
-      "end_at": "2026-12-14T00:03:00-05:00",
-      "start_ms": 1797221280000,
-      "end_ms": 1797224580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Armed Response",
       "original_title": "Armed Response",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T06:22:00-05:00",
       "start_ms": 1797244080000,
       "end_ms": 1797247320000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Sing a Song of Murder",
+      "original_title": "Sing a Song of Murder",
+      "season": 2,
+      "episode": 5,
+      "time": "6:22 AM",
+      "start_at": "2026-12-14T06:22:00-05:00",
+      "end_at": "2026-12-14T07:16:00-05:00",
+      "start_ms": 1797247320000,
+      "end_ms": 1797250560000,
       "remaining": null,
       "status": "upcoming"
     }
