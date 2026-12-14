@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T01:50:02-05:00",
+  "fetched_at": "2026-12-14T01:55:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder at the Oasis",
-    "original_title": "Murder at the Oasis",
+    "title": "Funeral at Fifty-Mile",
+    "original_title": "Funeral at Fifty-Mile",
     "season": 1,
-    "episode": 22,
-    "time": "12:57 AM",
-    "start_at": "2026-12-14T00:57:00-05:00",
-    "end_at": "2026-12-14T01:51:00-05:00",
-    "start_ms": 1797227820000,
-    "end_ms": 1797231060000,
-    "remaining": "1 min left",
+    "episode": 23,
+    "time": "1:51 AM",
+    "start_at": "2026-12-14T01:51:00-05:00",
+    "end_at": "2026-12-14T02:46:00-05:00",
+    "start_ms": 1797231060000,
+    "end_ms": 1797234360000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Funeral at Fifty-Mile",
-      "original_title": "Funeral at Fifty-Mile",
-      "season": 1,
-      "episode": 23,
-      "time": "1:51 AM",
-      "start_at": "2026-12-14T01:51:00-05:00",
-      "end_at": "2026-12-14T02:46:00-05:00",
-      "start_ms": 1797231060000,
-      "end_ms": 1797234360000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Widow, Weep for Me",
       "original_title": "Widow, Weep for Me",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T09:04:00-05:00",
       "start_ms": 1797253800000,
       "end_ms": 1797257040000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dead Heat",
+      "original_title": "Dead Heat",
+      "season": 2,
+      "episode": 8,
+      "time": "9:04 AM",
+      "start_at": "2026-12-14T09:04:00-05:00",
+      "end_at": "2026-12-14T09:58:00-05:00",
+      "start_ms": 1797257040000,
+      "end_ms": 1797260280000,
       "remaining": null,
       "status": "upcoming"
     }
