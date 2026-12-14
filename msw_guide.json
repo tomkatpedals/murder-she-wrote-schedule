@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T11:45:01-05:00",
+  "fetched_at": "2026-12-14T11:50:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Sticks and Stones",
-    "original_title": "Sticks and Stones",
+    "title": "Murder Digs Deep",
+    "original_title": "Murder Digs Deep",
     "season": 2,
-    "episode": 10,
-    "time": "10:52 AM",
-    "start_at": "2026-12-14T10:52:00-05:00",
-    "end_at": "2026-12-14T11:46:00-05:00",
-    "start_ms": 1797263520000,
-    "end_ms": 1797266760000,
-    "remaining": "1 min left",
+    "episode": 11,
+    "time": "11:46 AM",
+    "start_at": "2026-12-14T11:46:00-05:00",
+    "end_at": "2026-12-14T12:40:00-05:00",
+    "start_ms": 1797266760000,
+    "end_ms": 1797270000000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder Digs Deep",
-      "original_title": "Murder Digs Deep",
-      "season": 2,
-      "episode": 11,
-      "time": "11:46 AM",
-      "start_at": "2026-12-14T11:46:00-05:00",
-      "end_at": "2026-12-14T12:40:00-05:00",
-      "start_ms": 1797266760000,
-      "end_ms": 1797270000000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder by Appointment Only",
       "original_title": "Murder by Appointment Only",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T18:56:00-05:00",
       "start_ms": 1797289320000,
       "end_ms": 1797292560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Christopher Bundy - Died on Sunday",
+      "original_title": "Christopher Bundy - Died on Sunday",
+      "season": 2,
+      "episode": 19,
+      "time": "6:56 PM",
+      "start_at": "2026-12-14T18:56:00-05:00",
+      "end_at": "2026-12-14T19:50:00-05:00",
+      "start_ms": 1797292560000,
+      "end_ms": 1797295800000,
       "remaining": null,
       "status": "upcoming"
     }
