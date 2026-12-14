@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-13T23:55:01-05:00",
+  "fetched_at": "2026-12-14T00:05:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder Takes the Bus",
-    "original_title": "Murder Takes the Bus",
+    "title": "Armed Response",
+    "original_title": "Armed Response",
     "season": 1,
-    "episode": 20,
-    "time": "11:08 PM",
-    "start_at": "2026-12-13T23:08:00-05:00",
-    "end_at": "2026-12-14T00:03:00-05:00",
-    "start_ms": 1797221280000,
-    "end_ms": 1797224580000,
-    "remaining": "8 min left",
+    "episode": 21,
+    "time": "12:03 AM",
+    "start_at": "2026-12-14T00:03:00-05:00",
+    "end_at": "2026-12-14T00:57:00-05:00",
+    "start_ms": 1797224580000,
+    "end_ms": 1797227820000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Armed Response",
-      "original_title": "Armed Response",
-      "season": 1,
-      "episode": 21,
-      "time": "12:03 AM",
-      "start_at": "2026-12-14T00:03:00-05:00",
-      "end_at": "2026-12-14T00:57:00-05:00",
-      "start_ms": 1797224580000,
-      "end_ms": 1797227820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder at the Oasis",
       "original_title": "Murder at the Oasis",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T07:16:00-05:00",
       "start_ms": 1797247320000,
       "end_ms": 1797250560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Reflections of the Mind",
+      "original_title": "Reflections of the Mind",
+      "season": 2,
+      "episode": 6,
+      "time": "7:16 AM",
+      "start_at": "2026-12-14T07:16:00-05:00",
+      "end_at": "2026-12-14T08:10:00-05:00",
+      "start_ms": 1797250560000,
+      "end_ms": 1797253800000,
       "remaining": null,
       "status": "upcoming"
     }
