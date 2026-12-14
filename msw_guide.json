@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T02:45:02-05:00",
+  "fetched_at": "2026-12-14T02:50:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Funeral at Fifty-Mile",
-    "original_title": "Funeral at Fifty-Mile",
-    "season": 1,
-    "episode": 23,
-    "time": "1:51 AM",
-    "start_at": "2026-12-14T01:51:00-05:00",
-    "end_at": "2026-12-14T02:46:00-05:00",
-    "start_ms": 1797231060000,
-    "end_ms": 1797234360000,
-    "remaining": "1 min left",
+    "title": "Widow, Weep for Me",
+    "original_title": "Widow, Weep for Me",
+    "season": 2,
+    "episode": 1,
+    "time": "2:46 AM",
+    "start_at": "2026-12-14T02:46:00-05:00",
+    "end_at": "2026-12-14T03:40:00-05:00",
+    "start_ms": 1797234360000,
+    "end_ms": 1797237600000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Widow, Weep for Me",
-      "original_title": "Widow, Weep for Me",
-      "season": 2,
-      "episode": 1,
-      "time": "2:46 AM",
-      "start_at": "2026-12-14T02:46:00-05:00",
-      "end_at": "2026-12-14T03:40:00-05:00",
-      "start_ms": 1797234360000,
-      "end_ms": 1797237600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Joshua Peabody Died Here ... Possibly",
       "original_title": "Joshua Peabody Died Here ... Possibly",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T09:58:00-05:00",
       "start_ms": 1797257040000,
       "end_ms": 1797260280000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Jessica Behind Bars",
+      "original_title": "Jessica Behind Bars",
+      "season": 2,
+      "episode": 9,
+      "time": "9:58 AM",
+      "start_at": "2026-12-14T09:58:00-05:00",
+      "end_at": "2026-12-14T10:52:00-05:00",
+      "start_ms": 1797260280000,
+      "end_ms": 1797263520000,
       "remaining": null,
       "status": "upcoming"
     }
