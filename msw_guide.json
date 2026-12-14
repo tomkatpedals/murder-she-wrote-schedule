@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T08:05:02-05:00",
+  "fetched_at": "2026-12-14T08:10:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Reflections of the Mind",
-    "original_title": "Reflections of the Mind",
+    "title": "A Lady in the Lake",
+    "original_title": "A Lady in the Lake",
     "season": 2,
-    "episode": 6,
-    "time": "7:16 AM",
-    "start_at": "2026-12-14T07:16:00-05:00",
-    "end_at": "2026-12-14T08:10:00-05:00",
-    "start_ms": 1797250560000,
-    "end_ms": 1797253800000,
-    "remaining": "5 min left",
+    "episode": 7,
+    "time": "8:10 AM",
+    "start_at": "2026-12-14T08:10:00-05:00",
+    "end_at": "2026-12-14T09:04:00-05:00",
+    "start_ms": 1797253800000,
+    "end_ms": 1797257040000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Lady in the Lake",
-      "original_title": "A Lady in the Lake",
-      "season": 2,
-      "episode": 7,
-      "time": "8:10 AM",
-      "start_at": "2026-12-14T08:10:00-05:00",
-      "end_at": "2026-12-14T09:04:00-05:00",
-      "start_ms": 1797253800000,
-      "end_ms": 1797257040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dead Heat",
       "original_title": "Dead Heat",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T15:20:00-05:00",
       "start_ms": 1797276360000,
       "end_ms": 1797279600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Powder Keg",
+      "original_title": "Powder Keg",
+      "season": 2,
+      "episode": 15,
+      "time": "3:20 PM",
+      "start_at": "2026-12-14T15:20:00-05:00",
+      "end_at": "2026-12-14T16:14:00-05:00",
+      "start_ms": 1797279600000,
+      "end_ms": 1797282840000,
       "remaining": null,
       "status": "upcoming"
     }
