@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T09:00:01-05:00",
+  "fetched_at": "2026-12-14T09:05:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Lady in the Lake",
-    "original_title": "A Lady in the Lake",
+    "title": "Dead Heat",
+    "original_title": "Dead Heat",
     "season": 2,
-    "episode": 7,
-    "time": "8:10 AM",
-    "start_at": "2026-12-14T08:10:00-05:00",
-    "end_at": "2026-12-14T09:04:00-05:00",
-    "start_ms": 1797253800000,
-    "end_ms": 1797257040000,
-    "remaining": "4 min left",
+    "episode": 8,
+    "time": "9:04 AM",
+    "start_at": "2026-12-14T09:04:00-05:00",
+    "end_at": "2026-12-14T09:58:00-05:00",
+    "start_ms": 1797257040000,
+    "end_ms": 1797260280000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Dead Heat",
-      "original_title": "Dead Heat",
-      "season": 2,
-      "episode": 8,
-      "time": "9:04 AM",
-      "start_at": "2026-12-14T09:04:00-05:00",
-      "end_at": "2026-12-14T09:58:00-05:00",
-      "start_ms": 1797257040000,
-      "end_ms": 1797260280000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Jessica Behind Bars",
       "original_title": "Jessica Behind Bars",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-14T16:14:00-05:00",
       "start_ms": 1797279600000,
       "end_ms": 1797282840000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in the Electric Cathedral",
+      "original_title": "Murder in the Electric Cathedral",
+      "season": 2,
+      "episode": 16,
+      "time": "4:14 PM",
+      "start_at": "2026-12-14T16:14:00-05:00",
+      "end_at": "2026-12-14T17:08:00-05:00",
+      "start_ms": 1797282840000,
+      "end_ms": 1797286080000,
       "remaining": null,
       "status": "upcoming"
     }
