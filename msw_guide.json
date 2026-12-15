@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T15:55:03-05:00",
+  "fetched_at": "2026-12-15T16:00:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "No Accounting for Murder",
-    "original_title": "No Accounting for Murder",
+    "title": "The Cemetery Vote",
+    "original_title": "The Cemetery Vote",
     "season": 3,
-    "episode": 19,
-    "time": "3:06 PM",
-    "start_at": "2026-12-15T15:06:00-05:00",
-    "end_at": "2026-12-15T15:59:00-05:00",
-    "start_ms": 1797365160000,
-    "end_ms": 1797368340000,
-    "remaining": "4 min left",
+    "episode": 20,
+    "time": "3:59 PM",
+    "start_at": "2026-12-15T15:59:00-05:00",
+    "end_at": "2026-12-15T16:53:00-05:00",
+    "start_ms": 1797368340000,
+    "end_ms": 1797371580000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Cemetery Vote",
-      "original_title": "The Cemetery Vote",
-      "season": 3,
-      "episode": 20,
-      "time": "3:59 PM",
-      "start_at": "2026-12-15T15:59:00-05:00",
-      "end_at": "2026-12-15T16:53:00-05:00",
-      "start_ms": 1797368340000,
-      "end_ms": 1797371580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Days Dwindle Down",
       "original_title": "The Days Dwindle Down",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T23:09:00-05:00",
       "start_ms": 1797390960000,
       "end_ms": 1797394140000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "It Runs in the Family",
+      "original_title": "It Runs in the Family",
+      "season": 4,
+      "episode": 6,
+      "time": "11:09 PM",
+      "start_at": "2026-12-15T23:09:00-05:00",
+      "end_at": "2026-12-16T00:03:00-05:00",
+      "start_ms": 1797394140000,
+      "end_ms": 1797397380000,
       "remaining": null,
       "status": "upcoming"
     }
