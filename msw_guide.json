@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T05:40:02-05:00",
+  "fetched_at": "2026-12-15T05:45:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Magnum on Ice",
-    "original_title": "Magnum on Ice",
+    "title": "Obituary for a Dead Anchor",
+    "original_title": "Obituary for a Dead Anchor",
     "season": 3,
-    "episode": 8,
-    "time": "4:47 AM",
-    "start_at": "2026-12-15T04:47:00-05:00",
-    "end_at": "2026-12-15T05:41:00-05:00",
-    "start_ms": 1797328020000,
-    "end_ms": 1797331260000,
-    "remaining": "1 min left",
+    "episode": 9,
+    "time": "5:41 AM",
+    "start_at": "2026-12-15T05:41:00-05:00",
+    "end_at": "2026-12-15T06:34:00-05:00",
+    "start_ms": 1797331260000,
+    "end_ms": 1797334440000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Obituary for a Dead Anchor",
-      "original_title": "Obituary for a Dead Anchor",
-      "season": 3,
-      "episode": 9,
-      "time": "5:41 AM",
-      "start_at": "2026-12-15T05:41:00-05:00",
-      "end_at": "2026-12-15T06:34:00-05:00",
-      "start_ms": 1797331260000,
-      "end_ms": 1797334440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Stage Struck",
       "original_title": "Stage Struck",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T13:18:00-05:00",
       "start_ms": 1797353760000,
       "end_ms": 1797358680000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Simon Says, Color Me Dead",
+      "original_title": "Simon Says, Color Me Dead",
+      "season": 3,
+      "episode": 17,
+      "time": "1:18 PM",
+      "start_at": "2026-12-15T13:18:00-05:00",
+      "end_at": "2026-12-15T14:12:00-05:00",
+      "start_ms": 1797358680000,
+      "end_ms": 1797361920000,
       "remaining": null,
       "status": "upcoming"
     }
