@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T16:50:03-05:00",
+  "fetched_at": "2026-12-15T16:55:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Cemetery Vote",
-    "original_title": "The Cemetery Vote",
+    "title": "The Days Dwindle Down",
+    "original_title": "The Days Dwindle Down",
     "season": 3,
-    "episode": 20,
-    "time": "3:59 PM",
-    "start_at": "2026-12-15T15:59:00-05:00",
-    "end_at": "2026-12-15T16:53:00-05:00",
-    "start_ms": 1797368340000,
-    "end_ms": 1797371580000,
-    "remaining": "3 min left",
+    "episode": 21,
+    "time": "4:53 PM",
+    "start_at": "2026-12-15T16:53:00-05:00",
+    "end_at": "2026-12-15T17:47:00-05:00",
+    "start_ms": 1797371580000,
+    "end_ms": 1797374820000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Days Dwindle Down",
-      "original_title": "The Days Dwindle Down",
-      "season": 3,
-      "episode": 21,
-      "time": "4:53 PM",
-      "start_at": "2026-12-15T16:53:00-05:00",
-      "end_at": "2026-12-15T17:47:00-05:00",
-      "start_ms": 1797371580000,
-      "end_ms": 1797374820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder, She Spoke",
       "original_title": "Murder, She Spoke",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T00:03:00-05:00",
       "start_ms": 1797394140000,
       "end_ms": 1797397380000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "If It's Thursday, It Must Be Beverly",
+      "original_title": "If It's Thursday, It Must Be Beverly",
+      "season": 4,
+      "episode": 7,
+      "time": "12:03 AM",
+      "start_at": "2026-12-16T00:03:00-05:00",
+      "end_at": "2026-12-16T00:57:00-05:00",
+      "start_ms": 1797397380000,
+      "end_ms": 1797400620000,
       "remaining": null,
       "status": "upcoming"
     }
