@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-14T22:30:02-05:00",
+  "fetched_at": "2026-12-14T22:35:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "If the Frame Fits",
-    "original_title": "If the Frame Fits",
-    "season": 2,
-    "episode": 22,
-    "time": "9:37 PM",
-    "start_at": "2026-12-14T21:37:00-05:00",
-    "end_at": "2026-12-14T22:31:00-05:00",
-    "start_ms": 1797302220000,
-    "end_ms": 1797305460000,
-    "remaining": "1 min left",
+    "title": "Death Stalks the Big Top Part 1",
+    "original_title": "Death Stalks the Big Top Part 1",
+    "season": 3,
+    "episode": 1,
+    "time": "10:31 PM",
+    "start_at": "2026-12-14T22:31:00-05:00",
+    "end_at": "2026-12-14T23:25:00-05:00",
+    "start_ms": 1797305460000,
+    "end_ms": 1797308700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death Stalks the Big Top Part 1",
-      "original_title": "Death Stalks the Big Top Part 1",
-      "season": 3,
-      "episode": 1,
-      "time": "10:31 PM",
-      "start_at": "2026-12-14T22:31:00-05:00",
-      "end_at": "2026-12-14T23:25:00-05:00",
-      "start_ms": 1797305460000,
-      "end_ms": 1797308700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death Stalks the Big Top Part 2",
       "original_title": "Death Stalks the Big Top Part 2",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T05:41:00-05:00",
       "start_ms": 1797328020000,
       "end_ms": 1797331260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Obituary for a Dead Anchor",
+      "original_title": "Obituary for a Dead Anchor",
+      "season": 3,
+      "episode": 9,
+      "time": "5:41 AM",
+      "start_at": "2026-12-15T05:41:00-05:00",
+      "end_at": "2026-12-15T06:34:00-05:00",
+      "start_ms": 1797331260000,
+      "end_ms": 1797334440000,
       "remaining": null,
       "status": "upcoming"
     }
