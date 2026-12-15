@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T06:30:02-05:00",
+  "fetched_at": "2026-12-15T06:35:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Obituary for a Dead Anchor",
-    "original_title": "Obituary for a Dead Anchor",
+    "title": "Stage Struck",
+    "original_title": "Stage Struck",
     "season": 3,
-    "episode": 9,
-    "time": "5:41 AM",
-    "start_at": "2026-12-15T05:41:00-05:00",
-    "end_at": "2026-12-15T06:34:00-05:00",
-    "start_ms": 1797331260000,
-    "end_ms": 1797334440000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "6:34 AM",
+    "start_at": "2026-12-15T06:34:00-05:00",
+    "end_at": "2026-12-15T07:28:00-05:00",
+    "start_ms": 1797334440000,
+    "end_ms": 1797337680000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Stage Struck",
-      "original_title": "Stage Struck",
-      "season": 3,
-      "episode": 10,
-      "time": "6:34 AM",
-      "start_at": "2026-12-15T06:34:00-05:00",
-      "end_at": "2026-12-15T07:28:00-05:00",
-      "start_ms": 1797334440000,
-      "end_ms": 1797337680000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Night of the Headless Horseman",
       "original_title": "Night of the Headless Horseman",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T14:12:00-05:00",
       "start_ms": 1797358680000,
       "end_ms": 1797361920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "No Laughing Murder",
+      "original_title": "No Laughing Murder",
+      "season": 3,
+      "episode": 18,
+      "time": "2:12 PM",
+      "start_at": "2026-12-15T14:12:00-05:00",
+      "end_at": "2026-12-15T15:06:00-05:00",
+      "start_ms": 1797361920000,
+      "end_ms": 1797365160000,
       "remaining": null,
       "status": "upcoming"
     }
