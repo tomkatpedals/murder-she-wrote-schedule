@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T00:15:02-05:00",
+  "fetched_at": "2026-12-15T00:20:01-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death Stalks the Big Top Part 2",
-    "original_title": "Death Stalks the Big Top Part 2",
+    "title": "Unfinished Business",
+    "original_title": "Unfinished Business",
     "season": 3,
-    "episode": 2,
-    "time": "11:25 PM",
-    "start_at": "2026-12-14T23:25:00-05:00",
-    "end_at": "2026-12-15T00:19:00-05:00",
-    "start_ms": 1797308700000,
-    "end_ms": 1797311940000,
-    "remaining": "4 min left",
+    "episode": 3,
+    "time": "12:19 AM",
+    "start_at": "2026-12-15T00:19:00-05:00",
+    "end_at": "2026-12-15T01:12:00-05:00",
+    "start_ms": 1797311940000,
+    "end_ms": 1797315120000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Unfinished Business",
-      "original_title": "Unfinished Business",
-      "season": 3,
-      "episode": 3,
-      "time": "12:19 AM",
-      "start_at": "2026-12-15T00:19:00-05:00",
-      "end_at": "2026-12-15T01:12:00-05:00",
-      "start_ms": 1797311940000,
-      "end_ms": 1797315120000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "One White Rose for Death",
       "original_title": "One White Rose for Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T07:28:00-05:00",
       "start_ms": 1797334440000,
       "end_ms": 1797337680000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Night of the Headless Horseman",
+      "original_title": "Night of the Headless Horseman",
+      "season": 3,
+      "episode": 11,
+      "time": "7:28 AM",
+      "start_at": "2026-12-15T07:28:00-05:00",
+      "end_at": "2026-12-15T08:22:00-05:00",
+      "start_ms": 1797337680000,
+      "end_ms": 1797340920000,
       "remaining": null,
       "status": "upcoming"
     }
