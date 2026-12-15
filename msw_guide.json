@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T14:10:02-05:00",
+  "fetched_at": "2026-12-15T14:15:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Simon Says, Color Me Dead",
-    "original_title": "Simon Says, Color Me Dead",
+    "title": "No Laughing Murder",
+    "original_title": "No Laughing Murder",
     "season": 3,
-    "episode": 17,
-    "time": "1:18 PM",
-    "start_at": "2026-12-15T13:18:00-05:00",
-    "end_at": "2026-12-15T14:12:00-05:00",
-    "start_ms": 1797358680000,
-    "end_ms": 1797361920000,
-    "remaining": "2 min left",
+    "episode": 18,
+    "time": "2:12 PM",
+    "start_at": "2026-12-15T14:12:00-05:00",
+    "end_at": "2026-12-15T15:06:00-05:00",
+    "start_ms": 1797361920000,
+    "end_ms": 1797365160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "No Laughing Murder",
-      "original_title": "No Laughing Murder",
-      "season": 3,
-      "episode": 18,
-      "time": "2:12 PM",
-      "start_at": "2026-12-15T14:12:00-05:00",
-      "end_at": "2026-12-15T15:06:00-05:00",
-      "start_ms": 1797361920000,
-      "end_ms": 1797365160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "No Accounting for Murder",
       "original_title": "No Accounting for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T21:22:00-05:00",
       "start_ms": 1797384480000,
       "end_ms": 1797387720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Old Habits Die Hard",
+      "original_title": "Old Habits Die Hard",
+      "season": 4,
+      "episode": 4,
+      "time": "9:22 PM",
+      "start_at": "2026-12-15T21:22:00-05:00",
+      "end_at": "2026-12-15T22:16:00-05:00",
+      "start_ms": 1797387720000,
+      "end_ms": 1797390960000,
       "remaining": null,
       "status": "upcoming"
     }
