@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T08:20:02-05:00",
+  "fetched_at": "2026-12-15T08:25:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Night of the Headless Horseman",
-    "original_title": "Night of the Headless Horseman",
+    "title": "The Corpse Flew First Class",
+    "original_title": "The Corpse Flew First Class",
     "season": 3,
-    "episode": 11,
-    "time": "7:28 AM",
-    "start_at": "2026-12-15T07:28:00-05:00",
-    "end_at": "2026-12-15T08:22:00-05:00",
-    "start_ms": 1797337680000,
-    "end_ms": 1797340920000,
-    "remaining": "2 min left",
+    "episode": 12,
+    "time": "8:22 AM",
+    "start_at": "2026-12-15T08:22:00-05:00",
+    "end_at": "2026-12-15T09:15:00-05:00",
+    "start_ms": 1797340920000,
+    "end_ms": 1797344100000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Corpse Flew First Class",
-      "original_title": "The Corpse Flew First Class",
-      "season": 3,
-      "episode": 12,
-      "time": "8:22 AM",
-      "start_at": "2026-12-15T08:22:00-05:00",
-      "end_at": "2026-12-15T09:15:00-05:00",
-      "start_ms": 1797340920000,
-      "end_ms": 1797344100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Crossed Up",
       "original_title": "Crossed Up",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T15:59:00-05:00",
       "start_ms": 1797365160000,
       "end_ms": 1797368340000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Cemetery Vote",
+      "original_title": "The Cemetery Vote",
+      "season": 3,
+      "episode": 20,
+      "time": "3:59 PM",
+      "start_at": "2026-12-15T15:59:00-05:00",
+      "end_at": "2026-12-15T16:53:00-05:00",
+      "start_ms": 1797368340000,
+      "end_ms": 1797371580000,
       "remaining": null,
       "status": "upcoming"
     }
