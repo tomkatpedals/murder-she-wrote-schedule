@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T11:55:03-05:00",
+  "fetched_at": "2026-12-15T12:00:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Bottom Line Is Murder",
-    "original_title": "The Bottom Line Is Murder",
+    "title": "Death Takes a Dive",
+    "original_title": "Death Takes a Dive",
     "season": 3,
-    "episode": 15,
-    "time": "11:03 AM",
-    "start_at": "2026-12-15T11:03:00-05:00",
-    "end_at": "2026-12-15T11:56:00-05:00",
-    "start_ms": 1797350580000,
-    "end_ms": 1797353760000,
-    "remaining": "1 min left",
+    "episode": 16,
+    "time": "11:56 AM",
+    "start_at": "2026-12-15T11:56:00-05:00",
+    "end_at": "2026-12-15T13:18:00-05:00",
+    "start_ms": 1797353760000,
+    "end_ms": 1797358680000,
+    "remaining": "1 hr 18 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death Takes a Dive",
-      "original_title": "Death Takes a Dive",
-      "season": 3,
-      "episode": 16,
-      "time": "11:56 AM",
-      "start_at": "2026-12-15T11:56:00-05:00",
-      "end_at": "2026-12-15T13:18:00-05:00",
-      "start_ms": 1797353760000,
-      "end_ms": 1797358680000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Simon Says, Color Me Dead",
       "original_title": "Simon Says, Color Me Dead",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-15T19:34:00-05:00",
       "start_ms": 1797378000000,
       "end_ms": 1797381240000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "When Thieves Fall Out",
+      "original_title": "When Thieves Fall Out",
+      "season": 4,
+      "episode": 2,
+      "time": "7:34 PM",
+      "start_at": "2026-12-15T19:34:00-05:00",
+      "end_at": "2026-12-15T20:28:00-05:00",
+      "start_ms": 1797381240000,
+      "end_ms": 1797384480000,
       "remaining": null,
       "status": "upcoming"
     }
