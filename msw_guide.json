@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T04:30:03-05:00",
+  "fetched_at": "2026-12-16T04:35:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Doom With a View",
-    "original_title": "Doom With a View",
+    "title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
+    "original_title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
     "season": 4,
-    "episode": 11,
-    "time": "3:38 AM",
-    "start_at": "2026-12-16T03:38:00-05:00",
-    "end_at": "2026-12-16T04:31:00-05:00",
-    "start_ms": 1797410280000,
-    "end_ms": 1797413460000,
-    "remaining": "1 min left",
+    "episode": 12,
+    "time": "4:31 AM",
+    "start_at": "2026-12-16T04:31:00-05:00",
+    "end_at": "2026-12-16T05:25:00-05:00",
+    "start_ms": 1797413460000,
+    "end_ms": 1797416700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
-      "original_title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
-      "season": 4,
-      "episode": 12,
-      "time": "4:31 AM",
-      "start_at": "2026-12-16T04:31:00-05:00",
-      "end_at": "2026-12-16T05:25:00-05:00",
-      "start_ms": 1797413460000,
-      "end_ms": 1797416700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Harbinger of Death",
       "original_title": "Harbinger of Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T11:41:00-05:00",
       "start_ms": 1797436080000,
       "end_ms": 1797439260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Showdown in Saskatchewan",
+      "original_title": "Showdown in Saskatchewan",
+      "season": 4,
+      "episode": 20,
+      "time": "11:41 AM",
+      "start_at": "2026-12-16T11:41:00-05:00",
+      "end_at": "2026-12-16T12:35:00-05:00",
+      "start_ms": 1797439260000,
+      "end_ms": 1797442500000,
       "remaining": null,
       "status": "upcoming"
     }
