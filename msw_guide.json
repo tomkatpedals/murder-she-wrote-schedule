@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T06:15:04-05:00",
+  "fetched_at": "2026-12-16T06:20:07-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Harbinger of Death",
-    "original_title": "Harbinger of Death",
+    "title": "Curse of the Daanau",
+    "original_title": "Curse of the Daanau",
     "season": 4,
-    "episode": 13,
-    "time": "5:25 AM",
-    "start_at": "2026-12-16T05:25:00-05:00",
-    "end_at": "2026-12-16T06:19:00-05:00",
-    "start_ms": 1797416700000,
-    "end_ms": 1797419940000,
-    "remaining": "4 min left",
+    "episode": 14,
+    "time": "6:19 AM",
+    "start_at": "2026-12-16T06:19:00-05:00",
+    "end_at": "2026-12-16T07:12:00-05:00",
+    "start_ms": 1797419940000,
+    "end_ms": 1797423120000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Curse of the Daanau",
-      "original_title": "Curse of the Daanau",
-      "season": 4,
-      "episode": 14,
-      "time": "6:19 AM",
-      "start_at": "2026-12-16T06:19:00-05:00",
-      "end_at": "2026-12-16T07:12:00-05:00",
-      "start_ms": 1797419940000,
-      "end_ms": 1797423120000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Mourning Among the Wisterias",
       "original_title": "Mourning Among the Wisterias",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T13:29:00-05:00",
       "start_ms": 1797442500000,
       "end_ms": 1797445740000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Body Politic",
+      "original_title": "The Body Politic",
+      "season": 4,
+      "episode": 22,
+      "time": "1:29 PM",
+      "start_at": "2026-12-16T13:29:00-05:00",
+      "end_at": "2026-12-16T14:22:00-05:00",
+      "start_ms": 1797445740000,
+      "end_ms": 1797448920000,
       "remaining": null,
       "status": "upcoming"
     }
