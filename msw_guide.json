@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-15T21:15:03-05:00",
+  "fetched_at": "2026-12-15T21:25:02-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Witness for the Defense",
-    "original_title": "Witness for the Defense",
+    "title": "Old Habits Die Hard",
+    "original_title": "Old Habits Die Hard",
     "season": 4,
-    "episode": 3,
-    "time": "8:28 PM",
-    "start_at": "2026-12-15T20:28:00-05:00",
-    "end_at": "2026-12-15T21:22:00-05:00",
-    "start_ms": 1797384480000,
-    "end_ms": 1797387720000,
-    "remaining": "7 min left",
+    "episode": 4,
+    "time": "9:22 PM",
+    "start_at": "2026-12-15T21:22:00-05:00",
+    "end_at": "2026-12-15T22:16:00-05:00",
+    "start_ms": 1797387720000,
+    "end_ms": 1797390960000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Old Habits Die Hard",
-      "original_title": "Old Habits Die Hard",
-      "season": 4,
-      "episode": 4,
-      "time": "9:22 PM",
-      "start_at": "2026-12-15T21:22:00-05:00",
-      "end_at": "2026-12-15T22:16:00-05:00",
-      "start_ms": 1797387720000,
-      "end_ms": 1797390960000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Way to Dusty Death",
       "original_title": "The Way to Dusty Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T04:31:00-05:00",
       "start_ms": 1797410280000,
       "end_ms": 1797413460000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
+      "original_title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
+      "season": 4,
+      "episode": 12,
+      "time": "4:31 AM",
+      "start_at": "2026-12-16T04:31:00-05:00",
+      "end_at": "2026-12-16T05:25:00-05:00",
+      "start_ms": 1797413460000,
+      "end_ms": 1797416700000,
       "remaining": null,
       "status": "upcoming"
     }
