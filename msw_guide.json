@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T08:05:03-05:00",
+  "fetched_at": "2026-12-16T08:10:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Mourning Among the Wisterias",
-    "original_title": "Mourning Among the Wisterias",
+    "title": "Murder Through the Looking Glass",
+    "original_title": "Murder Through the Looking Glass",
     "season": 4,
-    "episode": 15,
-    "time": "7:12 AM",
-    "start_at": "2026-12-16T07:12:00-05:00",
-    "end_at": "2026-12-16T08:07:00-05:00",
-    "start_ms": 1797423120000,
-    "end_ms": 1797426420000,
-    "remaining": "2 min left",
+    "episode": 16,
+    "time": "8:07 AM",
+    "start_at": "2026-12-16T08:07:00-05:00",
+    "end_at": "2026-12-16T09:00:00-05:00",
+    "start_ms": 1797426420000,
+    "end_ms": 1797429600000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder Through the Looking Glass",
-      "original_title": "Murder Through the Looking Glass",
-      "season": 4,
-      "episode": 16,
-      "time": "8:07 AM",
-      "start_at": "2026-12-16T08:07:00-05:00",
-      "end_at": "2026-12-16T09:00:00-05:00",
-      "start_ms": 1797426420000,
-      "end_ms": 1797429600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Very Good Year for Murder",
       "original_title": "A Very Good Year for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T15:15:00-05:00",
       "start_ms": 1797448920000,
       "end_ms": 1797452100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Little Night Work",
+      "original_title": "A Little Night Work",
+      "season": 5,
+      "episode": 2,
+      "time": "3:15 PM",
+      "start_at": "2026-12-16T15:15:00-05:00",
+      "end_at": "2026-12-16T16:09:00-05:00",
+      "start_ms": 1797452100000,
+      "end_ms": 1797455340000,
       "remaining": null,
       "status": "upcoming"
     }
