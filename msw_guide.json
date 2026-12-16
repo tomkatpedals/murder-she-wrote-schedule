@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T14:20:04-05:00",
+  "fetched_at": "2026-12-16T14:25:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Body Politic",
-    "original_title": "The Body Politic",
-    "season": 4,
-    "episode": 22,
-    "time": "1:29 PM",
-    "start_at": "2026-12-16T13:29:00-05:00",
-    "end_at": "2026-12-16T14:22:00-05:00",
-    "start_ms": 1797445740000,
-    "end_ms": 1797448920000,
-    "remaining": "2 min left",
+    "title": "J.B. ... As in Jailbird",
+    "original_title": "J.B. ... As in Jailbird",
+    "season": 5,
+    "episode": 1,
+    "time": "2:22 PM",
+    "start_at": "2026-12-16T14:22:00-05:00",
+    "end_at": "2026-12-16T15:15:00-05:00",
+    "start_ms": 1797448920000,
+    "end_ms": 1797452100000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "J.B. ... As in Jailbird",
-      "original_title": "J.B. ... As in Jailbird",
-      "season": 5,
-      "episode": 1,
-      "time": "2:22 PM",
-      "start_at": "2026-12-16T14:22:00-05:00",
-      "end_at": "2026-12-16T15:15:00-05:00",
-      "start_ms": 1797448920000,
-      "end_ms": 1797452100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Little Night Work",
       "original_title": "A Little Night Work",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T21:32:00-05:00",
       "start_ms": 1797471480000,
       "end_ms": 1797474720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Something Borrowed, Someone Blue",
+      "original_title": "Something Borrowed, Someone Blue",
+      "season": 5,
+      "episode": 9,
+      "time": "9:32 PM",
+      "start_at": "2026-12-16T21:32:00-05:00",
+      "end_at": "2026-12-16T22:25:00-05:00",
+      "start_ms": 1797474720000,
+      "end_ms": 1797477900000,
       "remaining": null,
       "status": "upcoming"
     }
