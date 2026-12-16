@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T03:35:04-05:00",
+  "fetched_at": "2026-12-16T03:40:04-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Indian Giver",
-    "original_title": "Indian Giver",
+    "title": "Doom With a View",
+    "original_title": "Doom With a View",
     "season": 4,
-    "episode": 10,
-    "time": "2:44 AM",
-    "start_at": "2026-12-16T02:44:00-05:00",
-    "end_at": "2026-12-16T03:38:00-05:00",
-    "start_ms": 1797407040000,
-    "end_ms": 1797410280000,
-    "remaining": "3 min left",
+    "episode": 11,
+    "time": "3:38 AM",
+    "start_at": "2026-12-16T03:38:00-05:00",
+    "end_at": "2026-12-16T04:31:00-05:00",
+    "start_ms": 1797410280000,
+    "end_ms": 1797413460000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Doom With a View",
-      "original_title": "Doom With a View",
-      "season": 4,
-      "episode": 11,
-      "time": "3:38 AM",
-      "start_at": "2026-12-16T03:38:00-05:00",
-      "end_at": "2026-12-16T04:31:00-05:00",
-      "start_ms": 1797410280000,
-      "end_ms": 1797413460000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
       "original_title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T10:48:00-05:00",
       "start_ms": 1797432840000,
       "end_ms": 1797436080000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Just Another Fish Story",
+      "original_title": "Just Another Fish Story",
+      "season": 4,
+      "episode": 19,
+      "time": "10:48 AM",
+      "start_at": "2026-12-16T10:48:00-05:00",
+      "end_at": "2026-12-16T11:41:00-05:00",
+      "start_ms": 1797436080000,
+      "end_ms": 1797439260000,
       "remaining": null,
       "status": "upcoming"
     }
