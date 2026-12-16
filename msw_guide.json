@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T02:40:03-05:00",
+  "fetched_at": "2026-12-16T02:45:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Trouble in Eden",
-    "original_title": "Trouble in Eden",
+    "title": "Indian Giver",
+    "original_title": "Indian Giver",
     "season": 4,
-    "episode": 9,
-    "time": "1:50 AM",
-    "start_at": "2026-12-16T01:50:00-05:00",
-    "end_at": "2026-12-16T02:44:00-05:00",
-    "start_ms": 1797403800000,
-    "end_ms": 1797407040000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "2:44 AM",
+    "start_at": "2026-12-16T02:44:00-05:00",
+    "end_at": "2026-12-16T03:38:00-05:00",
+    "start_ms": 1797407040000,
+    "end_ms": 1797410280000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Indian Giver",
-      "original_title": "Indian Giver",
-      "season": 4,
-      "episode": 10,
-      "time": "2:44 AM",
-      "start_at": "2026-12-16T02:44:00-05:00",
-      "end_at": "2026-12-16T03:38:00-05:00",
-      "start_ms": 1797407040000,
-      "end_ms": 1797410280000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Doom With a View",
       "original_title": "Doom With a View",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T09:54:00-05:00",
       "start_ms": 1797429600000,
       "end_ms": 1797432840000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Benedict Arnold Slipped Here",
+      "original_title": "Benedict Arnold Slipped Here",
+      "season": 4,
+      "episode": 18,
+      "time": "9:54 AM",
+      "start_at": "2026-12-16T09:54:00-05:00",
+      "end_at": "2026-12-16T10:48:00-05:00",
+      "start_ms": 1797432840000,
+      "end_ms": 1797436080000,
       "remaining": null,
       "status": "upcoming"
     }
