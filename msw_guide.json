@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T01:45:03-05:00",
+  "fetched_at": "2026-12-16T01:50:04-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Steal Me a Story",
-    "original_title": "Steal Me a Story",
+    "title": "Trouble in Eden",
+    "original_title": "Trouble in Eden",
     "season": 4,
-    "episode": 8,
-    "time": "12:57 AM",
-    "start_at": "2026-12-16T00:57:00-05:00",
-    "end_at": "2026-12-16T01:50:00-05:00",
-    "start_ms": 1797400620000,
-    "end_ms": 1797403800000,
-    "remaining": "5 min left",
+    "episode": 9,
+    "time": "1:50 AM",
+    "start_at": "2026-12-16T01:50:00-05:00",
+    "end_at": "2026-12-16T02:44:00-05:00",
+    "start_ms": 1797403800000,
+    "end_ms": 1797407040000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Trouble in Eden",
-      "original_title": "Trouble in Eden",
-      "season": 4,
-      "episode": 9,
-      "time": "1:50 AM",
-      "start_at": "2026-12-16T01:50:00-05:00",
-      "end_at": "2026-12-16T02:44:00-05:00",
-      "start_ms": 1797403800000,
-      "end_ms": 1797407040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Indian Giver",
       "original_title": "Indian Giver",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T09:00:00-05:00",
       "start_ms": 1797426420000,
       "end_ms": 1797429600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Very Good Year for Murder",
+      "original_title": "A Very Good Year for Murder",
+      "season": 4,
+      "episode": 17,
+      "time": "9:00 AM",
+      "start_at": "2026-12-16T09:00:00-05:00",
+      "end_at": "2026-12-16T09:54:00-05:00",
+      "start_ms": 1797429600000,
+      "end_ms": 1797432840000,
       "remaining": null,
       "status": "upcoming"
     }
