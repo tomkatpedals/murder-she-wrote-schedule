@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T05:20:04-05:00",
+  "fetched_at": "2026-12-16T05:25:03-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
-    "original_title": "Who Threw the Barbitals in Mrs. Fletcher's Chowder?",
+    "title": "Harbinger of Death",
+    "original_title": "Harbinger of Death",
     "season": 4,
-    "episode": 12,
-    "time": "4:31 AM",
-    "start_at": "2026-12-16T04:31:00-05:00",
-    "end_at": "2026-12-16T05:25:00-05:00",
-    "start_ms": 1797413460000,
-    "end_ms": 1797416700000,
-    "remaining": "5 min left",
+    "episode": 13,
+    "time": "5:25 AM",
+    "start_at": "2026-12-16T05:25:00-05:00",
+    "end_at": "2026-12-16T06:19:00-05:00",
+    "start_ms": 1797416700000,
+    "end_ms": 1797419940000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Harbinger of Death",
-      "original_title": "Harbinger of Death",
-      "season": 4,
-      "episode": 13,
-      "time": "5:25 AM",
-      "start_at": "2026-12-16T05:25:00-05:00",
-      "end_at": "2026-12-16T06:19:00-05:00",
-      "start_ms": 1797416700000,
-      "end_ms": 1797419940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Curse of the Daanau",
       "original_title": "Curse of the Daanau",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T12:35:00-05:00",
       "start_ms": 1797439260000,
       "end_ms": 1797442500000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Deadpan",
+      "original_title": "Deadpan",
+      "season": 4,
+      "episode": 21,
+      "time": "12:35 PM",
+      "start_at": "2026-12-16T12:35:00-05:00",
+      "end_at": "2026-12-16T13:29:00-05:00",
+      "start_ms": 1797442500000,
+      "end_ms": 1797445740000,
       "remaining": null,
       "status": "upcoming"
     }
