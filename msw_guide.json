@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T08:55:04-05:00",
+  "fetched_at": "2026-12-16T09:00:04-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder Through the Looking Glass",
-    "original_title": "Murder Through the Looking Glass",
+    "title": "A Very Good Year for Murder",
+    "original_title": "A Very Good Year for Murder",
     "season": 4,
-    "episode": 16,
-    "time": "8:07 AM",
-    "start_at": "2026-12-16T08:07:00-05:00",
-    "end_at": "2026-12-16T09:00:00-05:00",
-    "start_ms": 1797426420000,
-    "end_ms": 1797429600000,
-    "remaining": "5 min left",
+    "episode": 17,
+    "time": "9:00 AM",
+    "start_at": "2026-12-16T09:00:00-05:00",
+    "end_at": "2026-12-16T09:54:00-05:00",
+    "start_ms": 1797429600000,
+    "end_ms": 1797432840000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Very Good Year for Murder",
-      "original_title": "A Very Good Year for Murder",
-      "season": 4,
-      "episode": 17,
-      "time": "9:00 AM",
-      "start_at": "2026-12-16T09:00:00-05:00",
-      "end_at": "2026-12-16T09:54:00-05:00",
-      "start_ms": 1797429600000,
-      "end_ms": 1797432840000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Benedict Arnold Slipped Here",
       "original_title": "Benedict Arnold Slipped Here",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T16:09:00-05:00",
       "start_ms": 1797452100000,
       "end_ms": 1797455340000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Mr. Penroy's Vacation",
+      "original_title": "Mr. Penroy's Vacation",
+      "season": 5,
+      "episode": 3,
+      "time": "4:09 PM",
+      "start_at": "2026-12-16T16:09:00-05:00",
+      "end_at": "2026-12-16T17:03:00-05:00",
+      "start_ms": 1797455340000,
+      "end_ms": 1797458580000,
       "remaining": null,
       "status": "upcoming"
     }
