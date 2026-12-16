@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T15:10:04-05:00",
+  "fetched_at": "2026-12-16T15:15:05-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "J.B. ... As in Jailbird",
-    "original_title": "J.B. ... As in Jailbird",
+    "title": "A Little Night Work",
+    "original_title": "A Little Night Work",
     "season": 5,
-    "episode": 1,
-    "time": "2:22 PM",
-    "start_at": "2026-12-16T14:22:00-05:00",
-    "end_at": "2026-12-16T15:15:00-05:00",
-    "start_ms": 1797448920000,
-    "end_ms": 1797452100000,
-    "remaining": "5 min left",
+    "episode": 2,
+    "time": "3:15 PM",
+    "start_at": "2026-12-16T15:15:00-05:00",
+    "end_at": "2026-12-16T16:09:00-05:00",
+    "start_ms": 1797452100000,
+    "end_ms": 1797455340000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Little Night Work",
-      "original_title": "A Little Night Work",
-      "season": 5,
-      "episode": 2,
-      "time": "3:15 PM",
-      "start_at": "2026-12-16T15:15:00-05:00",
-      "end_at": "2026-12-16T16:09:00-05:00",
-      "start_ms": 1797452100000,
-      "end_ms": 1797455340000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Mr. Penroy's Vacation",
       "original_title": "Mr. Penroy's Vacation",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-16T22:25:00-05:00",
       "start_ms": 1797474720000,
       "end_ms": 1797477900000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Weave a Tangled Web",
+      "original_title": "Weave a Tangled Web",
+      "season": 5,
+      "episode": 10,
+      "time": "10:25 PM",
+      "start_at": "2026-12-16T22:25:00-05:00",
+      "end_at": "2026-12-16T23:19:00-05:00",
+      "start_ms": 1797477900000,
+      "end_ms": 1797481140000,
       "remaining": null,
       "status": "upcoming"
     }
