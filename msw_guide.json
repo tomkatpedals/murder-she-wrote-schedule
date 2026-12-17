@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T06:25:07-05:00",
+  "fetched_at": "2026-12-17T06:30:08-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Trevor Hudson's Legacy",
-    "original_title": "Trevor Hudson's Legacy",
+    "title": "Double Exposure",
+    "original_title": "Double Exposure",
     "season": 5,
-    "episode": 18,
-    "time": "5:35 AM",
-    "start_at": "2026-12-17T05:35:00-05:00",
-    "end_at": "2026-12-17T06:29:00-05:00",
-    "start_ms": 1797503700000,
-    "end_ms": 1797506940000,
-    "remaining": "4 min left",
+    "episode": 19,
+    "time": "6:29 AM",
+    "start_at": "2026-12-17T06:29:00-05:00",
+    "end_at": "2026-12-17T07:24:00-05:00",
+    "start_ms": 1797506940000,
+    "end_ms": 1797510240000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Double Exposure",
-      "original_title": "Double Exposure",
-      "season": 5,
-      "episode": 19,
-      "time": "6:29 AM",
-      "start_at": "2026-12-17T06:29:00-05:00",
-      "end_at": "2026-12-17T07:24:00-05:00",
-      "start_ms": 1797506940000,
-      "end_ms": 1797510240000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Three Strikes, You're Out",
       "original_title": "Three Strikes, You're Out",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T13:42:00-05:00",
       "start_ms": 1797529680000,
       "end_ms": 1797532920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Jack and Bill",
+      "original_title": "Jack and Bill",
+      "season": 6,
+      "episode": 5,
+      "time": "1:42 PM",
+      "start_at": "2026-12-17T13:42:00-05:00",
+      "end_at": "2026-12-17T14:35:00-05:00",
+      "start_ms": 1797532920000,
+      "end_ms": 1797536100000,
       "remaining": null,
       "status": "upcoming"
     }
