@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T05:30:08-05:00",
+  "fetched_at": "2026-12-17T05:35:08-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Sins of Castle Cove",
-    "original_title": "The Sins of Castle Cove",
+    "title": "Trevor Hudson's Legacy",
+    "original_title": "Trevor Hudson's Legacy",
     "season": 5,
-    "episode": 17,
-    "time": "4:42 AM",
-    "start_at": "2026-12-17T04:42:00-05:00",
-    "end_at": "2026-12-17T05:35:00-05:00",
-    "start_ms": 1797500520000,
-    "end_ms": 1797503700000,
-    "remaining": "5 min left",
+    "episode": 18,
+    "time": "5:35 AM",
+    "start_at": "2026-12-17T05:35:00-05:00",
+    "end_at": "2026-12-17T06:29:00-05:00",
+    "start_ms": 1797503700000,
+    "end_ms": 1797506940000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Trevor Hudson's Legacy",
-      "original_title": "Trevor Hudson's Legacy",
-      "season": 5,
-      "episode": 18,
-      "time": "5:35 AM",
-      "start_at": "2026-12-17T05:35:00-05:00",
-      "end_at": "2026-12-17T06:29:00-05:00",
-      "start_ms": 1797503700000,
-      "end_ms": 1797506940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Double Exposure",
       "original_title": "Double Exposure",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T12:48:00-05:00",
       "start_ms": 1797526440000,
       "end_ms": 1797529680000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Error of Her Ways",
+      "original_title": "The Error of Her Ways",
+      "season": 6,
+      "episode": 4,
+      "time": "12:48 PM",
+      "start_at": "2026-12-17T12:48:00-05:00",
+      "end_at": "2026-12-17T13:42:00-05:00",
+      "start_ms": 1797529680000,
+      "end_ms": 1797532920000,
       "remaining": null,
       "status": "upcoming"
     }
