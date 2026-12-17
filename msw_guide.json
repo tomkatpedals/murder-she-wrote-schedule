@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T03:45:08-05:00",
+  "fetched_at": "2026-12-17T03:50:08-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Alma Murder",
-    "original_title": "Alma Murder",
+    "title": "Truck Stop",
+    "original_title": "Truck Stop",
     "season": 5,
-    "episode": 15,
-    "time": "2:54 AM",
-    "start_at": "2026-12-17T02:54:00-05:00",
-    "end_at": "2026-12-17T03:47:00-05:00",
-    "start_ms": 1797494040000,
-    "end_ms": 1797497220000,
-    "remaining": "2 min left",
+    "episode": 16,
+    "time": "3:47 AM",
+    "start_at": "2026-12-17T03:47:00-05:00",
+    "end_at": "2026-12-17T04:42:00-05:00",
+    "start_ms": 1797497220000,
+    "end_ms": 1797500520000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Truck Stop",
-      "original_title": "Truck Stop",
-      "season": 5,
-      "episode": 16,
-      "time": "3:47 AM",
-      "start_at": "2026-12-17T03:47:00-05:00",
-      "end_at": "2026-12-17T04:42:00-05:00",
-      "start_ms": 1797497220000,
-      "end_ms": 1797500520000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Sins of Castle Cove",
       "original_title": "The Sins of Castle Cove",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T11:00:00-05:00",
       "start_ms": 1797520020000,
       "end_ms": 1797523200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Seal of the Confessional",
+      "original_title": "Seal of the Confessional",
+      "season": 6,
+      "episode": 2,
+      "time": "11:00 AM",
+      "start_at": "2026-12-17T11:00:00-05:00",
+      "end_at": "2026-12-17T11:54:00-05:00",
+      "start_ms": 1797523200000,
+      "end_ms": 1797526440000,
       "remaining": null,
       "status": "upcoming"
     }
