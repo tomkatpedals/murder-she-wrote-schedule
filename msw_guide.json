@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T08:15:08-05:00",
+  "fetched_at": "2026-12-17T08:20:08-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Three Strikes, You're Out",
-    "original_title": "Three Strikes, You're Out",
+    "title": "Mirror, Mirror, on the Wall: Part 1",
+    "original_title": "Mirror, Mirror on the Wall",
     "season": 5,
-    "episode": 20,
-    "time": "7:24 AM",
-    "start_at": "2026-12-17T07:24:00-05:00",
-    "end_at": "2026-12-17T08:17:00-05:00",
-    "start_ms": 1797510240000,
-    "end_ms": 1797513420000,
-    "remaining": "2 min left",
+    "episode": 21,
+    "time": "8:17 AM",
+    "start_at": "2026-12-17T08:17:00-05:00",
+    "end_at": "2026-12-17T09:12:00-05:00",
+    "start_ms": 1797513420000,
+    "end_ms": 1797516720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Mirror, Mirror, on the Wall: Part 1",
-      "original_title": "Mirror, Mirror on the Wall",
-      "season": 5,
-      "episode": 21,
-      "time": "8:17 AM",
-      "start_at": "2026-12-17T08:17:00-05:00",
-      "end_at": "2026-12-17T09:12:00-05:00",
-      "start_ms": 1797513420000,
-      "end_ms": 1797516720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Mirror, Mirror, on the Wall: Part 2",
       "original_title": "Mirror, Mirror on the Wall",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T15:28:00-05:00",
       "start_ms": 1797536100000,
       "end_ms": 1797539280000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Night of the Tarantula",
+      "original_title": "Night of the Tarantula",
+      "season": 6,
+      "episode": 7,
+      "time": "3:28 PM",
+      "start_at": "2026-12-17T15:28:00-05:00",
+      "end_at": "2026-12-17T16:21:00-05:00",
+      "start_ms": 1797539280000,
+      "end_ms": 1797542460000,
       "remaining": null,
       "status": "upcoming"
     }
