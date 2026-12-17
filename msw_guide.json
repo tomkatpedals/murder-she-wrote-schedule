@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T07:20:08-05:00",
+  "fetched_at": "2026-12-17T07:25:07-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Double Exposure",
-    "original_title": "Double Exposure",
+    "title": "Three Strikes, You're Out",
+    "original_title": "Three Strikes, You're Out",
     "season": 5,
-    "episode": 19,
-    "time": "6:29 AM",
-    "start_at": "2026-12-17T06:29:00-05:00",
-    "end_at": "2026-12-17T07:24:00-05:00",
-    "start_ms": 1797506940000,
-    "end_ms": 1797510240000,
-    "remaining": "4 min left",
+    "episode": 20,
+    "time": "7:24 AM",
+    "start_at": "2026-12-17T07:24:00-05:00",
+    "end_at": "2026-12-17T08:17:00-05:00",
+    "start_ms": 1797510240000,
+    "end_ms": 1797513420000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Three Strikes, You're Out",
-      "original_title": "Three Strikes, You're Out",
-      "season": 5,
-      "episode": 20,
-      "time": "7:24 AM",
-      "start_at": "2026-12-17T07:24:00-05:00",
-      "end_at": "2026-12-17T08:17:00-05:00",
-      "start_ms": 1797510240000,
-      "end_ms": 1797513420000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Mirror, Mirror, on the Wall: Part 1",
       "original_title": "Mirror, Mirror on the Wall",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T14:35:00-05:00",
       "start_ms": 1797532920000,
       "end_ms": 1797536100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dead Letter",
+      "original_title": "Dead Letter",
+      "season": 6,
+      "episode": 6,
+      "time": "2:35 PM",
+      "start_at": "2026-12-17T14:35:00-05:00",
+      "end_at": "2026-12-17T15:28:00-05:00",
+      "start_ms": 1797536100000,
+      "end_ms": 1797539280000,
       "remaining": null,
       "status": "upcoming"
     }
