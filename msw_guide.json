@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-17T01:55:08-05:00",
+  "fetched_at": "2026-12-17T02:00:08-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Fire Burn, Cauldron Bubble",
-    "original_title": "Fire Burn, Cauldron Bubble",
+    "title": "From Russia, with Blood",
+    "original_title": "From Russia, with Blood",
     "season": 5,
-    "episode": 13,
-    "time": "1:07 AM",
-    "start_at": "2026-12-17T01:07:00-05:00",
-    "end_at": "2026-12-17T02:00:00-05:00",
-    "start_ms": 1797487620000,
-    "end_ms": 1797490800000,
-    "remaining": "5 min left",
+    "episode": 14,
+    "time": "2:00 AM",
+    "start_at": "2026-12-17T02:00:00-05:00",
+    "end_at": "2026-12-17T02:54:00-05:00",
+    "start_ms": 1797490800000,
+    "end_ms": 1797494040000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "From Russia, with Blood",
-      "original_title": "From Russia, with Blood",
-      "season": 5,
-      "episode": 14,
-      "time": "2:00 AM",
-      "start_at": "2026-12-17T02:00:00-05:00",
-      "end_at": "2026-12-17T02:54:00-05:00",
-      "start_ms": 1797490800000,
-      "end_ms": 1797494040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Alma Murder",
       "original_title": "Alma Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T09:12:00-05:00",
       "start_ms": 1797513420000,
       "end_ms": 1797516720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Mirror, Mirror, on the Wall: Part 2",
+      "original_title": "Mirror, Mirror on the Wall",
+      "season": 5,
+      "episode": 22,
+      "time": "9:12 AM",
+      "start_at": "2026-12-17T09:12:00-05:00",
+      "end_at": "2026-12-17T10:07:00-05:00",
+      "start_ms": 1797516720000,
+      "end_ms": 1797520020000,
       "remaining": null,
       "status": "upcoming"
     }
