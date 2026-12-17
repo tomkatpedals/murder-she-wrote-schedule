@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-16T21:30:06-05:00",
+  "fetched_at": "2026-12-16T21:35:07-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Prediction: Murder",
-    "original_title": "Prediction: Murder",
+    "title": "Something Borrowed, Someone Blue",
+    "original_title": "Something Borrowed, Someone Blue",
     "season": 5,
-    "episode": 8,
-    "time": "8:38 PM",
-    "start_at": "2026-12-16T20:38:00-05:00",
-    "end_at": "2026-12-16T21:32:00-05:00",
-    "start_ms": 1797471480000,
-    "end_ms": 1797474720000,
-    "remaining": "2 min left",
+    "episode": 9,
+    "time": "9:32 PM",
+    "start_at": "2026-12-16T21:32:00-05:00",
+    "end_at": "2026-12-16T22:25:00-05:00",
+    "start_ms": 1797474720000,
+    "end_ms": 1797477900000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Something Borrowed, Someone Blue",
-      "original_title": "Something Borrowed, Someone Blue",
-      "season": 5,
-      "episode": 9,
-      "time": "9:32 PM",
-      "start_at": "2026-12-16T21:32:00-05:00",
-      "end_at": "2026-12-16T22:25:00-05:00",
-      "start_ms": 1797474720000,
-      "end_ms": 1797477900000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Weave a Tangled Web",
       "original_title": "Weave a Tangled Web",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-17T04:42:00-05:00",
       "start_ms": 1797497220000,
       "end_ms": 1797500520000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Sins of Castle Cove",
+      "original_title": "The Sins of Castle Cove",
+      "season": 5,
+      "episode": 17,
+      "time": "4:42 AM",
+      "start_at": "2026-12-17T04:42:00-05:00",
+      "end_at": "2026-12-17T05:35:00-05:00",
+      "start_ms": 1797500520000,
+      "end_ms": 1797503700000,
       "remaining": null,
       "status": "upcoming"
     }
