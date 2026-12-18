@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T13:50:09-05:00",
+  "fetched_at": "2026-12-18T13:55:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Ballad for a Blue Lady",
-    "original_title": "Ballad for a Blue Lady",
+    "title": "Murder in F Sharp",
+    "original_title": "Murder in F Sharp",
     "season": 7,
-    "episode": 9,
-    "time": "12:58 PM",
-    "start_at": "2026-12-18T12:58:00-05:00",
-    "end_at": "2026-12-18T13:51:00-05:00",
-    "start_ms": 1797616680000,
-    "end_ms": 1797619860000,
-    "remaining": "1 min left",
+    "episode": 10,
+    "time": "1:51 PM",
+    "start_at": "2026-12-18T13:51:00-05:00",
+    "end_at": "2026-12-18T14:45:00-05:00",
+    "start_ms": 1797619860000,
+    "end_ms": 1797623100000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in F Sharp",
-      "original_title": "Murder in F Sharp",
-      "season": 7,
-      "episode": 10,
-      "time": "1:51 PM",
-      "start_at": "2026-12-18T13:51:00-05:00",
-      "end_at": "2026-12-18T14:45:00-05:00",
-      "start_ms": 1797619860000,
-      "end_ms": 1797623100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Family Doctor",
       "original_title": "Family Doctor",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T21:01:00-05:00",
       "start_ms": 1797642480000,
       "end_ms": 1797645660000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Where Have You Gone, Billy Boy?",
+      "original_title": "Where Have You Gone, Billy Boy?",
+      "season": 7,
+      "episode": 18,
+      "time": "9:01 PM",
+      "start_at": "2026-12-18T21:01:00-05:00",
+      "end_at": "2026-12-18T21:55:00-05:00",
+      "start_ms": 1797645660000,
+      "end_ms": 1797648900000,
       "remaining": null,
       "status": "upcoming"
     }
