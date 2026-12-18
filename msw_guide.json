@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T14:40:10-05:00",
+  "fetched_at": "2026-12-18T14:45:09-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder in F Sharp",
-    "original_title": "Murder in F Sharp",
+    "title": "Family Doctor",
+    "original_title": "Family Doctor",
     "season": 7,
-    "episode": 10,
-    "time": "1:51 PM",
-    "start_at": "2026-12-18T13:51:00-05:00",
-    "end_at": "2026-12-18T14:45:00-05:00",
-    "start_ms": 1797619860000,
-    "end_ms": 1797623100000,
-    "remaining": "5 min left",
+    "episode": 11,
+    "time": "2:45 PM",
+    "start_at": "2026-12-18T14:45:00-05:00",
+    "end_at": "2026-12-18T15:39:00-05:00",
+    "start_ms": 1797623100000,
+    "end_ms": 1797626340000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Family Doctor",
-      "original_title": "Family Doctor",
-      "season": 7,
-      "episode": 11,
-      "time": "2:45 PM",
-      "start_at": "2026-12-18T14:45:00-05:00",
-      "end_at": "2026-12-18T15:39:00-05:00",
-      "start_ms": 1797623100000,
-      "end_ms": 1797626340000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Suspicion of Murder",
       "original_title": "Suspicion of Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T21:55:00-05:00",
       "start_ms": 1797645660000,
       "end_ms": 1797648900000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Thursday's Child",
+      "original_title": "Thursday's Child",
+      "season": 7,
+      "episode": 19,
+      "time": "9:55 PM",
+      "start_at": "2026-12-18T21:55:00-05:00",
+      "end_at": "2026-12-18T22:49:00-05:00",
+      "start_ms": 1797648900000,
+      "end_ms": 1797652140000,
       "remaining": null,
       "status": "upcoming"
     }
