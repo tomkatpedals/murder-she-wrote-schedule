@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T06:40:09-05:00",
+  "fetched_at": "2026-12-18T06:45:09-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Trials & Tribulations",
-    "original_title": "Trials & Tribulations",
+    "title": "Deadly Misunderstanding",
+    "original_title": "Deadly Misunderstanding",
     "season": 7,
-    "episode": 1,
-    "time": "5:48 AM",
-    "start_at": "2026-12-18T05:48:00-05:00",
-    "end_at": "2026-12-18T06:42:00-05:00",
-    "start_ms": 1797590880000,
-    "end_ms": 1797594120000,
-    "remaining": "2 min left",
+    "episode": 2,
+    "time": "6:42 AM",
+    "start_at": "2026-12-18T06:42:00-05:00",
+    "end_at": "2026-12-18T07:35:00-05:00",
+    "start_ms": 1797594120000,
+    "end_ms": 1797597300000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Deadly Misunderstanding",
-      "original_title": "Deadly Misunderstanding",
-      "season": 7,
-      "episode": 2,
-      "time": "6:42 AM",
-      "start_at": "2026-12-18T06:42:00-05:00",
-      "end_at": "2026-12-18T07:35:00-05:00",
-      "start_ms": 1797594120000,
-      "end_ms": 1797597300000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "See You in Court, Baby",
       "original_title": "See You in Court, Baby",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T13:51:00-05:00",
       "start_ms": 1797616680000,
       "end_ms": 1797619860000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in F Sharp",
+      "original_title": "Murder in F Sharp",
+      "season": 7,
+      "episode": 10,
+      "time": "1:51 PM",
+      "start_at": "2026-12-18T13:51:00-05:00",
+      "end_at": "2026-12-18T14:45:00-05:00",
+      "start_ms": 1797619860000,
+      "end_ms": 1797623100000,
       "remaining": null,
       "status": "upcoming"
     }
