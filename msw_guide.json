@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T12:55:10-05:00",
+  "fetched_at": "2026-12-18T13:00:09-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Great Twain Robbery",
-    "original_title": "The Great Twain Robbery",
+    "title": "Ballad for a Blue Lady",
+    "original_title": "Ballad for a Blue Lady",
     "season": 7,
-    "episode": 8,
-    "time": "12:03 PM",
-    "start_at": "2026-12-18T12:03:00-05:00",
-    "end_at": "2026-12-18T12:58:00-05:00",
-    "start_ms": 1797613380000,
-    "end_ms": 1797616680000,
-    "remaining": "3 min left",
+    "episode": 9,
+    "time": "12:58 PM",
+    "start_at": "2026-12-18T12:58:00-05:00",
+    "end_at": "2026-12-18T13:51:00-05:00",
+    "start_ms": 1797616680000,
+    "end_ms": 1797619860000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Ballad for a Blue Lady",
-      "original_title": "Ballad for a Blue Lady",
-      "season": 7,
-      "episode": 9,
-      "time": "12:58 PM",
-      "start_at": "2026-12-18T12:58:00-05:00",
-      "end_at": "2026-12-18T13:51:00-05:00",
-      "start_ms": 1797616680000,
-      "end_ms": 1797619860000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in F Sharp",
       "original_title": "Murder in F Sharp",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T20:08:00-05:00",
       "start_ms": 1797639240000,
       "end_ms": 1797642480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Prodigal Father",
+      "original_title": "The Prodigal Father",
+      "season": 7,
+      "episode": 17,
+      "time": "8:08 PM",
+      "start_at": "2026-12-18T20:08:00-05:00",
+      "end_at": "2026-12-18T21:01:00-05:00",
+      "start_ms": 1797642480000,
+      "end_ms": 1797645660000,
       "remaining": null,
       "status": "upcoming"
     }
