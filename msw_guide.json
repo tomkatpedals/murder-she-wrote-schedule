@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T03:05:09-05:00",
+  "fetched_at": "2026-12-18T03:10:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Always a Thief",
-    "original_title": "Always a Thief",
+    "title": "Shear Madness",
+    "original_title": "Shear Madness",
     "season": 6,
-    "episode": 19,
-    "time": "2:14 AM",
-    "start_at": "2026-12-18T02:14:00-05:00",
-    "end_at": "2026-12-18T03:07:00-05:00",
-    "start_ms": 1797578040000,
-    "end_ms": 1797581220000,
-    "remaining": "2 min left",
+    "episode": 20,
+    "time": "3:07 AM",
+    "start_at": "2026-12-18T03:07:00-05:00",
+    "end_at": "2026-12-18T04:02:00-05:00",
+    "start_ms": 1797581220000,
+    "end_ms": 1797584520000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Shear Madness",
-      "original_title": "Shear Madness",
-      "season": 6,
-      "episode": 20,
-      "time": "3:07 AM",
-      "start_at": "2026-12-18T03:07:00-05:00",
-      "end_at": "2026-12-18T04:02:00-05:00",
-      "start_ms": 1797581220000,
-      "end_ms": 1797584520000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Szechuan Dragon",
       "original_title": "The Szechuan Dragon",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T10:16:00-05:00",
       "start_ms": 1797603720000,
       "end_ms": 1797606960000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Body to Die For",
+      "original_title": "A Body to Die For",
+      "season": 7,
+      "episode": 6,
+      "time": "10:16 AM",
+      "start_at": "2026-12-18T10:16:00-05:00",
+      "end_at": "2026-12-18T11:10:00-05:00",
+      "start_ms": 1797606960000,
+      "end_ms": 1797610200000,
       "remaining": null,
       "status": "upcoming"
     }
