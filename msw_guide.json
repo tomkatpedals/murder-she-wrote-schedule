@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T04:00:09-05:00",
+  "fetched_at": "2026-12-18T04:05:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Shear Madness",
-    "original_title": "Shear Madness",
+    "title": "The Szechuan Dragon",
+    "original_title": "The Szechuan Dragon",
     "season": 6,
-    "episode": 20,
-    "time": "3:07 AM",
-    "start_at": "2026-12-18T03:07:00-05:00",
-    "end_at": "2026-12-18T04:02:00-05:00",
-    "start_ms": 1797581220000,
-    "end_ms": 1797584520000,
-    "remaining": "2 min left",
+    "episode": 21,
+    "time": "4:02 AM",
+    "start_at": "2026-12-18T04:02:00-05:00",
+    "end_at": "2026-12-18T04:55:00-05:00",
+    "start_ms": 1797584520000,
+    "end_ms": 1797587700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Szechuan Dragon",
-      "original_title": "The Szechuan Dragon",
-      "season": 6,
-      "episode": 21,
-      "time": "4:02 AM",
-      "start_at": "2026-12-18T04:02:00-05:00",
-      "end_at": "2026-12-18T04:55:00-05:00",
-      "start_ms": 1797584520000,
-      "end_ms": 1797587700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Sicilian Encounter",
       "original_title": "The Sicilian Encounter",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-18T11:10:00-05:00",
       "start_ms": 1797606960000,
       "end_ms": 1797610200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Return of Preston Giles",
+      "original_title": "The Return of Preston Giles",
+      "season": 7,
+      "episode": 7,
+      "time": "11:10 AM",
+      "start_at": "2026-12-18T11:10:00-05:00",
+      "end_at": "2026-12-18T12:03:00-05:00",
+      "start_ms": 1797610200000,
+      "end_ms": 1797613380000,
       "remaining": null,
       "status": "upcoming"
     }
