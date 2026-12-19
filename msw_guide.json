@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T00:35:10-05:00",
+  "fetched_at": "2026-12-19T00:40:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Tainted Lady",
-    "original_title": "Tainted Lady",
+    "title": "The Skinny According to Nick Cullhane",
+    "original_title": "The Skinny According to Nick Cullhane",
     "season": 7,
-    "episode": 21,
-    "time": "11:42 PM",
-    "start_at": "2026-12-18T23:42:00-05:00",
-    "end_at": "2026-12-19T00:36:00-05:00",
-    "start_ms": 1797655320000,
-    "end_ms": 1797658560000,
-    "remaining": "1 min left",
+    "episode": 22,
+    "time": "12:36 AM",
+    "start_at": "2026-12-19T00:36:00-05:00",
+    "end_at": "2026-12-19T01:29:00-05:00",
+    "start_ms": 1797658560000,
+    "end_ms": 1797661740000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Skinny According to Nick Cullhane",
-      "original_title": "The Skinny According to Nick Cullhane",
-      "season": 7,
-      "episode": 22,
-      "time": "12:36 AM",
-      "start_at": "2026-12-19T00:36:00-05:00",
-      "end_at": "2026-12-19T01:29:00-05:00",
-      "start_ms": 1797658560000,
-      "end_ms": 1797661740000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Bite the Big Apple",
       "original_title": "Bite the Big Apple",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T07:37:00-05:00",
       "start_ms": 1797680700000,
       "end_ms": 1797683820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Killing in Vegas",
+      "original_title": "A Killing in Vegas",
+      "season": 8,
+      "episode": 8,
+      "time": "7:37 AM",
+      "start_at": "2026-12-19T07:37:00-05:00",
+      "end_at": "2026-12-19T08:29:00-05:00",
+      "start_ms": 1797683820000,
+      "end_ms": 1797686940000,
       "remaining": null,
       "status": "upcoming"
     }
