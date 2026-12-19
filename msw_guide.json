@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T16:20:11-05:00",
+  "fetched_at": "2026-12-19T16:25:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "To the Last Will I Grapple With Thee",
-    "original_title": "To the Last Will I Grapple With Thee",
+    "title": "Programmed for Murder",
+    "original_title": "Programmed for Murder",
     "season": 8,
-    "episode": 17,
-    "time": "3:31 PM",
-    "start_at": "2026-12-19T15:31:00-05:00",
-    "end_at": "2026-12-19T16:22:00-05:00",
-    "start_ms": 1797712260000,
-    "end_ms": 1797715320000,
-    "remaining": "2 min left",
+    "episode": 18,
+    "time": "4:22 PM",
+    "start_at": "2026-12-19T16:22:00-05:00",
+    "end_at": "2026-12-19T17:15:00-05:00",
+    "start_ms": 1797715320000,
+    "end_ms": 1797718500000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Programmed for Murder",
-      "original_title": "Programmed for Murder",
-      "season": 8,
-      "episode": 18,
-      "time": "4:22 PM",
-      "start_at": "2026-12-19T16:22:00-05:00",
-      "end_at": "2026-12-19T17:15:00-05:00",
-      "start_ms": 1797715320000,
-      "end_ms": 1797718500000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Day of the Dead",
       "original_title": "Day of the Dead",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T23:24:00-05:00",
       "start_ms": 1797737460000,
       "end_ms": 1797740640000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Wind Around the Tower",
+      "original_title": "The Wind Around the Tower",
+      "season": 9,
+      "episode": 4,
+      "time": "11:24 PM",
+      "start_at": "2026-12-19T23:24:00-05:00",
+      "end_at": "2026-12-20T00:18:00-05:00",
+      "start_ms": 1797740640000,
+      "end_ms": 1797743880000,
       "remaining": null,
       "status": "upcoming"
     }
