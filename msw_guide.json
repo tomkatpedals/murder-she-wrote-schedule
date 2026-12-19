@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T07:35:10-05:00",
+  "fetched_at": "2026-12-19T07:40:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Terminal Connection",
-    "original_title": "Terminal Connection",
+    "title": "A Killing in Vegas",
+    "original_title": "A Killing in Vegas",
     "season": 8,
-    "episode": 7,
-    "time": "6:45 AM",
-    "start_at": "2026-12-19T06:45:00-05:00",
-    "end_at": "2026-12-19T07:37:00-05:00",
-    "start_ms": 1797680700000,
-    "end_ms": 1797683820000,
-    "remaining": "2 min left",
+    "episode": 8,
+    "time": "7:37 AM",
+    "start_at": "2026-12-19T07:37:00-05:00",
+    "end_at": "2026-12-19T08:29:00-05:00",
+    "start_ms": 1797683820000,
+    "end_ms": 1797686940000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Killing in Vegas",
-      "original_title": "A Killing in Vegas",
-      "season": 8,
-      "episode": 8,
-      "time": "7:37 AM",
-      "start_at": "2026-12-19T07:37:00-05:00",
-      "end_at": "2026-12-19T08:29:00-05:00",
-      "start_ms": 1797683820000,
-      "end_ms": 1797686940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Committee",
       "original_title": "The Committee",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T14:37:00-05:00",
       "start_ms": 1797705840000,
       "end_ms": 1797709020000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Ever After",
+      "original_title": "Ever After",
+      "season": 8,
+      "episode": 16,
+      "time": "2:37 PM",
+      "start_at": "2026-12-19T14:37:00-05:00",
+      "end_at": "2026-12-19T15:31:00-05:00",
+      "start_ms": 1797709020000,
+      "end_ms": 1797712260000,
       "remaining": null,
       "status": "upcoming"
     }
