@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T20:05:09-05:00",
+  "fetched_at": "2026-12-18T20:10:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "From the Horse's Mouth",
-    "original_title": "From the Horse's Mouth",
+    "title": "The Prodigal Father",
+    "original_title": "The Prodigal Father",
     "season": 7,
-    "episode": 16,
-    "time": "7:14 PM",
-    "start_at": "2026-12-18T19:14:00-05:00",
-    "end_at": "2026-12-18T20:08:00-05:00",
-    "start_ms": 1797639240000,
-    "end_ms": 1797642480000,
-    "remaining": "3 min left",
+    "episode": 17,
+    "time": "8:08 PM",
+    "start_at": "2026-12-18T20:08:00-05:00",
+    "end_at": "2026-12-18T21:01:00-05:00",
+    "start_ms": 1797642480000,
+    "end_ms": 1797645660000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Prodigal Father",
-      "original_title": "The Prodigal Father",
-      "season": 7,
-      "episode": 17,
-      "time": "8:08 PM",
-      "start_at": "2026-12-18T20:08:00-05:00",
-      "end_at": "2026-12-18T21:01:00-05:00",
-      "start_ms": 1797642480000,
-      "end_ms": 1797645660000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Where Have You Gone, Billy Boy?",
       "original_title": "Where Have You Gone, Billy Boy?",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T03:15:00-05:00",
       "start_ms": 1797664920000,
       "end_ms": 1797668100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Unauthorized Obituary",
+      "original_title": "Unauthorized Obituary",
+      "season": 8,
+      "episode": 3,
+      "time": "3:15 AM",
+      "start_at": "2026-12-19T03:15:00-05:00",
+      "end_at": "2026-12-19T04:08:00-05:00",
+      "start_ms": 1797668100000,
+      "end_ms": 1797671280000,
       "remaining": null,
       "status": "upcoming"
     }
