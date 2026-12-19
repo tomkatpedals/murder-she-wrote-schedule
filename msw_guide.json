@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T06:40:11-05:00",
+  "fetched_at": "2026-12-19T06:45:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Judge Not",
-    "original_title": "Judge Not",
+    "title": "Terminal Connection",
+    "original_title": "Terminal Connection",
     "season": 8,
-    "episode": 6,
-    "time": "5:52 AM",
-    "start_at": "2026-12-19T05:52:00-05:00",
-    "end_at": "2026-12-19T06:45:00-05:00",
-    "start_ms": 1797677520000,
-    "end_ms": 1797680700000,
-    "remaining": "5 min left",
+    "episode": 7,
+    "time": "6:45 AM",
+    "start_at": "2026-12-19T06:45:00-05:00",
+    "end_at": "2026-12-19T07:37:00-05:00",
+    "start_ms": 1797680700000,
+    "end_ms": 1797683820000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Terminal Connection",
-      "original_title": "Terminal Connection",
-      "season": 8,
-      "episode": 7,
-      "time": "6:45 AM",
-      "start_at": "2026-12-19T06:45:00-05:00",
-      "end_at": "2026-12-19T07:37:00-05:00",
-      "start_ms": 1797680700000,
-      "end_ms": 1797683820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Killing in Vegas",
       "original_title": "A Killing in Vegas",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T13:44:00-05:00",
       "start_ms": 1797702660000,
       "end_ms": 1797705840000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Tinker, Tailor, Liar, Thief",
+      "original_title": "Tinker, Tailor, Liar, Thief",
+      "season": 8,
+      "episode": 15,
+      "time": "1:44 PM",
+      "start_at": "2026-12-19T13:44:00-05:00",
+      "end_at": "2026-12-19T14:37:00-05:00",
+      "start_ms": 1797705840000,
+      "end_ms": 1797709020000,
       "remaining": null,
       "status": "upcoming"
     }
