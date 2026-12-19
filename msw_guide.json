@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T10:10:11-05:00",
+  "fetched_at": "2026-12-19T10:15:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The List of Uri Lermentov",
-    "original_title": "The List of Uri Lermentov",
+    "title": "Danse Diabolique",
+    "original_title": "Danse Diabolique",
     "season": 8,
-    "episode": 10,
-    "time": "9:22 AM",
-    "start_at": "2026-12-19T09:22:00-05:00",
-    "end_at": "2026-12-19T10:15:00-05:00",
-    "start_ms": 1797690120000,
-    "end_ms": 1797693300000,
-    "remaining": "5 min left",
+    "episode": 11,
+    "time": "10:15 AM",
+    "start_at": "2026-12-19T10:15:00-05:00",
+    "end_at": "2026-12-19T11:06:00-05:00",
+    "start_ms": 1797693300000,
+    "end_ms": 1797696360000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Danse Diabolique",
-      "original_title": "Danse Diabolique",
-      "season": 8,
-      "episode": 11,
-      "time": "10:15 AM",
-      "start_at": "2026-12-19T10:15:00-05:00",
-      "end_at": "2026-12-19T11:06:00-05:00",
-      "start_ms": 1797693300000,
-      "end_ms": 1797696360000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Witch's Curse",
       "original_title": "The Witch's Curse",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T17:15:00-05:00",
       "start_ms": 1797715320000,
       "end_ms": 1797718500000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Day of the Dead",
+      "original_title": "Day of the Dead",
+      "season": 8,
+      "episode": 19,
+      "time": "5:15 PM",
+      "start_at": "2026-12-19T17:15:00-05:00",
+      "end_at": "2026-12-19T18:08:00-05:00",
+      "start_ms": 1797718500000,
+      "end_ms": 1797721680000,
       "remaining": null,
       "status": "upcoming"
     }
