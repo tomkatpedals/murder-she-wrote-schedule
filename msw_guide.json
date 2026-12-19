@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-18T21:00:10-05:00",
+  "fetched_at": "2026-12-18T21:05:09-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Prodigal Father",
-    "original_title": "The Prodigal Father",
+    "title": "Where Have You Gone, Billy Boy?",
+    "original_title": "Where Have You Gone, Billy Boy?",
     "season": 7,
-    "episode": 17,
-    "time": "8:08 PM",
-    "start_at": "2026-12-18T20:08:00-05:00",
-    "end_at": "2026-12-18T21:01:00-05:00",
-    "start_ms": 1797642480000,
-    "end_ms": 1797645660000,
-    "remaining": "1 min left",
+    "episode": 18,
+    "time": "9:01 PM",
+    "start_at": "2026-12-18T21:01:00-05:00",
+    "end_at": "2026-12-18T21:55:00-05:00",
+    "start_ms": 1797645660000,
+    "end_ms": 1797648900000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Where Have You Gone, Billy Boy?",
-      "original_title": "Where Have You Gone, Billy Boy?",
-      "season": 7,
-      "episode": 18,
-      "time": "9:01 PM",
-      "start_at": "2026-12-18T21:01:00-05:00",
-      "end_at": "2026-12-18T21:55:00-05:00",
-      "start_ms": 1797645660000,
-      "end_ms": 1797648900000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Thursday's Child",
       "original_title": "Thursday's Child",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-19T04:08:00-05:00",
       "start_ms": 1797668100000,
       "end_ms": 1797671280000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Thicker Than Water",
+      "original_title": "Thicker Than Water",
+      "season": 8,
+      "episode": 4,
+      "time": "4:08 AM",
+      "start_at": "2026-12-19T04:08:00-05:00",
+      "end_at": "2026-12-19T05:00:00-05:00",
+      "start_ms": 1797671280000,
+      "end_ms": 1797674400000,
       "remaining": null,
       "status": "upcoming"
     }
