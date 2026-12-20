@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T06:30:11-05:00",
+  "fetched_at": "2026-12-20T06:35:12-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Final Curtain",
-    "original_title": "Final Curtain",
+    "title": "Double Jeopardy",
+    "original_title": "Double Jeopardy",
     "season": 9,
-    "episode": 11,
-    "time": "5:38 AM",
-    "start_at": "2026-12-20T05:38:00-05:00",
-    "end_at": "2026-12-20T06:31:00-05:00",
-    "start_ms": 1797763080000,
-    "end_ms": 1797766260000,
-    "remaining": "1 min left",
+    "episode": 12,
+    "time": "6:31 AM",
+    "start_at": "2026-12-20T06:31:00-05:00",
+    "end_at": "2026-12-20T07:24:00-05:00",
+    "start_ms": 1797766260000,
+    "end_ms": 1797769440000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Double Jeopardy",
-      "original_title": "Double Jeopardy",
-      "season": 9,
-      "episode": 12,
-      "time": "6:31 AM",
-      "start_at": "2026-12-20T06:31:00-05:00",
-      "end_at": "2026-12-20T07:24:00-05:00",
-      "start_ms": 1797766260000,
-      "end_ms": 1797769440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dead Eye",
       "original_title": "Dead Eye",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-20T13:34:00-05:00",
       "start_ms": 1797788460000,
       "end_ms": 1797791640000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Ship of Thieves",
+      "original_title": "Ship of Thieves",
+      "season": 9,
+      "episode": 20,
+      "time": "1:34 PM",
+      "start_at": "2026-12-20T13:34:00-05:00",
+      "end_at": "2026-12-20T14:26:00-05:00",
+      "start_ms": 1797791640000,
+      "end_ms": 1797794760000,
       "remaining": null,
       "status": "upcoming"
     }
