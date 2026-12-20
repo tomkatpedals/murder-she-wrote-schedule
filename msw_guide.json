@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-19T22:30:11-05:00",
+  "fetched_at": "2026-12-19T22:35:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Family Secrets",
-    "original_title": "Family Secrets",
+    "title": "The Mole",
+    "original_title": "The Mole",
     "season": 9,
-    "episode": 2,
-    "time": "9:39 PM",
-    "start_at": "2026-12-19T21:39:00-05:00",
-    "end_at": "2026-12-19T22:31:00-05:00",
-    "start_ms": 1797734340000,
-    "end_ms": 1797737460000,
-    "remaining": "1 min left",
+    "episode": 3,
+    "time": "10:31 PM",
+    "start_at": "2026-12-19T22:31:00-05:00",
+    "end_at": "2026-12-19T23:24:00-05:00",
+    "start_ms": 1797737460000,
+    "end_ms": 1797740640000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Mole",
-      "original_title": "The Mole",
-      "season": 9,
-      "episode": 3,
-      "time": "10:31 PM",
-      "start_at": "2026-12-19T22:31:00-05:00",
-      "end_at": "2026-12-19T23:24:00-05:00",
-      "start_ms": 1797737460000,
-      "end_ms": 1797740640000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Wind Around the Tower",
       "original_title": "The Wind Around the Tower",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-20T05:38:00-05:00",
       "start_ms": 1797759900000,
       "end_ms": 1797763080000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Final Curtain",
+      "original_title": "Final Curtain",
+      "season": 9,
+      "episode": 11,
+      "time": "5:38 AM",
+      "start_at": "2026-12-20T05:38:00-05:00",
+      "end_at": "2026-12-20T06:31:00-05:00",
+      "start_ms": 1797763080000,
+      "end_ms": 1797766260000,
       "remaining": null,
       "status": "upcoming"
     }
