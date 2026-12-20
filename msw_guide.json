@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T18:45:14-05:00",
+  "fetched_at": "2026-12-20T18:50:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Legacy of Borbey House",
-    "original_title": "The Legacy of Borbey House",
+    "title": "The Phantom Killer",
+    "original_title": "The Phantom Killer",
     "season": 10,
-    "episode": 3,
-    "time": "5:57 PM",
-    "start_at": "2026-12-20T17:57:00-05:00",
-    "end_at": "2026-12-20T18:49:00-05:00",
-    "start_ms": 1797807420000,
-    "end_ms": 1797810540000,
-    "remaining": "4 min left",
+    "episode": 4,
+    "time": "6:49 PM",
+    "start_at": "2026-12-20T18:49:00-05:00",
+    "end_at": "2026-12-20T19:42:00-05:00",
+    "start_ms": 1797810540000,
+    "end_ms": 1797813720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Phantom Killer",
-      "original_title": "The Phantom Killer",
-      "season": 10,
-      "episode": 4,
-      "time": "6:49 PM",
-      "start_at": "2026-12-20T18:49:00-05:00",
-      "end_at": "2026-12-20T19:42:00-05:00",
-      "start_ms": 1797810540000,
-      "end_ms": 1797813720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Virtual Murder",
       "original_title": "A Virtual Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T01:53:00-05:00",
       "start_ms": 1797832740000,
       "end_ms": 1797835980000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Proof in the Pudding",
+      "original_title": "Proof in the Pudding",
+      "season": 10,
+      "episode": 12,
+      "time": "1:53 AM",
+      "start_at": "2026-12-21T01:53:00-05:00",
+      "end_at": "2026-12-21T02:44:00-05:00",
+      "start_ms": 1797835980000,
+      "end_ms": 1797839040000,
       "remaining": null,
       "status": "upcoming"
     }
