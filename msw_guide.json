@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T02:05:11-05:00",
+  "fetched_at": "2026-12-20T02:10:11-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Night of the Coyote",
-    "original_title": "Night of the Coyote",
+    "title": "Sugar and Spice, Malice and Vice",
+    "original_title": "Sugar and Spice, Malice and Vice",
     "season": 9,
-    "episode": 6,
-    "time": "1:11 AM",
-    "start_at": "2026-12-20T01:11:00-05:00",
-    "end_at": "2026-12-20T02:06:00-05:00",
-    "start_ms": 1797747060000,
-    "end_ms": 1797750360000,
-    "remaining": "1 min left",
+    "episode": 7,
+    "time": "2:06 AM",
+    "start_at": "2026-12-20T02:06:00-05:00",
+    "end_at": "2026-12-20T02:59:00-05:00",
+    "start_ms": 1797750360000,
+    "end_ms": 1797753540000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Sugar and Spice, Malice and Vice",
-      "original_title": "Sugar and Spice, Malice and Vice",
-      "season": 9,
-      "episode": 7,
-      "time": "2:06 AM",
-      "start_at": "2026-12-20T02:06:00-05:00",
-      "end_at": "2026-12-20T02:59:00-05:00",
-      "start_ms": 1797750360000,
-      "end_ms": 1797753540000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Classic Murder",
       "original_title": "The Classic Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-20T09:09:00-05:00",
       "start_ms": 1797772620000,
       "end_ms": 1797775740000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Petrified Florist",
+      "original_title": "The Petrified Florist",
+      "season": 9,
+      "episode": 15,
+      "time": "9:09 AM",
+      "start_at": "2026-12-20T09:09:00-05:00",
+      "end_at": "2026-12-20T10:02:00-05:00",
+      "start_ms": 1797775740000,
+      "end_ms": 1797778920000,
       "remaining": null,
       "status": "upcoming"
     }
