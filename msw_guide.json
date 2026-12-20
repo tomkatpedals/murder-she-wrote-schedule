@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T00:15:10-05:00",
+  "fetched_at": "2026-12-20T00:20:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Wind Around the Tower",
-    "original_title": "The Wind Around the Tower",
+    "title": "The Dead File",
+    "original_title": "The Dead File",
     "season": 9,
-    "episode": 4,
-    "time": "11:24 PM",
-    "start_at": "2026-12-19T23:24:00-05:00",
-    "end_at": "2026-12-20T00:18:00-05:00",
-    "start_ms": 1797740640000,
-    "end_ms": 1797743880000,
-    "remaining": "3 min left",
+    "episode": 5,
+    "time": "12:18 AM",
+    "start_at": "2026-12-20T00:18:00-05:00",
+    "end_at": "2026-12-20T01:11:00-05:00",
+    "start_ms": 1797743880000,
+    "end_ms": 1797747060000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Dead File",
-      "original_title": "The Dead File",
-      "season": 9,
-      "episode": 5,
-      "time": "12:18 AM",
-      "start_at": "2026-12-20T00:18:00-05:00",
-      "end_at": "2026-12-20T01:11:00-05:00",
-      "start_ms": 1797743880000,
-      "end_ms": 1797747060000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Night of the Coyote",
       "original_title": "Night of the Coyote",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-20T07:24:00-05:00",
       "start_ms": 1797766260000,
       "end_ms": 1797769440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dead Eye",
+      "original_title": "Dead Eye",
+      "season": 9,
+      "episode": 13,
+      "time": "7:24 AM",
+      "start_at": "2026-12-20T07:24:00-05:00",
+      "end_at": "2026-12-20T08:17:00-05:00",
+      "start_ms": 1797769440000,
+      "end_ms": 1797772620000,
       "remaining": null,
       "status": "upcoming"
     }
