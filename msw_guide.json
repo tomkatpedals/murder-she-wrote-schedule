@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T05:35:11-05:00",
+  "fetched_at": "2026-12-20T05:40:10-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Sound of Murder",
-    "original_title": "The Sound of Murder",
+    "title": "Final Curtain",
+    "original_title": "Final Curtain",
     "season": 9,
-    "episode": 10,
-    "time": "4:45 AM",
-    "start_at": "2026-12-20T04:45:00-05:00",
-    "end_at": "2026-12-20T05:38:00-05:00",
-    "start_ms": 1797759900000,
-    "end_ms": 1797763080000,
-    "remaining": "3 min left",
+    "episode": 11,
+    "time": "5:38 AM",
+    "start_at": "2026-12-20T05:38:00-05:00",
+    "end_at": "2026-12-20T06:31:00-05:00",
+    "start_ms": 1797763080000,
+    "end_ms": 1797766260000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Final Curtain",
-      "original_title": "Final Curtain",
-      "season": 9,
-      "episode": 11,
-      "time": "5:38 AM",
-      "start_at": "2026-12-20T05:38:00-05:00",
-      "end_at": "2026-12-20T06:31:00-05:00",
-      "start_ms": 1797763080000,
-      "end_ms": 1797766260000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Double Jeopardy",
       "original_title": "Double Jeopardy",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-20T12:41:00-05:00",
       "start_ms": 1797785280000,
       "end_ms": 1797788460000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Lone Witness",
+      "original_title": "Lone Witness",
+      "season": 9,
+      "episode": 19,
+      "time": "12:41 PM",
+      "start_at": "2026-12-20T12:41:00-05:00",
+      "end_at": "2026-12-20T13:34:00-05:00",
+      "start_ms": 1797788460000,
+      "end_ms": 1797791640000,
       "remaining": null,
       "status": "upcoming"
     }
