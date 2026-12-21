@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T19:40:15-05:00",
+  "fetched_at": "2026-12-20T19:45:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Phantom Killer",
-    "original_title": "The Phantom Killer",
+    "title": "A Virtual Murder",
+    "original_title": "A Virtual Murder",
     "season": 10,
-    "episode": 4,
-    "time": "6:49 PM",
-    "start_at": "2026-12-20T18:49:00-05:00",
-    "end_at": "2026-12-20T19:42:00-05:00",
-    "start_ms": 1797810540000,
-    "end_ms": 1797813720000,
-    "remaining": "2 min left",
+    "episode": 5,
+    "time": "7:42 PM",
+    "start_at": "2026-12-20T19:42:00-05:00",
+    "end_at": "2026-12-20T20:33:00-05:00",
+    "start_ms": 1797813720000,
+    "end_ms": 1797816780000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Virtual Murder",
-      "original_title": "A Virtual Murder",
-      "season": 10,
-      "episode": 5,
-      "time": "7:42 PM",
-      "start_at": "2026-12-20T19:42:00-05:00",
-      "end_at": "2026-12-20T20:33:00-05:00",
-      "start_ms": 1797813720000,
-      "end_ms": 1797816780000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Bloodlines",
       "original_title": "Bloodlines",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T02:44:00-05:00",
       "start_ms": 1797835980000,
       "end_ms": 1797839040000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Portrait of Death",
+      "original_title": "Portrait of Death",
+      "season": 10,
+      "episode": 13,
+      "time": "2:44 AM",
+      "start_at": "2026-12-21T02:44:00-05:00",
+      "end_at": "2026-12-21T03:37:00-05:00",
+      "start_ms": 1797839040000,
+      "end_ms": 1797842220000,
       "remaining": null,
       "status": "upcoming"
     }
