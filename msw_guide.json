@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T21:25:15-05:00",
+  "fetched_at": "2026-12-20T21:30:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Bloodlines",
-    "original_title": "Bloodlines",
+    "title": "A Killing in Cork",
+    "original_title": "A Killing in Cork",
     "season": 10,
-    "episode": 6,
-    "time": "8:33 PM",
-    "start_at": "2026-12-20T20:33:00-05:00",
-    "end_at": "2026-12-20T21:27:00-05:00",
-    "start_ms": 1797816780000,
-    "end_ms": 1797820020000,
-    "remaining": "2 min left",
+    "episode": 7,
+    "time": "9:27 PM",
+    "start_at": "2026-12-20T21:27:00-05:00",
+    "end_at": "2026-12-20T22:19:00-05:00",
+    "start_ms": 1797820020000,
+    "end_ms": 1797823140000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Killing in Cork",
-      "original_title": "A Killing in Cork",
-      "season": 10,
-      "episode": 7,
-      "time": "9:27 PM",
-      "start_at": "2026-12-20T21:27:00-05:00",
-      "end_at": "2026-12-20T22:19:00-05:00",
-      "start_ms": 1797820020000,
-      "end_ms": 1797823140000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Love and Hate in Cabot Cove",
       "original_title": "Love and Hate in Cabot Cove",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T04:29:00-05:00",
       "start_ms": 1797842220000,
       "end_ms": 1797845340000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder on the Thirtieth Floor",
+      "original_title": "Murder on the Thirtieth Floor",
+      "season": 10,
+      "episode": 15,
+      "time": "4:29 AM",
+      "start_at": "2026-12-21T04:29:00-05:00",
+      "end_at": "2026-12-21T05:21:00-05:00",
+      "start_ms": 1797845340000,
+      "end_ms": 1797848460000,
       "remaining": null,
       "status": "upcoming"
     }
