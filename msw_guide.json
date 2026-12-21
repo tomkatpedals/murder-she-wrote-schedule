@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T14:55:15-05:00",
+  "fetched_at": "2026-12-21T15:00:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Dear Deadly",
-    "original_title": "Dear Deadly",
+    "title": "The Murder Channel",
+    "original_title": "The Murder Channel",
     "season": 11,
-    "episode": 5,
-    "time": "2:04 PM",
-    "start_at": "2026-12-21T14:04:00-05:00",
-    "end_at": "2026-12-21T14:56:00-05:00",
-    "start_ms": 1797879840000,
-    "end_ms": 1797882960000,
-    "remaining": "1 min left",
+    "episode": 6,
+    "time": "2:56 PM",
+    "start_at": "2026-12-21T14:56:00-05:00",
+    "end_at": "2026-12-21T15:49:00-05:00",
+    "start_ms": 1797882960000,
+    "end_ms": 1797886140000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Murder Channel",
-      "original_title": "The Murder Channel",
-      "season": 11,
-      "episode": 6,
-      "time": "2:56 PM",
-      "start_at": "2026-12-21T14:56:00-05:00",
-      "end_at": "2026-12-21T15:49:00-05:00",
-      "start_ms": 1797882960000,
-      "end_ms": 1797886140000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Fatal Paradise",
       "original_title": "Fatal Paradise",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T22:00:00-05:00",
       "start_ms": 1797905160000,
       "end_ms": 1797908400000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in High-C",
+      "original_title": "Murder in High-C",
+      "season": 11,
+      "episode": 14,
+      "time": "10:00 PM",
+      "start_at": "2026-12-21T22:00:00-05:00",
+      "end_at": "2026-12-21T22:53:00-05:00",
+      "start_ms": 1797908400000,
+      "end_ms": 1797911580000,
       "remaining": null,
       "status": "upcoming"
     }
