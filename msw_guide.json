@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T07:00:15-05:00",
+  "fetched_at": "2026-12-21T07:05:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Dying Game",
-    "original_title": "The Dying Game",
+    "title": "The Trouble With Seth",
+    "original_title": "The Trouble With Seth",
     "season": 10,
-    "episode": 17,
-    "time": "6:12 AM",
-    "start_at": "2026-12-21T06:12:00-05:00",
-    "end_at": "2026-12-21T07:04:00-05:00",
-    "start_ms": 1797851520000,
-    "end_ms": 1797854640000,
-    "remaining": "4 min left",
+    "episode": 18,
+    "time": "7:04 AM",
+    "start_at": "2026-12-21T07:04:00-05:00",
+    "end_at": "2026-12-21T07:56:00-05:00",
+    "start_ms": 1797854640000,
+    "end_ms": 1797857760000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Trouble With Seth",
-      "original_title": "The Trouble With Seth",
-      "season": 10,
-      "episode": 18,
-      "time": "7:04 AM",
-      "start_at": "2026-12-21T07:04:00-05:00",
-      "end_at": "2026-12-21T07:56:00-05:00",
-      "start_ms": 1797854640000,
-      "end_ms": 1797857760000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Roadkill",
       "original_title": "Roadkill",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T14:04:00-05:00",
       "start_ms": 1797876780000,
       "end_ms": 1797879840000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dear Deadly",
+      "original_title": "Dear Deadly",
+      "season": 11,
+      "episode": 5,
+      "time": "2:04 PM",
+      "start_at": "2026-12-21T14:04:00-05:00",
+      "end_at": "2026-12-21T14:56:00-05:00",
+      "start_ms": 1797879840000,
+      "end_ms": 1797882960000,
       "remaining": null,
       "status": "upcoming"
     }
