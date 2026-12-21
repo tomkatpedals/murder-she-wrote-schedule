@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T05:20:15-05:00",
+  "fetched_at": "2026-12-21T05:25:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder on the Thirtieth Floor",
-    "original_title": "Murder on the Thirtieth Floor",
+    "title": "Time to Die",
+    "original_title": "Time to Die",
     "season": 10,
-    "episode": 15,
-    "time": "4:29 AM",
-    "start_at": "2026-12-21T04:29:00-05:00",
-    "end_at": "2026-12-21T05:21:00-05:00",
-    "start_ms": 1797845340000,
-    "end_ms": 1797848460000,
-    "remaining": "1 min left",
+    "episode": 16,
+    "time": "5:21 AM",
+    "start_at": "2026-12-21T05:21:00-05:00",
+    "end_at": "2026-12-21T06:12:00-05:00",
+    "start_ms": 1797848460000,
+    "end_ms": 1797851520000,
+    "remaining": "47 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Time to Die",
-      "original_title": "Time to Die",
-      "season": 10,
-      "episode": 16,
-      "time": "5:21 AM",
-      "start_at": "2026-12-21T05:21:00-05:00",
-      "end_at": "2026-12-21T06:12:00-05:00",
-      "start_ms": 1797848460000,
-      "end_ms": 1797851520000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Dying Game",
       "original_title": "The Dying Game",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T12:19:00-05:00",
       "start_ms": 1797870420000,
       "end_ms": 1797873540000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "To Kill a Legend",
+      "original_title": "To Kill a Legend",
+      "season": 11,
+      "episode": 3,
+      "time": "12:19 PM",
+      "start_at": "2026-12-21T12:19:00-05:00",
+      "end_at": "2026-12-21T13:13:00-05:00",
+      "start_ms": 1797873540000,
+      "end_ms": 1797876780000,
       "remaining": null,
       "status": "upcoming"
     }
