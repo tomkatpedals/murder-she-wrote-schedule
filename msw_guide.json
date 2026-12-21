@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T15:45:15-05:00",
+  "fetched_at": "2026-12-21T15:50:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Murder Channel",
-    "original_title": "The Murder Channel",
+    "title": "Fatal Paradise",
+    "original_title": "Fatal Paradise",
     "season": 11,
-    "episode": 6,
-    "time": "2:56 PM",
-    "start_at": "2026-12-21T14:56:00-05:00",
-    "end_at": "2026-12-21T15:49:00-05:00",
-    "start_ms": 1797882960000,
-    "end_ms": 1797886140000,
-    "remaining": "4 min left",
+    "episode": 7,
+    "time": "3:49 PM",
+    "start_at": "2026-12-21T15:49:00-05:00",
+    "end_at": "2026-12-21T16:40:00-05:00",
+    "start_ms": 1797886140000,
+    "end_ms": 1797889200000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Fatal Paradise",
-      "original_title": "Fatal Paradise",
-      "season": 11,
-      "episode": 7,
-      "time": "3:49 PM",
-      "start_at": "2026-12-21T15:49:00-05:00",
-      "end_at": "2026-12-21T16:40:00-05:00",
-      "start_ms": 1797886140000,
-      "end_ms": 1797889200000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Crimson Harvest",
       "original_title": "Crimson Harvest",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T22:53:00-05:00",
       "start_ms": 1797908400000,
       "end_ms": 1797911580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Twice Dead",
+      "original_title": "Twice Dead",
+      "season": 11,
+      "episode": 15,
+      "time": "10:53 PM",
+      "start_at": "2026-12-21T22:53:00-05:00",
+      "end_at": "2026-12-21T23:45:00-05:00",
+      "start_ms": 1797911580000,
+      "end_ms": 1797914700000,
       "remaining": null,
       "status": "upcoming"
     }
