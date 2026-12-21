@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T23:10:15-05:00",
+  "fetched_at": "2026-12-20T23:15:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Love and Hate in Cabot Cove",
-    "original_title": "Love and Hate in Cabot Cove",
+    "title": "Murder at a Discount",
+    "original_title": "Murder at a Discount",
     "season": 10,
-    "episode": 8,
-    "time": "10:19 PM",
-    "start_at": "2026-12-20T22:19:00-05:00",
-    "end_at": "2026-12-20T23:13:00-05:00",
-    "start_ms": 1797823140000,
-    "end_ms": 1797826380000,
-    "remaining": "3 min left",
+    "episode": 9,
+    "time": "11:13 PM",
+    "start_at": "2026-12-20T23:13:00-05:00",
+    "end_at": "2026-12-21T00:06:00-05:00",
+    "start_ms": 1797826380000,
+    "end_ms": 1797829560000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder at a Discount",
-      "original_title": "Murder at a Discount",
-      "season": 10,
-      "episode": 9,
-      "time": "11:13 PM",
-      "start_at": "2026-12-20T23:13:00-05:00",
-      "end_at": "2026-12-21T00:06:00-05:00",
-      "start_ms": 1797826380000,
-      "end_ms": 1797829560000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in White",
       "original_title": "Murder in White",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T06:12:00-05:00",
       "start_ms": 1797848460000,
       "end_ms": 1797851520000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Dying Game",
+      "original_title": "The Dying Game",
+      "season": 10,
+      "episode": 17,
+      "time": "6:12 AM",
+      "start_at": "2026-12-21T06:12:00-05:00",
+      "end_at": "2026-12-21T07:04:00-05:00",
+      "start_ms": 1797851520000,
+      "end_ms": 1797854640000,
       "remaining": null,
       "status": "upcoming"
     }
