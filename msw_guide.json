@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T12:15:14-05:00",
+  "fetched_at": "2026-12-21T12:20:14-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Nest of Vipers",
-    "original_title": "A Nest of Vipers",
+    "title": "To Kill a Legend",
+    "original_title": "To Kill a Legend",
     "season": 11,
-    "episode": 1,
-    "time": "11:27 AM",
-    "start_at": "2026-12-21T11:27:00-05:00",
-    "end_at": "2026-12-21T12:19:00-05:00",
-    "start_ms": 1797870420000,
-    "end_ms": 1797873540000,
-    "remaining": "4 min left",
+    "episode": 3,
+    "time": "12:19 PM",
+    "start_at": "2026-12-21T12:19:00-05:00",
+    "end_at": "2026-12-21T13:13:00-05:00",
+    "start_ms": 1797873540000,
+    "end_ms": 1797876780000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "To Kill a Legend",
-      "original_title": "To Kill a Legend",
-      "season": 11,
-      "episode": 3,
-      "time": "12:19 PM",
-      "start_at": "2026-12-21T12:19:00-05:00",
-      "end_at": "2026-12-21T13:13:00-05:00",
-      "start_ms": 1797873540000,
-      "end_ms": 1797876780000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death in Hawaii",
       "original_title": "Death in Hawaii",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-21T19:21:00-05:00",
       "start_ms": 1797895680000,
       "end_ms": 1797898860000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "An Egg to Die For",
+      "original_title": "An Egg to Die For",
+      "season": 11,
+      "episode": 11,
+      "time": "7:21 PM",
+      "start_at": "2026-12-21T19:21:00-05:00",
+      "end_at": "2026-12-21T20:14:00-05:00",
+      "start_ms": 1797898860000,
+      "end_ms": 1797902040000,
       "remaining": null,
       "status": "upcoming"
     }
