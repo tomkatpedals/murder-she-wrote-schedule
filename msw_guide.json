@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-22T12:50:16-05:00",
+  "fetched_at": "2026-12-22T12:55:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Deadly Bidding",
-    "original_title": "Deadly Bidding",
+    "title": "Frozen Stiff",
+    "original_title": "Frozen Stiff",
     "season": 12,
-    "episode": 9,
-    "time": "12:02 PM",
-    "start_at": "2026-12-22T12:02:00-05:00",
-    "end_at": "2026-12-22T12:54:00-05:00",
-    "start_ms": 1797958920000,
-    "end_ms": 1797962040000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "12:54 PM",
+    "start_at": "2026-12-22T12:54:00-05:00",
+    "end_at": "2026-12-22T13:45:00-05:00",
+    "start_ms": 1797962040000,
+    "end_ms": 1797965100000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Frozen Stiff",
-      "original_title": "Frozen Stiff",
-      "season": 12,
-      "episode": 10,
-      "time": "12:54 PM",
-      "start_at": "2026-12-22T12:54:00-05:00",
-      "end_at": "2026-12-22T13:45:00-05:00",
-      "start_ms": 1797962040000,
-      "end_ms": 1797965100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Unwilling Witness",
       "original_title": "Unwilling Witness",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-22T19:48:00-05:00",
       "start_ms": 1797983760000,
       "end_ms": 1797986880000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Track of a Soldier",
+      "original_title": "Track of a Soldier",
+      "season": 12,
+      "episode": 18,
+      "time": "7:48 PM",
+      "start_at": "2026-12-22T19:48:00-05:00",
+      "end_at": "2026-12-22T20:40:00-05:00",
+      "start_ms": 1797986880000,
+      "end_ms": 1797990000000,
       "remaining": null,
       "status": "upcoming"
     }
