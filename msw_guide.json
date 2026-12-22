@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-21T20:10:15-05:00",
+  "fetched_at": "2026-12-21T20:15:15-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "An Egg to Die For",
-    "original_title": "An Egg to Die For",
+    "title": "The Scent of Murder",
+    "original_title": "The Scent of Murder",
     "season": 11,
-    "episode": 11,
-    "time": "7:21 PM",
-    "start_at": "2026-12-21T19:21:00-05:00",
-    "end_at": "2026-12-21T20:14:00-05:00",
-    "start_ms": 1797898860000,
-    "end_ms": 1797902040000,
-    "remaining": "4 min left",
+    "episode": 12,
+    "time": "8:14 PM",
+    "start_at": "2026-12-21T20:14:00-05:00",
+    "end_at": "2026-12-21T21:06:00-05:00",
+    "start_ms": 1797902040000,
+    "end_ms": 1797905160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Scent of Murder",
-      "original_title": "The Scent of Murder",
-      "season": 11,
-      "episode": 12,
-      "time": "8:14 PM",
-      "start_at": "2026-12-21T20:14:00-05:00",
-      "end_at": "2026-12-21T21:06:00-05:00",
-      "start_ms": 1797902040000,
-      "end_ms": 1797905160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death 'n Denial",
       "original_title": "Death 'n Denial",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-22T03:15:00-05:00",
       "start_ms": 1797924060000,
       "end_ms": 1797927300000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Another Killing in Cork",
+      "original_title": "Another Killing in Cork",
+      "season": 11,
+      "episode": 20,
+      "time": "3:15 AM",
+      "start_at": "2026-12-22T03:15:00-05:00",
+      "end_at": "2026-12-22T04:08:00-05:00",
+      "start_ms": 1797927300000,
+      "end_ms": 1797930480000,
       "remaining": null,
       "status": "upcoming"
     }
