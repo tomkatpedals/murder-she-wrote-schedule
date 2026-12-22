@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-22T14:35:16-05:00",
+  "fetched_at": "2026-12-22T14:40:16-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Unwilling Witness",
-    "original_title": "Unwilling Witness",
+    "title": "Kendo Killing",
+    "original_title": "Kendo Killing",
     "season": 12,
-    "episode": 11,
-    "time": "1:45 PM",
-    "start_at": "2026-12-22T13:45:00-05:00",
-    "end_at": "2026-12-22T14:37:00-05:00",
-    "start_ms": 1797965100000,
-    "end_ms": 1797968220000,
-    "remaining": "2 min left",
+    "episode": 12,
+    "time": "2:37 PM",
+    "start_at": "2026-12-22T14:37:00-05:00",
+    "end_at": "2026-12-22T15:28:00-05:00",
+    "start_ms": 1797968220000,
+    "end_ms": 1797971280000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Kendo Killing",
-      "original_title": "Kendo Killing",
-      "season": 12,
-      "episode": 12,
-      "time": "2:37 PM",
-      "start_at": "2026-12-22T14:37:00-05:00",
-      "end_at": "2026-12-22T15:28:00-05:00",
-      "start_ms": 1797968220000,
-      "end_ms": 1797971280000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death Goes Double Platinum",
       "original_title": "Death Goes Double Platinum",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-22T21:32:00-05:00",
       "start_ms": 1797990000000,
       "end_ms": 1797993120000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Southern Double-Cross",
+      "original_title": "Southern Double-Cross",
+      "season": 12,
+      "episode": 20,
+      "time": "9:32 PM",
+      "start_at": "2026-12-22T21:32:00-05:00",
+      "end_at": "2026-12-22T22:24:00-05:00",
+      "start_ms": 1797993120000,
+      "end_ms": 1797996240000,
       "remaining": null,
       "status": "upcoming"
     }
