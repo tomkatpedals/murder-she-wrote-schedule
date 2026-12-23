@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-23T17:10:16-05:00",
+  "fetched_at": "2026-12-23T17:15:20-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Tough Guys Don't Die",
-    "original_title": "Tough Guys Don't Die",
+    "title": "Sudden Death",
+    "original_title": "Sudden Death",
     "season": 1,
-    "episode": 17,
-    "time": "4:17 PM",
-    "start_at": "2026-12-23T16:17:00-05:00",
-    "end_at": "2026-12-23T17:11:00-05:00",
-    "start_ms": 1798060620000,
-    "end_ms": 1798063860000,
-    "remaining": "1 min left",
+    "episode": 18,
+    "time": "5:11 PM",
+    "start_at": "2026-12-23T17:11:00-05:00",
+    "end_at": "2026-12-23T18:05:00-05:00",
+    "start_ms": 1798063860000,
+    "end_ms": 1798067100000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Sudden Death",
-      "original_title": "Sudden Death",
-      "season": 1,
-      "episode": 18,
-      "time": "5:11 PM",
-      "start_at": "2026-12-23T17:11:00-05:00",
-      "end_at": "2026-12-23T18:05:00-05:00",
-      "start_ms": 1798063860000,
-      "end_ms": 1798067100000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Footnote to Murder",
       "original_title": "Footnote to Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T00:26:00-05:00",
       "start_ms": 1798086720000,
       "end_ms": 1798089960000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in the Afternoon",
+      "original_title": "Murder in the Afternoon",
+      "season": 2,
+      "episode": 3,
+      "time": "12:26 AM",
+      "start_at": "2026-12-24T00:26:00-05:00",
+      "end_at": "2026-12-24T01:20:00-05:00",
+      "start_ms": 1798089960000,
+      "end_ms": 1798093200000,
       "remaining": null,
       "status": "upcoming"
     }
