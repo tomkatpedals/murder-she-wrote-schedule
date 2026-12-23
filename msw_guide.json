@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-23T18:00:16-05:00",
+  "fetched_at": "2026-12-23T18:05:17-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Sudden Death",
-    "original_title": "Sudden Death",
+    "title": "Footnote to Murder",
+    "original_title": "Footnote to Murder",
     "season": 1,
-    "episode": 18,
-    "time": "5:11 PM",
-    "start_at": "2026-12-23T17:11:00-05:00",
-    "end_at": "2026-12-23T18:05:00-05:00",
-    "start_ms": 1798063860000,
-    "end_ms": 1798067100000,
-    "remaining": "5 min left",
+    "episode": 19,
+    "time": "6:05 PM",
+    "start_at": "2026-12-23T18:05:00-05:00",
+    "end_at": "2026-12-23T19:00:00-05:00",
+    "start_ms": 1798067100000,
+    "end_ms": 1798070400000,
+    "remaining": "55 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Footnote to Murder",
-      "original_title": "Footnote to Murder",
-      "season": 1,
-      "episode": 19,
-      "time": "6:05 PM",
-      "start_at": "2026-12-23T18:05:00-05:00",
-      "end_at": "2026-12-23T19:00:00-05:00",
-      "start_ms": 1798067100000,
-      "end_ms": 1798070400000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder Takes the Bus",
       "original_title": "Murder Takes the Bus",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T01:20:00-05:00",
       "start_ms": 1798089960000,
       "end_ms": 1798093200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "School for Scandal",
+      "original_title": "School for Scandal",
+      "season": 2,
+      "episode": 4,
+      "time": "1:20 AM",
+      "start_at": "2026-12-24T01:20:00-05:00",
+      "end_at": "2026-12-24T02:14:00-05:00",
+      "start_ms": 1798093200000,
+      "end_ms": 1798096440000,
       "remaining": null,
       "status": "upcoming"
     }
