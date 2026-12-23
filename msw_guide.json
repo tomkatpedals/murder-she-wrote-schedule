@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-22T18:55:17-05:00",
+  "fetched_at": "2026-12-22T19:00:17-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder Among Friends",
-    "original_title": "Murder Among Friends",
+    "title": "Something Foul in Flappieville",
+    "original_title": "Something Foul in Flappieville",
     "season": 12,
-    "episode": 16,
-    "time": "6:04 PM",
-    "start_at": "2026-12-22T18:04:00-05:00",
-    "end_at": "2026-12-22T18:56:00-05:00",
-    "start_ms": 1797980640000,
-    "end_ms": 1797983760000,
-    "remaining": "1 min left",
+    "episode": 17,
+    "time": "6:56 PM",
+    "start_at": "2026-12-22T18:56:00-05:00",
+    "end_at": "2026-12-22T19:48:00-05:00",
+    "start_ms": 1797983760000,
+    "end_ms": 1797986880000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Something Foul in Flappieville",
-      "original_title": "Something Foul in Flappieville",
-      "season": 12,
-      "episode": 17,
-      "time": "6:56 PM",
-      "start_at": "2026-12-22T18:56:00-05:00",
-      "end_at": "2026-12-22T19:48:00-05:00",
-      "start_ms": 1797983760000,
-      "end_ms": 1797986880000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Track of a Soldier",
       "original_title": "Track of a Soldier",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-23T01:52:00-05:00",
       "start_ms": 1798005600000,
       "end_ms": 1798008720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Murder of Sherlock Holmes",
+      "original_title": "The Murder of Sherlock Holmes",
+      "season": 1,
+      "episode": 1,
+      "time": "1:52 AM",
+      "start_at": "2026-12-23T01:52:00-05:00",
+      "end_at": "2026-12-23T02:44:00-05:00",
+      "start_ms": 1798008720000,
+      "end_ms": 1798011840000,
       "remaining": null,
       "status": "upcoming"
     }
