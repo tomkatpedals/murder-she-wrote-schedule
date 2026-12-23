@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-23T03:35:16-05:00",
+  "fetched_at": "2026-12-23T03:40:16-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Murder of Sherlock Holmes",
-    "original_title": "The Murder of Sherlock Holmes",
+    "title": "Deadly Lady",
+    "original_title": "Deadly Lady",
     "season": 1,
-    "episode": 1,
-    "time": "2:44 AM",
-    "start_at": "2026-12-23T02:44:00-05:00",
-    "end_at": "2026-12-23T03:37:00-05:00",
-    "start_ms": 1798011840000,
-    "end_ms": 1798015020000,
-    "remaining": "2 min left",
+    "episode": 3,
+    "time": "3:37 AM",
+    "start_at": "2026-12-23T03:37:00-05:00",
+    "end_at": "2026-12-23T04:32:00-05:00",
+    "start_ms": 1798015020000,
+    "end_ms": 1798018320000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Deadly Lady",
-      "original_title": "Deadly Lady",
-      "season": 1,
-      "episode": 3,
-      "time": "3:37 AM",
-      "start_at": "2026-12-23T03:37:00-05:00",
-      "end_at": "2026-12-23T04:32:00-05:00",
-      "start_ms": 1798015020000,
-      "end_ms": 1798018320000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Birds of a Feather",
       "original_title": "Birds of a Feather",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-23T10:51:00-05:00",
       "start_ms": 1798037820000,
       "end_ms": 1798041060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death Casts a Spell",
+      "original_title": "Death Casts a Spell",
+      "season": 1,
+      "episode": 11,
+      "time": "10:51 AM",
+      "start_at": "2026-12-23T10:51:00-05:00",
+      "end_at": "2026-12-23T11:46:00-05:00",
+      "start_ms": 1798041060000,
+      "end_ms": 1798044360000,
       "remaining": null,
       "status": "upcoming"
     }
