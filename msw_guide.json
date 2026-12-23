@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-23T16:15:16-05:00",
+  "fetched_at": "2026-12-23T16:25:16-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Paint Me a Murder",
-    "original_title": "Paint Me a Murder",
+    "title": "Tough Guys Don't Die",
+    "original_title": "Tough Guys Don't Die",
     "season": 1,
-    "episode": 16,
-    "time": "3:23 PM",
-    "start_at": "2026-12-23T15:23:00-05:00",
-    "end_at": "2026-12-23T16:17:00-05:00",
-    "start_ms": 1798057380000,
-    "end_ms": 1798060620000,
-    "remaining": "2 min left",
+    "episode": 17,
+    "time": "4:17 PM",
+    "start_at": "2026-12-23T16:17:00-05:00",
+    "end_at": "2026-12-23T17:11:00-05:00",
+    "start_ms": 1798060620000,
+    "end_ms": 1798063860000,
+    "remaining": "46 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Tough Guys Don't Die",
-      "original_title": "Tough Guys Don't Die",
-      "season": 1,
-      "episode": 17,
-      "time": "4:17 PM",
-      "start_at": "2026-12-23T16:17:00-05:00",
-      "end_at": "2026-12-23T17:11:00-05:00",
-      "start_ms": 1798060620000,
-      "end_ms": 1798063860000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Sudden Death",
       "original_title": "Sudden Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-23T23:32:00-05:00",
       "start_ms": 1798083480000,
       "end_ms": 1798086720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Joshua Peabody Died Here ... Possibly",
+      "original_title": "Joshua Peabody Died Here ... Possibly",
+      "season": 2,
+      "episode": 2,
+      "time": "11:32 PM",
+      "start_at": "2026-12-23T23:32:00-05:00",
+      "end_at": "2026-12-24T00:26:00-05:00",
+      "start_ms": 1798086720000,
+      "end_ms": 1798089960000,
       "remaining": null,
       "status": "upcoming"
     }
