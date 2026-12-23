@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-22T20:35:16-05:00",
+  "fetched_at": "2026-12-22T20:40:17-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Track of a Soldier",
-    "original_title": "Track of a Soldier",
+    "title": "Evidence of Malice",
+    "original_title": "Evidence of Malice",
     "season": 12,
-    "episode": 18,
-    "time": "7:48 PM",
-    "start_at": "2026-12-22T19:48:00-05:00",
-    "end_at": "2026-12-22T20:40:00-05:00",
-    "start_ms": 1797986880000,
-    "end_ms": 1797990000000,
-    "remaining": "5 min left",
+    "episode": 19,
+    "time": "8:40 PM",
+    "start_at": "2026-12-22T20:40:00-05:00",
+    "end_at": "2026-12-22T21:32:00-05:00",
+    "start_ms": 1797990000000,
+    "end_ms": 1797993120000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Evidence of Malice",
-      "original_title": "Evidence of Malice",
-      "season": 12,
-      "episode": 19,
-      "time": "8:40 PM",
-      "start_at": "2026-12-22T20:40:00-05:00",
-      "end_at": "2026-12-22T21:32:00-05:00",
-      "start_ms": 1797990000000,
-      "end_ms": 1797993120000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Southern Double-Cross",
       "original_title": "Southern Double-Cross",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-23T03:37:00-05:00",
       "start_ms": 1798011840000,
       "end_ms": 1798015020000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Deadly Lady",
+      "original_title": "Deadly Lady",
+      "season": 1,
+      "episode": 3,
+      "time": "3:37 AM",
+      "start_at": "2026-12-23T03:37:00-05:00",
+      "end_at": "2026-12-23T04:32:00-05:00",
+      "start_ms": 1798015020000,
+      "end_ms": 1798018320000,
       "remaining": null,
       "status": "upcoming"
     }
