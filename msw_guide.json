@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-23T15:20:16-05:00",
+  "fetched_at": "2026-12-23T15:30:17-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "My Johnny Lies Over the Ocean",
-    "original_title": "My Johnny Lies Over the Ocean",
+    "title": "Paint Me a Murder",
+    "original_title": "Paint Me a Murder",
     "season": 1,
-    "episode": 15,
-    "time": "2:28 PM",
-    "start_at": "2026-12-23T14:28:00-05:00",
-    "end_at": "2026-12-23T15:23:00-05:00",
-    "start_ms": 1798054080000,
-    "end_ms": 1798057380000,
-    "remaining": "3 min left",
+    "episode": 16,
+    "time": "3:23 PM",
+    "start_at": "2026-12-23T15:23:00-05:00",
+    "end_at": "2026-12-23T16:17:00-05:00",
+    "start_ms": 1798057380000,
+    "end_ms": 1798060620000,
+    "remaining": "47 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Paint Me a Murder",
-      "original_title": "Paint Me a Murder",
-      "season": 1,
-      "episode": 16,
-      "time": "3:23 PM",
-      "start_at": "2026-12-23T15:23:00-05:00",
-      "end_at": "2026-12-23T16:17:00-05:00",
-      "start_ms": 1798057380000,
-      "end_ms": 1798060620000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Tough Guys Don't Die",
       "original_title": "Tough Guys Don't Die",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-23T22:38:00-05:00",
       "start_ms": 1798080180000,
       "end_ms": 1798083480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Widow, Weep for Me",
+      "original_title": "Widow, Weep for Me",
+      "season": 2,
+      "episode": 1,
+      "time": "10:38 PM",
+      "start_at": "2026-12-23T22:38:00-05:00",
+      "end_at": "2026-12-23T23:32:00-05:00",
+      "start_ms": 1798083480000,
+      "end_ms": 1798086720000,
       "remaining": null,
       "status": "upcoming"
     }
