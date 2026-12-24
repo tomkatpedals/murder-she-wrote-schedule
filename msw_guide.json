@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T01:15:17-05:00",
+  "fetched_at": "2026-12-24T01:20:17-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder in the Afternoon",
-    "original_title": "Murder in the Afternoon",
+    "title": "School for Scandal",
+    "original_title": "School for Scandal",
     "season": 2,
-    "episode": 3,
-    "time": "12:26 AM",
-    "start_at": "2026-12-24T00:26:00-05:00",
-    "end_at": "2026-12-24T01:20:00-05:00",
-    "start_ms": 1798089960000,
-    "end_ms": 1798093200000,
-    "remaining": "5 min left",
+    "episode": 4,
+    "time": "1:20 AM",
+    "start_at": "2026-12-24T01:20:00-05:00",
+    "end_at": "2026-12-24T02:14:00-05:00",
+    "start_ms": 1798093200000,
+    "end_ms": 1798096440000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "School for Scandal",
-      "original_title": "School for Scandal",
-      "season": 2,
-      "episode": 4,
-      "time": "1:20 AM",
-      "start_at": "2026-12-24T01:20:00-05:00",
-      "end_at": "2026-12-24T02:14:00-05:00",
-      "start_ms": 1798093200000,
-      "end_ms": 1798096440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Sing a Song of Murder",
       "original_title": "Sing a Song of Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T08:32:00-05:00",
       "start_ms": 1798115880000,
       "end_ms": 1798119120000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder by Appointment Only",
+      "original_title": "Murder by Appointment Only",
+      "season": 2,
+      "episode": 12,
+      "time": "8:32 AM",
+      "start_at": "2026-12-24T08:32:00-05:00",
+      "end_at": "2026-12-24T09:26:00-05:00",
+      "start_ms": 1798119120000,
+      "end_ms": 1798122360000,
       "remaining": null,
       "status": "upcoming"
     }
