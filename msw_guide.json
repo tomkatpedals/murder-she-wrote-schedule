@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T17:25:20-05:00",
+  "fetched_at": "2026-12-24T17:30:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Perfect Foil",
-    "original_title": "The Perfect Foil",
+    "title": "If the Frame Fits",
+    "original_title": "If the Frame Fits",
     "season": 2,
-    "episode": 21,
-    "time": "4:36 PM",
-    "start_at": "2026-12-24T16:36:00-05:00",
-    "end_at": "2026-12-24T17:29:00-05:00",
-    "start_ms": 1798148160000,
-    "end_ms": 1798151340000,
-    "remaining": "4 min left",
+    "episode": 22,
+    "time": "5:29 PM",
+    "start_at": "2026-12-24T17:29:00-05:00",
+    "end_at": "2026-12-24T18:23:00-05:00",
+    "start_ms": 1798151340000,
+    "end_ms": 1798154580000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "If the Frame Fits",
-      "original_title": "If the Frame Fits",
-      "season": 2,
-      "episode": 22,
-      "time": "5:29 PM",
-      "start_at": "2026-12-24T17:29:00-05:00",
-      "end_at": "2026-12-24T18:23:00-05:00",
-      "start_ms": 1798151340000,
-      "end_ms": 1798154580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death Stalks the Big Top Part 1",
       "original_title": "Death Stalks the Big Top Part 1",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T00:39:00-05:00",
       "start_ms": 1798173900000,
       "end_ms": 1798177140000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Magnum on Ice",
+      "original_title": "Magnum on Ice",
+      "season": 3,
+      "episode": 8,
+      "time": "12:39 AM",
+      "start_at": "2026-12-25T00:39:00-05:00",
+      "end_at": "2026-12-25T01:33:00-05:00",
+      "start_ms": 1798177140000,
+      "end_ms": 1798180380000,
       "remaining": null,
       "status": "upcoming"
     }
