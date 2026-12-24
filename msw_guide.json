@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T14:45:18-05:00",
+  "fetched_at": "2026-12-24T14:50:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "If a Body Meet a Body",
-    "original_title": "If a Body Meet a Body",
+    "title": "Christopher Bundy - Died on Sunday",
+    "original_title": "Christopher Bundy - Died on Sunday",
     "season": 2,
-    "episode": 18,
-    "time": "1:54 PM",
-    "start_at": "2026-12-24T13:54:00-05:00",
-    "end_at": "2026-12-24T14:48:00-05:00",
-    "start_ms": 1798138440000,
-    "end_ms": 1798141680000,
-    "remaining": "3 min left",
+    "episode": 19,
+    "time": "2:48 PM",
+    "start_at": "2026-12-24T14:48:00-05:00",
+    "end_at": "2026-12-24T15:42:00-05:00",
+    "start_ms": 1798141680000,
+    "end_ms": 1798144920000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Christopher Bundy - Died on Sunday",
-      "original_title": "Christopher Bundy - Died on Sunday",
-      "season": 2,
-      "episode": 19,
-      "time": "2:48 PM",
-      "start_at": "2026-12-24T14:48:00-05:00",
-      "end_at": "2026-12-24T15:42:00-05:00",
-      "start_ms": 1798141680000,
-      "end_ms": 1798144920000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Menace, Anyone?",
       "original_title": "Menace, Anyone?",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T21:58:00-05:00",
       "start_ms": 1798164240000,
       "end_ms": 1798167480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Corned Beef and Carnage",
+      "original_title": "Corned Beef and Carnage",
+      "season": 3,
+      "episode": 5,
+      "time": "9:58 PM",
+      "start_at": "2026-12-24T21:58:00-05:00",
+      "end_at": "2026-12-24T22:52:00-05:00",
+      "start_ms": 1798167480000,
+      "end_ms": 1798170720000,
       "remaining": null,
       "status": "upcoming"
     }
