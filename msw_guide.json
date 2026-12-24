@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T11:10:19-05:00",
+  "fetched_at": "2026-12-24T11:15:18-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Keep the Home Fries Burning",
-    "original_title": "Keep the Home Fries Burning",
+    "title": "Powder Keg",
+    "original_title": "Powder Keg",
     "season": 2,
-    "episode": 14,
-    "time": "10:18 AM",
-    "start_at": "2026-12-24T10:18:00-05:00",
-    "end_at": "2026-12-24T11:12:00-05:00",
-    "start_ms": 1798125480000,
-    "end_ms": 1798128720000,
-    "remaining": "2 min left",
+    "episode": 15,
+    "time": "11:12 AM",
+    "start_at": "2026-12-24T11:12:00-05:00",
+    "end_at": "2026-12-24T12:06:00-05:00",
+    "start_ms": 1798128720000,
+    "end_ms": 1798131960000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Powder Keg",
-      "original_title": "Powder Keg",
-      "season": 2,
-      "episode": 15,
-      "time": "11:12 AM",
-      "start_at": "2026-12-24T11:12:00-05:00",
-      "end_at": "2026-12-24T12:06:00-05:00",
-      "start_ms": 1798128720000,
-      "end_ms": 1798131960000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in the Electric Cathedral",
       "original_title": "Murder in the Electric Cathedral",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T18:23:00-05:00",
       "start_ms": 1798151340000,
       "end_ms": 1798154580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death Stalks the Big Top Part 1",
+      "original_title": "Death Stalks the Big Top Part 1",
+      "season": 3,
+      "episode": 1,
+      "time": "6:23 PM",
+      "start_at": "2026-12-24T18:23:00-05:00",
+      "end_at": "2026-12-24T19:17:00-05:00",
+      "start_ms": 1798154580000,
+      "end_ms": 1798157820000,
       "remaining": null,
       "status": "upcoming"
     }
