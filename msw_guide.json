@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T00:25:17-05:00",
+  "fetched_at": "2026-12-24T00:30:16-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Joshua Peabody Died Here ... Possibly",
-    "original_title": "Joshua Peabody Died Here ... Possibly",
+    "title": "Murder in the Afternoon",
+    "original_title": "Murder in the Afternoon",
     "season": 2,
-    "episode": 2,
-    "time": "11:32 PM",
-    "start_at": "2026-12-23T23:32:00-05:00",
-    "end_at": "2026-12-24T00:26:00-05:00",
-    "start_ms": 1798086720000,
-    "end_ms": 1798089960000,
-    "remaining": "1 min left",
+    "episode": 3,
+    "time": "12:26 AM",
+    "start_at": "2026-12-24T00:26:00-05:00",
+    "end_at": "2026-12-24T01:20:00-05:00",
+    "start_ms": 1798089960000,
+    "end_ms": 1798093200000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in the Afternoon",
-      "original_title": "Murder in the Afternoon",
-      "season": 2,
-      "episode": 3,
-      "time": "12:26 AM",
-      "start_at": "2026-12-24T00:26:00-05:00",
-      "end_at": "2026-12-24T01:20:00-05:00",
-      "start_ms": 1798089960000,
-      "end_ms": 1798093200000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "School for Scandal",
       "original_title": "School for Scandal",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T07:38:00-05:00",
       "start_ms": 1798112640000,
       "end_ms": 1798115880000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder Digs Deep",
+      "original_title": "Murder Digs Deep",
+      "season": 2,
+      "episode": 11,
+      "time": "7:38 AM",
+      "start_at": "2026-12-24T07:38:00-05:00",
+      "end_at": "2026-12-24T08:32:00-05:00",
+      "start_ms": 1798115880000,
+      "end_ms": 1798119120000,
       "remaining": null,
       "status": "upcoming"
     }
