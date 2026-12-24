@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T06:40:19-05:00",
+  "fetched_at": "2026-12-24T06:45:18-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Jessica Behind Bars",
-    "original_title": "Jessica Behind Bars",
+    "title": "Sticks and Stones",
+    "original_title": "Sticks and Stones",
     "season": 2,
-    "episode": 9,
-    "time": "5:50 AM",
-    "start_at": "2026-12-24T05:50:00-05:00",
-    "end_at": "2026-12-24T06:44:00-05:00",
-    "start_ms": 1798109400000,
-    "end_ms": 1798112640000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "6:44 AM",
+    "start_at": "2026-12-24T06:44:00-05:00",
+    "end_at": "2026-12-24T07:38:00-05:00",
+    "start_ms": 1798112640000,
+    "end_ms": 1798115880000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Sticks and Stones",
-      "original_title": "Sticks and Stones",
-      "season": 2,
-      "episode": 10,
-      "time": "6:44 AM",
-      "start_at": "2026-12-24T06:44:00-05:00",
-      "end_at": "2026-12-24T07:38:00-05:00",
-      "start_ms": 1798112640000,
-      "end_ms": 1798115880000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder Digs Deep",
       "original_title": "Murder Digs Deep",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T13:54:00-05:00",
       "start_ms": 1798135200000,
       "end_ms": 1798138440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "If a Body Meet a Body",
+      "original_title": "If a Body Meet a Body",
+      "season": 2,
+      "episode": 18,
+      "time": "1:54 PM",
+      "start_at": "2026-12-24T13:54:00-05:00",
+      "end_at": "2026-12-24T14:48:00-05:00",
+      "start_ms": 1798138440000,
+      "end_ms": 1798141680000,
       "remaining": null,
       "status": "upcoming"
     }
