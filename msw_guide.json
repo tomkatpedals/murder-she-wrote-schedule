@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T12:00:18-05:00",
+  "fetched_at": "2026-12-24T12:10:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Powder Keg",
-    "original_title": "Powder Keg",
+    "title": "Murder in the Electric Cathedral",
+    "original_title": "Murder in the Electric Cathedral",
     "season": 2,
-    "episode": 15,
-    "time": "11:12 AM",
-    "start_at": "2026-12-24T11:12:00-05:00",
-    "end_at": "2026-12-24T12:06:00-05:00",
-    "start_ms": 1798128720000,
-    "end_ms": 1798131960000,
-    "remaining": "6 min left",
+    "episode": 16,
+    "time": "12:06 PM",
+    "start_at": "2026-12-24T12:06:00-05:00",
+    "end_at": "2026-12-24T13:00:00-05:00",
+    "start_ms": 1798131960000,
+    "end_ms": 1798135200000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in the Electric Cathedral",
-      "original_title": "Murder in the Electric Cathedral",
-      "season": 2,
-      "episode": 16,
-      "time": "12:06 PM",
-      "start_at": "2026-12-24T12:06:00-05:00",
-      "end_at": "2026-12-24T13:00:00-05:00",
-      "start_ms": 1798131960000,
-      "end_ms": 1798135200000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "One Good Bid Deserves a Murder",
       "original_title": "One Good Bid Deserves a Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T19:17:00-05:00",
       "start_ms": 1798154580000,
       "end_ms": 1798157820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Death Stalks the Big Top Part 2",
+      "original_title": "Death Stalks the Big Top Part 2",
+      "season": 3,
+      "episode": 2,
+      "time": "7:17 PM",
+      "start_at": "2026-12-24T19:17:00-05:00",
+      "end_at": "2026-12-24T20:11:00-05:00",
+      "start_ms": 1798157820000,
+      "end_ms": 1798161060000,
       "remaining": null,
       "status": "upcoming"
     }
