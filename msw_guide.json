@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T02:10:17-05:00",
+  "fetched_at": "2026-12-24T02:15:18-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "School for Scandal",
-    "original_title": "School for Scandal",
+    "title": "Sing a Song of Murder",
+    "original_title": "Sing a Song of Murder",
     "season": 2,
-    "episode": 4,
-    "time": "1:20 AM",
-    "start_at": "2026-12-24T01:20:00-05:00",
-    "end_at": "2026-12-24T02:14:00-05:00",
-    "start_ms": 1798093200000,
-    "end_ms": 1798096440000,
-    "remaining": "4 min left",
+    "episode": 5,
+    "time": "2:14 AM",
+    "start_at": "2026-12-24T02:14:00-05:00",
+    "end_at": "2026-12-24T03:08:00-05:00",
+    "start_ms": 1798096440000,
+    "end_ms": 1798099680000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Sing a Song of Murder",
-      "original_title": "Sing a Song of Murder",
-      "season": 2,
-      "episode": 5,
-      "time": "2:14 AM",
-      "start_at": "2026-12-24T02:14:00-05:00",
-      "end_at": "2026-12-24T03:08:00-05:00",
-      "start_ms": 1798096440000,
-      "end_ms": 1798099680000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Reflections of the Mind",
       "original_title": "Reflections of the Mind",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T09:26:00-05:00",
       "start_ms": 1798119120000,
       "end_ms": 1798122360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Trial by Error",
+      "original_title": "Trial by Error",
+      "season": 2,
+      "episode": 13,
+      "time": "9:26 AM",
+      "start_at": "2026-12-24T09:26:00-05:00",
+      "end_at": "2026-12-24T10:18:00-05:00",
+      "start_ms": 1798122360000,
+      "end_ms": 1798125480000,
       "remaining": null,
       "status": "upcoming"
     }
