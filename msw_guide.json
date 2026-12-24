@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T09:25:19-05:00",
+  "fetched_at": "2026-12-24T09:30:18-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder by Appointment Only",
-    "original_title": "Murder by Appointment Only",
+    "title": "Trial by Error",
+    "original_title": "Trial by Error",
     "season": 2,
-    "episode": 12,
-    "time": "8:32 AM",
-    "start_at": "2026-12-24T08:32:00-05:00",
-    "end_at": "2026-12-24T09:26:00-05:00",
-    "start_ms": 1798119120000,
-    "end_ms": 1798122360000,
-    "remaining": "1 min left",
+    "episode": 13,
+    "time": "9:26 AM",
+    "start_at": "2026-12-24T09:26:00-05:00",
+    "end_at": "2026-12-24T10:18:00-05:00",
+    "start_ms": 1798122360000,
+    "end_ms": 1798125480000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Trial by Error",
-      "original_title": "Trial by Error",
-      "season": 2,
-      "episode": 13,
-      "time": "9:26 AM",
-      "start_at": "2026-12-24T09:26:00-05:00",
-      "end_at": "2026-12-24T10:18:00-05:00",
-      "start_ms": 1798122360000,
-      "end_ms": 1798125480000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Keep the Home Fries Burning",
       "original_title": "Keep the Home Fries Burning",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T16:36:00-05:00",
       "start_ms": 1798144920000,
       "end_ms": 1798148160000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Perfect Foil",
+      "original_title": "The Perfect Foil",
+      "season": 2,
+      "episode": 21,
+      "time": "4:36 PM",
+      "start_at": "2026-12-24T16:36:00-05:00",
+      "end_at": "2026-12-24T17:29:00-05:00",
+      "start_ms": 1798148160000,
+      "end_ms": 1798151340000,
       "remaining": null,
       "status": "upcoming"
     }
