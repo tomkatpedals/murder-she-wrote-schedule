@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T15:40:19-05:00",
+  "fetched_at": "2026-12-24T15:45:18-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Christopher Bundy - Died on Sunday",
-    "original_title": "Christopher Bundy - Died on Sunday",
+    "title": "Menace, Anyone?",
+    "original_title": "Menace, Anyone?",
     "season": 2,
-    "episode": 19,
-    "time": "2:48 PM",
-    "start_at": "2026-12-24T14:48:00-05:00",
-    "end_at": "2026-12-24T15:42:00-05:00",
-    "start_ms": 1798141680000,
-    "end_ms": 1798144920000,
-    "remaining": "2 min left",
+    "episode": 20,
+    "time": "3:42 PM",
+    "start_at": "2026-12-24T15:42:00-05:00",
+    "end_at": "2026-12-24T16:36:00-05:00",
+    "start_ms": 1798144920000,
+    "end_ms": 1798148160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Menace, Anyone?",
-      "original_title": "Menace, Anyone?",
-      "season": 2,
-      "episode": 20,
-      "time": "3:42 PM",
-      "start_at": "2026-12-24T15:42:00-05:00",
-      "end_at": "2026-12-24T16:36:00-05:00",
-      "start_ms": 1798144920000,
-      "end_ms": 1798148160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Perfect Foil",
       "original_title": "The Perfect Foil",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-24T22:52:00-05:00",
       "start_ms": 1798167480000,
       "end_ms": 1798170720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Dead Man's Gold",
+      "original_title": "Dead Man's Gold",
+      "season": 3,
+      "episode": 6,
+      "time": "10:52 PM",
+      "start_at": "2026-12-24T22:52:00-05:00",
+      "end_at": "2026-12-24T23:45:00-05:00",
+      "start_ms": 1798170720000,
+      "end_ms": 1798173900000,
       "remaining": null,
       "status": "upcoming"
     }
