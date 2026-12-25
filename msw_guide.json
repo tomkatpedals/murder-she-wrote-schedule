@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T06:00:19-05:00",
+  "fetched_at": "2026-12-25T06:05:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Crossed Up",
-    "original_title": "Crossed Up",
+    "title": "Murder in a Minor Key",
+    "original_title": "Murder in a Minor Key",
     "season": 3,
-    "episode": 13,
-    "time": "5:07 AM",
-    "start_at": "2026-12-25T05:07:00-05:00",
-    "end_at": "2026-12-25T06:01:00-05:00",
-    "start_ms": 1798193220000,
-    "end_ms": 1798196460000,
-    "remaining": "1 min left",
+    "episode": 14,
+    "time": "6:01 AM",
+    "start_at": "2026-12-25T06:01:00-05:00",
+    "end_at": "2026-12-25T06:55:00-05:00",
+    "start_ms": 1798196460000,
+    "end_ms": 1798199700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in a Minor Key",
-      "original_title": "Murder in a Minor Key",
-      "season": 3,
-      "episode": 14,
-      "time": "6:01 AM",
-      "start_at": "2026-12-25T06:01:00-05:00",
-      "end_at": "2026-12-25T06:55:00-05:00",
-      "start_ms": 1798196460000,
-      "end_ms": 1798199700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Bottom Line Is Murder",
       "original_title": "The Bottom Line Is Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T13:39:00-05:00",
       "start_ms": 1798220700000,
       "end_ms": 1798223940000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder, She Spoke",
+      "original_title": "Murder, She Spoke",
+      "season": 3,
+      "episode": 22,
+      "time": "1:39 PM",
+      "start_at": "2026-12-25T13:39:00-05:00",
+      "end_at": "2026-12-25T14:32:00-05:00",
+      "start_ms": 1798223940000,
+      "end_ms": 1798227120000,
       "remaining": null,
       "status": "upcoming"
     }
