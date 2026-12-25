@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T23:40:19-05:00",
+  "fetched_at": "2026-12-24T23:45:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Dead Man's Gold",
-    "original_title": "Dead Man's Gold",
+    "title": "Deadline for Murder",
+    "original_title": "Deadline for Murder",
     "season": 3,
-    "episode": 6,
-    "time": "10:52 PM",
-    "start_at": "2026-12-24T22:52:00-05:00",
-    "end_at": "2026-12-24T23:45:00-05:00",
-    "start_ms": 1798170720000,
-    "end_ms": 1798173900000,
-    "remaining": "5 min left",
+    "episode": 7,
+    "time": "11:45 PM",
+    "start_at": "2026-12-24T23:45:00-05:00",
+    "end_at": "2026-12-25T00:39:00-05:00",
+    "start_ms": 1798173900000,
+    "end_ms": 1798177140000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Deadline for Murder",
-      "original_title": "Deadline for Murder",
-      "season": 3,
-      "episode": 7,
-      "time": "11:45 PM",
-      "start_at": "2026-12-24T23:45:00-05:00",
-      "end_at": "2026-12-25T00:39:00-05:00",
-      "start_ms": 1798173900000,
-      "end_ms": 1798177140000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Magnum on Ice",
       "original_title": "Magnum on Ice",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T06:55:00-05:00",
       "start_ms": 1798196460000,
       "end_ms": 1798199700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Bottom Line Is Murder",
+      "original_title": "The Bottom Line Is Murder",
+      "season": 3,
+      "episode": 15,
+      "time": "6:55 AM",
+      "start_at": "2026-12-25T06:55:00-05:00",
+      "end_at": "2026-12-25T07:48:00-05:00",
+      "start_ms": 1798199700000,
+      "end_ms": 1798202880000,
       "remaining": null,
       "status": "upcoming"
     }
