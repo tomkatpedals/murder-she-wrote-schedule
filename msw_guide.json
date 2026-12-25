@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T19:15:19-05:00",
+  "fetched_at": "2026-12-24T19:20:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death Stalks the Big Top Part 1",
-    "original_title": "Death Stalks the Big Top Part 1",
+    "title": "Death Stalks the Big Top Part 2",
+    "original_title": "Death Stalks the Big Top Part 2",
     "season": 3,
-    "episode": 1,
-    "time": "6:23 PM",
-    "start_at": "2026-12-24T18:23:00-05:00",
-    "end_at": "2026-12-24T19:17:00-05:00",
-    "start_ms": 1798154580000,
-    "end_ms": 1798157820000,
-    "remaining": "2 min left",
+    "episode": 2,
+    "time": "7:17 PM",
+    "start_at": "2026-12-24T19:17:00-05:00",
+    "end_at": "2026-12-24T20:11:00-05:00",
+    "start_ms": 1798157820000,
+    "end_ms": 1798161060000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death Stalks the Big Top Part 2",
-      "original_title": "Death Stalks the Big Top Part 2",
-      "season": 3,
-      "episode": 2,
-      "time": "7:17 PM",
-      "start_at": "2026-12-24T19:17:00-05:00",
-      "end_at": "2026-12-24T20:11:00-05:00",
-      "start_ms": 1798157820000,
-      "end_ms": 1798161060000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Unfinished Business",
       "original_title": "Unfinished Business",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T02:26:00-05:00",
       "start_ms": 1798180380000,
       "end_ms": 1798183560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Stage Struck",
+      "original_title": "Stage Struck",
+      "season": 3,
+      "episode": 10,
+      "time": "2:26 AM",
+      "start_at": "2026-12-25T02:26:00-05:00",
+      "end_at": "2026-12-25T03:20:00-05:00",
+      "start_ms": 1798183560000,
+      "end_ms": 1798186800000,
       "remaining": null,
       "status": "upcoming"
     }
