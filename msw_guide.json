@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T10:55:19-05:00",
+  "fetched_at": "2026-12-25T11:00:20-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "No Laughing Murder",
-    "original_title": "No Laughing Murder",
+    "title": "No Accounting for Murder",
+    "original_title": "No Accounting for Murder",
     "season": 3,
-    "episode": 18,
-    "time": "10:04 AM",
-    "start_at": "2026-12-25T10:04:00-05:00",
-    "end_at": "2026-12-25T10:58:00-05:00",
-    "start_ms": 1798211040000,
-    "end_ms": 1798214280000,
-    "remaining": "3 min left",
+    "episode": 19,
+    "time": "10:58 AM",
+    "start_at": "2026-12-25T10:58:00-05:00",
+    "end_at": "2026-12-25T11:51:00-05:00",
+    "start_ms": 1798214280000,
+    "end_ms": 1798217460000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "No Accounting for Murder",
-      "original_title": "No Accounting for Murder",
-      "season": 3,
-      "episode": 19,
-      "time": "10:58 AM",
-      "start_at": "2026-12-25T10:58:00-05:00",
-      "end_at": "2026-12-25T11:51:00-05:00",
-      "start_ms": 1798214280000,
-      "end_ms": 1798217460000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Cemetery Vote",
       "original_title": "The Cemetery Vote",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T18:08:00-05:00",
       "start_ms": 1798236840000,
       "end_ms": 1798240080000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Way to Dusty Death",
+      "original_title": "The Way to Dusty Death",
+      "season": 4,
+      "episode": 5,
+      "time": "6:08 PM",
+      "start_at": "2026-12-25T18:08:00-05:00",
+      "end_at": "2026-12-25T19:01:00-05:00",
+      "start_ms": 1798240080000,
+      "end_ms": 1798243260000,
       "remaining": null,
       "status": "upcoming"
     }
