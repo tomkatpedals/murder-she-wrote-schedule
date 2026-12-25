@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T16:10:22-05:00",
+  "fetched_at": "2026-12-25T16:20:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "When Thieves Fall Out",
-    "original_title": "When Thieves Fall Out",
+    "title": "Witness for the Defense",
+    "original_title": "Witness for the Defense",
     "season": 4,
-    "episode": 2,
-    "time": "3:26 PM",
-    "start_at": "2026-12-25T15:26:00-05:00",
-    "end_at": "2026-12-25T16:20:00-05:00",
-    "start_ms": 1798230360000,
-    "end_ms": 1798233600000,
-    "remaining": "10 min left",
+    "episode": 3,
+    "time": "4:20 PM",
+    "start_at": "2026-12-25T16:20:00-05:00",
+    "end_at": "2026-12-25T17:14:00-05:00",
+    "start_ms": 1798233600000,
+    "end_ms": 1798236840000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Witness for the Defense",
-      "original_title": "Witness for the Defense",
-      "season": 4,
-      "episode": 3,
-      "time": "4:20 PM",
-      "start_at": "2026-12-25T16:20:00-05:00",
-      "end_at": "2026-12-25T17:14:00-05:00",
-      "start_ms": 1798233600000,
-      "end_ms": 1798236840000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Old Habits Die Hard",
       "original_title": "Old Habits Die Hard",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T23:30:00-05:00",
       "start_ms": 1798256160000,
       "end_ms": 1798259400000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Doom With a View",
+      "original_title": "Doom With a View",
+      "season": 4,
+      "episode": 11,
+      "time": "11:30 PM",
+      "start_at": "2026-12-25T23:30:00-05:00",
+      "end_at": "2026-12-26T00:23:00-05:00",
+      "start_ms": 1798259400000,
+      "end_ms": 1798262580000,
       "remaining": null,
       "status": "upcoming"
     }
