@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T03:15:19-05:00",
+  "fetched_at": "2026-12-25T03:20:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Stage Struck",
-    "original_title": "Stage Struck",
+    "title": "Night of the Headless Horseman",
+    "original_title": "Night of the Headless Horseman",
     "season": 3,
-    "episode": 10,
-    "time": "2:26 AM",
-    "start_at": "2026-12-25T02:26:00-05:00",
-    "end_at": "2026-12-25T03:20:00-05:00",
-    "start_ms": 1798183560000,
-    "end_ms": 1798186800000,
-    "remaining": "5 min left",
+    "episode": 11,
+    "time": "3:20 AM",
+    "start_at": "2026-12-25T03:20:00-05:00",
+    "end_at": "2026-12-25T04:14:00-05:00",
+    "start_ms": 1798186800000,
+    "end_ms": 1798190040000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Night of the Headless Horseman",
-      "original_title": "Night of the Headless Horseman",
-      "season": 3,
-      "episode": 11,
-      "time": "3:20 AM",
-      "start_at": "2026-12-25T03:20:00-05:00",
-      "end_at": "2026-12-25T04:14:00-05:00",
-      "start_ms": 1798186800000,
-      "end_ms": 1798190040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Corpse Flew First Class",
       "original_title": "The Corpse Flew First Class",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T10:58:00-05:00",
       "start_ms": 1798211040000,
       "end_ms": 1798214280000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "No Accounting for Murder",
+      "original_title": "No Accounting for Murder",
+      "season": 3,
+      "episode": 19,
+      "time": "10:58 AM",
+      "start_at": "2026-12-25T10:58:00-05:00",
+      "end_at": "2026-12-25T11:51:00-05:00",
+      "start_ms": 1798214280000,
+      "end_ms": 1798217460000,
       "remaining": null,
       "status": "upcoming"
     }
