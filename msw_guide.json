@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T21:50:20-05:00",
+  "fetched_at": "2026-12-24T22:00:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "One White Rose for Death",
-    "original_title": "One White Rose for Death",
+    "title": "Corned Beef and Carnage",
+    "original_title": "Corned Beef and Carnage",
     "season": 3,
-    "episode": 4,
-    "time": "9:04 PM",
-    "start_at": "2026-12-24T21:04:00-05:00",
-    "end_at": "2026-12-24T21:58:00-05:00",
-    "start_ms": 1798164240000,
-    "end_ms": 1798167480000,
-    "remaining": "8 min left",
+    "episode": 5,
+    "time": "9:58 PM",
+    "start_at": "2026-12-24T21:58:00-05:00",
+    "end_at": "2026-12-24T22:52:00-05:00",
+    "start_ms": 1798167480000,
+    "end_ms": 1798170720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Corned Beef and Carnage",
-      "original_title": "Corned Beef and Carnage",
-      "season": 3,
-      "episode": 5,
-      "time": "9:58 PM",
-      "start_at": "2026-12-24T21:58:00-05:00",
-      "end_at": "2026-12-24T22:52:00-05:00",
-      "start_ms": 1798167480000,
-      "end_ms": 1798170720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dead Man's Gold",
       "original_title": "Dead Man's Gold",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T05:07:00-05:00",
       "start_ms": 1798190040000,
       "end_ms": 1798193220000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Crossed Up",
+      "original_title": "Crossed Up",
+      "season": 3,
+      "episode": 13,
+      "time": "5:07 AM",
+      "start_at": "2026-12-25T05:07:00-05:00",
+      "end_at": "2026-12-25T06:01:00-05:00",
+      "start_ms": 1798193220000,
+      "end_ms": 1798196460000,
       "remaining": null,
       "status": "upcoming"
     }
