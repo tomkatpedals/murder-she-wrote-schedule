@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T05:05:19-05:00",
+  "fetched_at": "2026-12-25T05:10:19-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Corpse Flew First Class",
-    "original_title": "The Corpse Flew First Class",
+    "title": "Crossed Up",
+    "original_title": "Crossed Up",
     "season": 3,
-    "episode": 12,
-    "time": "4:14 AM",
-    "start_at": "2026-12-25T04:14:00-05:00",
-    "end_at": "2026-12-25T05:07:00-05:00",
-    "start_ms": 1798190040000,
-    "end_ms": 1798193220000,
-    "remaining": "2 min left",
+    "episode": 13,
+    "time": "5:07 AM",
+    "start_at": "2026-12-25T05:07:00-05:00",
+    "end_at": "2026-12-25T06:01:00-05:00",
+    "start_ms": 1798193220000,
+    "end_ms": 1798196460000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Crossed Up",
-      "original_title": "Crossed Up",
-      "season": 3,
-      "episode": 13,
-      "time": "5:07 AM",
-      "start_at": "2026-12-25T05:07:00-05:00",
-      "end_at": "2026-12-25T06:01:00-05:00",
-      "start_ms": 1798193220000,
-      "end_ms": 1798196460000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder in a Minor Key",
       "original_title": "Murder in a Minor Key",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T12:45:00-05:00",
       "start_ms": 1798217460000,
       "end_ms": 1798220700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Days Dwindle Down",
+      "original_title": "The Days Dwindle Down",
+      "season": 3,
+      "episode": 21,
+      "time": "12:45 PM",
+      "start_at": "2026-12-25T12:45:00-05:00",
+      "end_at": "2026-12-25T13:39:00-05:00",
+      "start_ms": 1798220700000,
+      "end_ms": 1798223940000,
       "remaining": null,
       "status": "upcoming"
     }
