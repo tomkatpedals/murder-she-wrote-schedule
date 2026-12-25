@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-24T22:50:20-05:00",
+  "fetched_at": "2026-12-24T22:55:20-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Corned Beef and Carnage",
-    "original_title": "Corned Beef and Carnage",
+    "title": "Dead Man's Gold",
+    "original_title": "Dead Man's Gold",
     "season": 3,
-    "episode": 5,
-    "time": "9:58 PM",
-    "start_at": "2026-12-24T21:58:00-05:00",
-    "end_at": "2026-12-24T22:52:00-05:00",
-    "start_ms": 1798167480000,
-    "end_ms": 1798170720000,
-    "remaining": "2 min left",
+    "episode": 6,
+    "time": "10:52 PM",
+    "start_at": "2026-12-24T22:52:00-05:00",
+    "end_at": "2026-12-24T23:45:00-05:00",
+    "start_ms": 1798170720000,
+    "end_ms": 1798173900000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Dead Man's Gold",
-      "original_title": "Dead Man's Gold",
-      "season": 3,
-      "episode": 6,
-      "time": "10:52 PM",
-      "start_at": "2026-12-24T22:52:00-05:00",
-      "end_at": "2026-12-24T23:45:00-05:00",
-      "start_ms": 1798170720000,
-      "end_ms": 1798173900000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Deadline for Murder",
       "original_title": "Deadline for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-25T06:01:00-05:00",
       "start_ms": 1798193220000,
       "end_ms": 1798196460000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder in a Minor Key",
+      "original_title": "Murder in a Minor Key",
+      "season": 3,
+      "episode": 14,
+      "time": "6:01 AM",
+      "start_at": "2026-12-25T06:01:00-05:00",
+      "end_at": "2026-12-25T06:55:00-05:00",
+      "start_ms": 1798196460000,
+      "end_ms": 1798199700000,
       "remaining": null,
       "status": "upcoming"
     }
