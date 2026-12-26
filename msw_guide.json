@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T03:00:21-05:00",
+  "fetched_at": "2026-12-26T03:05:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Curse of the Daanau",
-    "original_title": "Curse of the Daanau",
+    "title": "Mourning Among the Wisterias",
+    "original_title": "Mourning Among the Wisterias",
     "season": 4,
-    "episode": 14,
-    "time": "2:11 AM",
-    "start_at": "2026-12-26T02:11:00-05:00",
-    "end_at": "2026-12-26T03:04:00-05:00",
-    "start_ms": 1798269060000,
-    "end_ms": 1798272240000,
-    "remaining": "4 min left",
+    "episode": 15,
+    "time": "3:04 AM",
+    "start_at": "2026-12-26T03:04:00-05:00",
+    "end_at": "2026-12-26T03:59:00-05:00",
+    "start_ms": 1798272240000,
+    "end_ms": 1798275540000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Mourning Among the Wisterias",
-      "original_title": "Mourning Among the Wisterias",
-      "season": 4,
-      "episode": 15,
-      "time": "3:04 AM",
-      "start_at": "2026-12-26T03:04:00-05:00",
-      "end_at": "2026-12-26T03:59:00-05:00",
-      "start_ms": 1798272240000,
-      "end_ms": 1798275540000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder Through the Looking Glass",
       "original_title": "Murder Through the Looking Glass",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T10:14:00-05:00",
       "start_ms": 1798294800000,
       "end_ms": 1798298040000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "J.B. ... As in Jailbird",
+      "original_title": "J.B. ... As in Jailbird",
+      "season": 5,
+      "episode": 1,
+      "time": "10:14 AM",
+      "start_at": "2026-12-26T10:14:00-05:00",
+      "end_at": "2026-12-26T11:07:00-05:00",
+      "start_ms": 1798298040000,
+      "end_ms": 1798301220000,
       "remaining": null,
       "status": "upcoming"
     }
