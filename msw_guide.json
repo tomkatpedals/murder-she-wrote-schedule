@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T12:00:23-05:00",
+  "fetched_at": "2026-12-26T12:05:22-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Little Night Work",
-    "original_title": "A Little Night Work",
+    "title": "Mr. Penroy's Vacation",
+    "original_title": "Mr. Penroy's Vacation",
     "season": 5,
-    "episode": 2,
-    "time": "11:07 AM",
-    "start_at": "2026-12-26T11:07:00-05:00",
-    "end_at": "2026-12-26T12:01:00-05:00",
-    "start_ms": 1798301220000,
-    "end_ms": 1798304460000,
-    "remaining": "1 min left",
+    "episode": 3,
+    "time": "12:01 PM",
+    "start_at": "2026-12-26T12:01:00-05:00",
+    "end_at": "2026-12-26T12:55:00-05:00",
+    "start_ms": 1798304460000,
+    "end_ms": 1798307700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Mr. Penroy's Vacation",
-      "original_title": "Mr. Penroy's Vacation",
-      "season": 5,
-      "episode": 3,
-      "time": "12:01 PM",
-      "start_at": "2026-12-26T12:01:00-05:00",
-      "end_at": "2026-12-26T12:55:00-05:00",
-      "start_ms": 1798304460000,
-      "end_ms": 1798307700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Snow White, Blood Red",
       "original_title": "Snow White, Blood Red",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T19:11:00-05:00",
       "start_ms": 1798327020000,
       "end_ms": 1798330260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Search for Peter Kerry",
+      "original_title": "The Search for Peter Kerry",
+      "season": 5,
+      "episode": 11,
+      "time": "7:11 PM",
+      "start_at": "2026-12-26T19:11:00-05:00",
+      "end_at": "2026-12-26T20:05:00-05:00",
+      "start_ms": 1798330260000,
+      "end_ms": 1798333500000,
       "remaining": null,
       "status": "upcoming"
     }
