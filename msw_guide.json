@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T12:50:23-05:00",
+  "fetched_at": "2026-12-26T12:55:23-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Mr. Penroy's Vacation",
-    "original_title": "Mr. Penroy's Vacation",
+    "title": "Snow White, Blood Red",
+    "original_title": "Snow White, Blood Red",
     "season": 5,
-    "episode": 3,
-    "time": "12:01 PM",
-    "start_at": "2026-12-26T12:01:00-05:00",
-    "end_at": "2026-12-26T12:55:00-05:00",
-    "start_ms": 1798304460000,
-    "end_ms": 1798307700000,
-    "remaining": "5 min left",
+    "episode": 4,
+    "time": "12:55 PM",
+    "start_at": "2026-12-26T12:55:00-05:00",
+    "end_at": "2026-12-26T13:49:00-05:00",
+    "start_ms": 1798307700000,
+    "end_ms": 1798310940000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Snow White, Blood Red",
-      "original_title": "Snow White, Blood Red",
-      "season": 5,
-      "episode": 4,
-      "time": "12:55 PM",
-      "start_at": "2026-12-26T12:55:00-05:00",
-      "end_at": "2026-12-26T13:49:00-05:00",
-      "start_ms": 1798307700000,
-      "end_ms": 1798310940000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Coal Miner's Slaughter",
       "original_title": "Coal Miner's Slaughter",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T20:05:00-05:00",
       "start_ms": 1798330260000,
       "end_ms": 1798333500000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Smooth Operators",
+      "original_title": "Smooth Operators",
+      "season": 5,
+      "episode": 12,
+      "time": "8:05 PM",
+      "start_at": "2026-12-26T20:05:00-05:00",
+      "end_at": "2026-12-26T20:59:00-05:00",
+      "start_ms": 1798333500000,
+      "end_ms": 1798336740000,
       "remaining": null,
       "status": "upcoming"
     }
