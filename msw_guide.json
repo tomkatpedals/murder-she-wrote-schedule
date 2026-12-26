@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T20:45:21-05:00",
+  "fetched_at": "2026-12-25T20:50:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "If It's Thursday, It Must Be Beverly",
-    "original_title": "If It's Thursday, It Must Be Beverly",
+    "title": "Steal Me a Story",
+    "original_title": "Steal Me a Story",
     "season": 4,
-    "episode": 7,
-    "time": "7:55 PM",
-    "start_at": "2026-12-25T19:55:00-05:00",
-    "end_at": "2026-12-25T20:49:00-05:00",
-    "start_ms": 1798246500000,
-    "end_ms": 1798249740000,
-    "remaining": "4 min left",
+    "episode": 8,
+    "time": "8:49 PM",
+    "start_at": "2026-12-25T20:49:00-05:00",
+    "end_at": "2026-12-25T21:42:00-05:00",
+    "start_ms": 1798249740000,
+    "end_ms": 1798252920000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Steal Me a Story",
-      "original_title": "Steal Me a Story",
-      "season": 4,
-      "episode": 8,
-      "time": "8:49 PM",
-      "start_at": "2026-12-25T20:49:00-05:00",
-      "end_at": "2026-12-25T21:42:00-05:00",
-      "start_ms": 1798249740000,
-      "end_ms": 1798252920000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Trouble in Eden",
       "original_title": "Trouble in Eden",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T03:59:00-05:00",
       "start_ms": 1798272240000,
       "end_ms": 1798275540000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder Through the Looking Glass",
+      "original_title": "Murder Through the Looking Glass",
+      "season": 4,
+      "episode": 16,
+      "time": "3:59 AM",
+      "start_at": "2026-12-26T03:59:00-05:00",
+      "end_at": "2026-12-26T04:52:00-05:00",
+      "start_ms": 1798275540000,
+      "end_ms": 1798278720000,
       "remaining": null,
       "status": "upcoming"
     }
