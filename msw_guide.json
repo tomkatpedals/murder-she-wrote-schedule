@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T03:55:21-05:00",
+  "fetched_at": "2026-12-26T04:00:23-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Mourning Among the Wisterias",
-    "original_title": "Mourning Among the Wisterias",
+    "title": "Murder Through the Looking Glass",
+    "original_title": "Murder Through the Looking Glass",
     "season": 4,
-    "episode": 15,
-    "time": "3:04 AM",
-    "start_at": "2026-12-26T03:04:00-05:00",
-    "end_at": "2026-12-26T03:59:00-05:00",
-    "start_ms": 1798272240000,
-    "end_ms": 1798275540000,
-    "remaining": "4 min left",
+    "episode": 16,
+    "time": "3:59 AM",
+    "start_at": "2026-12-26T03:59:00-05:00",
+    "end_at": "2026-12-26T04:52:00-05:00",
+    "start_ms": 1798275540000,
+    "end_ms": 1798278720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder Through the Looking Glass",
-      "original_title": "Murder Through the Looking Glass",
-      "season": 4,
-      "episode": 16,
-      "time": "3:59 AM",
-      "start_at": "2026-12-26T03:59:00-05:00",
-      "end_at": "2026-12-26T04:52:00-05:00",
-      "start_ms": 1798275540000,
-      "end_ms": 1798278720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Very Good Year for Murder",
       "original_title": "A Very Good Year for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T11:07:00-05:00",
       "start_ms": 1798298040000,
       "end_ms": 1798301220000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Little Night Work",
+      "original_title": "A Little Night Work",
+      "season": 5,
+      "episode": 2,
+      "time": "11:07 AM",
+      "start_at": "2026-12-26T11:07:00-05:00",
+      "end_at": "2026-12-26T12:01:00-05:00",
+      "start_ms": 1798301220000,
+      "end_ms": 1798304460000,
       "remaining": null,
       "status": "upcoming"
     }
