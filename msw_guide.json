@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T09:15:22-05:00",
+  "fetched_at": "2026-12-26T09:20:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Deadpan",
-    "original_title": "Deadpan",
+    "title": "The Body Politic",
+    "original_title": "The Body Politic",
     "season": 4,
-    "episode": 21,
-    "time": "8:27 AM",
-    "start_at": "2026-12-26T08:27:00-05:00",
-    "end_at": "2026-12-26T09:20:00-05:00",
-    "start_ms": 1798291620000,
-    "end_ms": 1798294800000,
-    "remaining": "5 min left",
+    "episode": 22,
+    "time": "9:20 AM",
+    "start_at": "2026-12-26T09:20:00-05:00",
+    "end_at": "2026-12-26T10:14:00-05:00",
+    "start_ms": 1798294800000,
+    "end_ms": 1798298040000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Body Politic",
-      "original_title": "The Body Politic",
-      "season": 4,
-      "episode": 22,
-      "time": "9:20 AM",
-      "start_at": "2026-12-26T09:20:00-05:00",
-      "end_at": "2026-12-26T10:14:00-05:00",
-      "start_ms": 1798294800000,
-      "end_ms": 1798298040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "J.B. ... As in Jailbird",
       "original_title": "J.B. ... As in Jailbird",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T16:30:00-05:00",
       "start_ms": 1798317360000,
       "end_ms": 1798320600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Prediction: Murder",
+      "original_title": "Prediction: Murder",
+      "season": 5,
+      "episode": 8,
+      "time": "4:30 PM",
+      "start_at": "2026-12-26T16:30:00-05:00",
+      "end_at": "2026-12-26T17:23:00-05:00",
+      "start_ms": 1798320600000,
+      "end_ms": 1798323780000,
       "remaining": null,
       "status": "upcoming"
     }
