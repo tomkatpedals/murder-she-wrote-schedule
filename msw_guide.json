@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T15:35:23-05:00",
+  "fetched_at": "2026-12-26T15:40:22-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Wearing of the Green",
-    "original_title": "The Wearing of the Green",
+    "title": "The Last Flight of the Dixie Damsel",
+    "original_title": "The Last Flight of the Dixie Damsel",
     "season": 5,
-    "episode": 6,
-    "time": "2:42 PM",
-    "start_at": "2026-12-26T14:42:00-05:00",
-    "end_at": "2026-12-26T15:36:00-05:00",
-    "start_ms": 1798314120000,
-    "end_ms": 1798317360000,
-    "remaining": "1 min left",
+    "episode": 7,
+    "time": "3:36 PM",
+    "start_at": "2026-12-26T15:36:00-05:00",
+    "end_at": "2026-12-26T16:30:00-05:00",
+    "start_ms": 1798317360000,
+    "end_ms": 1798320600000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Last Flight of the Dixie Damsel",
-      "original_title": "The Last Flight of the Dixie Damsel",
-      "season": 5,
-      "episode": 7,
-      "time": "3:36 PM",
-      "start_at": "2026-12-26T15:36:00-05:00",
-      "end_at": "2026-12-26T16:30:00-05:00",
-      "start_ms": 1798317360000,
-      "end_ms": 1798320600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Prediction: Murder",
       "original_title": "Prediction: Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T22:46:00-05:00",
       "start_ms": 1798339920000,
       "end_ms": 1798343160000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Alma Murder",
+      "original_title": "Alma Murder",
+      "season": 5,
+      "episode": 15,
+      "time": "10:46 PM",
+      "start_at": "2026-12-26T22:46:00-05:00",
+      "end_at": "2026-12-26T23:39:00-05:00",
+      "start_ms": 1798343160000,
+      "end_ms": 1798346340000,
       "remaining": null,
       "status": "upcoming"
     }
