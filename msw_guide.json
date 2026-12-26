@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T14:40:23-05:00",
+  "fetched_at": "2026-12-26T14:45:27-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Coal Miner's Slaughter",
-    "original_title": "Coal Miner's Slaughter",
+    "title": "The Wearing of the Green",
+    "original_title": "The Wearing of the Green",
     "season": 5,
-    "episode": 5,
-    "time": "1:49 PM",
-    "start_at": "2026-12-26T13:49:00-05:00",
-    "end_at": "2026-12-26T14:42:00-05:00",
-    "start_ms": 1798310940000,
-    "end_ms": 1798314120000,
-    "remaining": "2 min left",
+    "episode": 6,
+    "time": "2:42 PM",
+    "start_at": "2026-12-26T14:42:00-05:00",
+    "end_at": "2026-12-26T15:36:00-05:00",
+    "start_ms": 1798314120000,
+    "end_ms": 1798317360000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Wearing of the Green",
-      "original_title": "The Wearing of the Green",
-      "season": 5,
-      "episode": 6,
-      "time": "2:42 PM",
-      "start_at": "2026-12-26T14:42:00-05:00",
-      "end_at": "2026-12-26T15:36:00-05:00",
-      "start_ms": 1798314120000,
-      "end_ms": 1798317360000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Last Flight of the Dixie Damsel",
       "original_title": "The Last Flight of the Dixie Damsel",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T21:52:00-05:00",
       "start_ms": 1798336740000,
       "end_ms": 1798339920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "From Russia, with Blood",
+      "original_title": "From Russia, with Blood",
+      "season": 5,
+      "episode": 14,
+      "time": "9:52 PM",
+      "start_at": "2026-12-26T21:52:00-05:00",
+      "end_at": "2026-12-26T22:46:00-05:00",
+      "start_ms": 1798339920000,
+      "end_ms": 1798343160000,
       "remaining": null,
       "status": "upcoming"
     }
