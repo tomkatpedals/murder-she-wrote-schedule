@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T08:25:22-05:00",
+  "fetched_at": "2026-12-26T08:30:22-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Showdown in Saskatchewan",
-    "original_title": "Showdown in Saskatchewan",
+    "title": "Deadpan",
+    "original_title": "Deadpan",
     "season": 4,
-    "episode": 20,
-    "time": "7:33 AM",
-    "start_at": "2026-12-26T07:33:00-05:00",
-    "end_at": "2026-12-26T08:27:00-05:00",
-    "start_ms": 1798288380000,
-    "end_ms": 1798291620000,
-    "remaining": "2 min left",
+    "episode": 21,
+    "time": "8:27 AM",
+    "start_at": "2026-12-26T08:27:00-05:00",
+    "end_at": "2026-12-26T09:20:00-05:00",
+    "start_ms": 1798291620000,
+    "end_ms": 1798294800000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Deadpan",
-      "original_title": "Deadpan",
-      "season": 4,
-      "episode": 21,
-      "time": "8:27 AM",
-      "start_at": "2026-12-26T08:27:00-05:00",
-      "end_at": "2026-12-26T09:20:00-05:00",
-      "start_ms": 1798291620000,
-      "end_ms": 1798294800000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Body Politic",
       "original_title": "The Body Politic",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T15:36:00-05:00",
       "start_ms": 1798314120000,
       "end_ms": 1798317360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Last Flight of the Dixie Damsel",
+      "original_title": "The Last Flight of the Dixie Damsel",
+      "season": 5,
+      "episode": 7,
+      "time": "3:36 PM",
+      "start_at": "2026-12-26T15:36:00-05:00",
+      "end_at": "2026-12-26T16:30:00-05:00",
+      "start_ms": 1798317360000,
+      "end_ms": 1798320600000,
       "remaining": null,
       "status": "upcoming"
     }
