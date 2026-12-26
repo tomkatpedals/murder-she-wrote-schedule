@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T19:00:21-05:00",
+  "fetched_at": "2026-12-25T19:05:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Way to Dusty Death",
-    "original_title": "The Way to Dusty Death",
+    "title": "It Runs in the Family",
+    "original_title": "It Runs in the Family",
     "season": 4,
-    "episode": 5,
-    "time": "6:08 PM",
-    "start_at": "2026-12-25T18:08:00-05:00",
-    "end_at": "2026-12-25T19:01:00-05:00",
-    "start_ms": 1798240080000,
-    "end_ms": 1798243260000,
-    "remaining": "1 min left",
+    "episode": 6,
+    "time": "7:01 PM",
+    "start_at": "2026-12-25T19:01:00-05:00",
+    "end_at": "2026-12-25T19:55:00-05:00",
+    "start_ms": 1798243260000,
+    "end_ms": 1798246500000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "It Runs in the Family",
-      "original_title": "It Runs in the Family",
-      "season": 4,
-      "episode": 6,
-      "time": "7:01 PM",
-      "start_at": "2026-12-25T19:01:00-05:00",
-      "end_at": "2026-12-25T19:55:00-05:00",
-      "start_ms": 1798243260000,
-      "end_ms": 1798246500000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "If It's Thursday, It Must Be Beverly",
       "original_title": "If It's Thursday, It Must Be Beverly",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T02:11:00-05:00",
       "start_ms": 1798265820000,
       "end_ms": 1798269060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Curse of the Daanau",
+      "original_title": "Curse of the Daanau",
+      "season": 4,
+      "episode": 14,
+      "time": "2:11 AM",
+      "start_at": "2026-12-26T02:11:00-05:00",
+      "end_at": "2026-12-26T03:04:00-05:00",
+      "start_ms": 1798269060000,
+      "end_ms": 1798272240000,
       "remaining": null,
       "status": "upcoming"
     }
