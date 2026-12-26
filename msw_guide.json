@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T18:15:24-05:00",
+  "fetched_at": "2026-12-26T18:25:24-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Something Borrowed, Someone Blue",
-    "original_title": "Something Borrowed, Someone Blue",
+    "title": "Weave a Tangled Web",
+    "original_title": "Weave a Tangled Web",
     "season": 5,
-    "episode": 9,
-    "time": "5:23 PM",
-    "start_at": "2026-12-26T17:23:00-05:00",
-    "end_at": "2026-12-26T18:17:00-05:00",
-    "start_ms": 1798323780000,
-    "end_ms": 1798327020000,
-    "remaining": "2 min left",
+    "episode": 10,
+    "time": "6:17 PM",
+    "start_at": "2026-12-26T18:17:00-05:00",
+    "end_at": "2026-12-26T19:11:00-05:00",
+    "start_ms": 1798327020000,
+    "end_ms": 1798330260000,
+    "remaining": "46 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Weave a Tangled Web",
-      "original_title": "Weave a Tangled Web",
-      "season": 5,
-      "episode": 10,
-      "time": "6:17 PM",
-      "start_at": "2026-12-26T18:17:00-05:00",
-      "end_at": "2026-12-26T19:11:00-05:00",
-      "start_ms": 1798327020000,
-      "end_ms": 1798330260000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Search for Peter Kerry",
       "original_title": "The Search for Peter Kerry",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T01:27:00-05:00",
       "start_ms": 1798349640000,
       "end_ms": 1798352820000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Trevor Hudson's Legacy",
+      "original_title": "Trevor Hudson's Legacy",
+      "season": 5,
+      "episode": 18,
+      "time": "1:27 AM",
+      "start_at": "2026-12-27T01:27:00-05:00",
+      "end_at": "2026-12-27T02:21:00-05:00",
+      "start_ms": 1798352820000,
+      "end_ms": 1798356060000,
       "remaining": null,
       "status": "upcoming"
     }
