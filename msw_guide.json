@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T05:45:22-05:00",
+  "fetched_at": "2026-12-26T05:50:22-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Very Good Year for Murder",
-    "original_title": "A Very Good Year for Murder",
+    "title": "Benedict Arnold Slipped Here",
+    "original_title": "Benedict Arnold Slipped Here",
     "season": 4,
-    "episode": 17,
-    "time": "4:52 AM",
-    "start_at": "2026-12-26T04:52:00-05:00",
-    "end_at": "2026-12-26T05:46:00-05:00",
-    "start_ms": 1798278720000,
-    "end_ms": 1798281960000,
-    "remaining": "1 min left",
+    "episode": 18,
+    "time": "5:46 AM",
+    "start_at": "2026-12-26T05:46:00-05:00",
+    "end_at": "2026-12-26T06:39:00-05:00",
+    "start_ms": 1798281960000,
+    "end_ms": 1798285140000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Benedict Arnold Slipped Here",
-      "original_title": "Benedict Arnold Slipped Here",
-      "season": 4,
-      "episode": 18,
-      "time": "5:46 AM",
-      "start_at": "2026-12-26T05:46:00-05:00",
-      "end_at": "2026-12-26T06:39:00-05:00",
-      "start_ms": 1798281960000,
-      "end_ms": 1798285140000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Just Another Fish Story",
       "original_title": "Just Another Fish Story",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T12:55:00-05:00",
       "start_ms": 1798304460000,
       "end_ms": 1798307700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Snow White, Blood Red",
+      "original_title": "Snow White, Blood Red",
+      "season": 5,
+      "episode": 4,
+      "time": "12:55 PM",
+      "start_at": "2026-12-26T12:55:00-05:00",
+      "end_at": "2026-12-26T13:49:00-05:00",
+      "start_ms": 1798307700000,
+      "end_ms": 1798310940000,
       "remaining": null,
       "status": "upcoming"
     }
