@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-25T19:50:22-05:00",
+  "fetched_at": "2026-12-25T19:55:21-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "It Runs in the Family",
-    "original_title": "It Runs in the Family",
+    "title": "If It's Thursday, It Must Be Beverly",
+    "original_title": "If It's Thursday, It Must Be Beverly",
     "season": 4,
-    "episode": 6,
-    "time": "7:01 PM",
-    "start_at": "2026-12-25T19:01:00-05:00",
-    "end_at": "2026-12-25T19:55:00-05:00",
-    "start_ms": 1798243260000,
-    "end_ms": 1798246500000,
-    "remaining": "5 min left",
+    "episode": 7,
+    "time": "7:55 PM",
+    "start_at": "2026-12-25T19:55:00-05:00",
+    "end_at": "2026-12-25T20:49:00-05:00",
+    "start_ms": 1798246500000,
+    "end_ms": 1798249740000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "If It's Thursday, It Must Be Beverly",
-      "original_title": "If It's Thursday, It Must Be Beverly",
-      "season": 4,
-      "episode": 7,
-      "time": "7:55 PM",
-      "start_at": "2026-12-25T19:55:00-05:00",
-      "end_at": "2026-12-25T20:49:00-05:00",
-      "start_ms": 1798246500000,
-      "end_ms": 1798249740000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Steal Me a Story",
       "original_title": "Steal Me a Story",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-26T03:04:00-05:00",
       "start_ms": 1798269060000,
       "end_ms": 1798272240000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Mourning Among the Wisterias",
+      "original_title": "Mourning Among the Wisterias",
+      "season": 4,
+      "episode": 15,
+      "time": "3:04 AM",
+      "start_at": "2026-12-26T03:04:00-05:00",
+      "end_at": "2026-12-26T03:59:00-05:00",
+      "start_ms": 1798272240000,
+      "end_ms": 1798275540000,
       "remaining": null,
       "status": "upcoming"
     }
