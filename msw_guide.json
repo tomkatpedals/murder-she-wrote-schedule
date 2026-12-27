@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T18:15:27-05:00",
+  "fetched_at": "2026-12-27T18:30:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "How to Make a Killing Without Really Trying",
-    "original_title": "How to Make a Killing Without Really Trying",
+    "title": "Fixer Upper",
+    "original_title": "Fixer Upper",
     "season": 6,
-    "episode": 14,
-    "time": "5:37 PM",
-    "start_at": "2026-12-27T17:37:00-05:00",
-    "end_at": "2026-12-27T18:30:00-05:00",
-    "start_ms": 1798411020000,
-    "end_ms": 1798414200000,
-    "remaining": "15 min left",
+    "episode": 15,
+    "time": "6:30 PM",
+    "start_at": "2026-12-27T18:30:00-05:00",
+    "end_at": "2026-12-27T19:24:00-05:00",
+    "start_ms": 1798414200000,
+    "end_ms": 1798417440000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Fixer Upper",
-      "original_title": "Fixer Upper",
-      "season": 6,
-      "episode": 15,
-      "time": "6:30 PM",
-      "start_at": "2026-12-27T18:30:00-05:00",
-      "end_at": "2026-12-27T19:24:00-05:00",
-      "start_ms": 1798414200000,
-      "end_ms": 1798417440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Big Show of 1965",
       "original_title": "The Big Show of 1965",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T01:40:00-05:00",
       "start_ms": 1798436820000,
       "end_ms": 1798440000000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Trials & Tribulations",
+      "original_title": "Trials & Tribulations",
+      "season": 7,
+      "episode": 1,
+      "time": "1:40 AM",
+      "start_at": "2026-12-28T01:40:00-05:00",
+      "end_at": "2026-12-28T02:34:00-05:00",
+      "start_ms": 1798440000000,
+      "end_ms": 1798443240000,
       "remaining": null,
       "status": "upcoming"
     }
