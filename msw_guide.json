@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T10:25:24-05:00",
+  "fetched_at": "2026-12-27T10:30:24-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Jack and Bill",
-    "original_title": "Jack and Bill",
+    "title": "Dead Letter",
+    "original_title": "Dead Letter",
     "season": 6,
-    "episode": 5,
-    "time": "9:34 AM",
-    "start_at": "2026-12-27T09:34:00-05:00",
-    "end_at": "2026-12-27T10:27:00-05:00",
-    "start_ms": 1798382040000,
-    "end_ms": 1798385220000,
-    "remaining": "2 min left",
+    "episode": 6,
+    "time": "10:27 AM",
+    "start_at": "2026-12-27T10:27:00-05:00",
+    "end_at": "2026-12-27T11:20:00-05:00",
+    "start_ms": 1798385220000,
+    "end_ms": 1798388400000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Dead Letter",
-      "original_title": "Dead Letter",
-      "season": 6,
-      "episode": 6,
-      "time": "10:27 AM",
-      "start_at": "2026-12-27T10:27:00-05:00",
-      "end_at": "2026-12-27T11:20:00-05:00",
-      "start_ms": 1798385220000,
-      "end_ms": 1798388400000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Night of the Tarantula",
       "original_title": "Night of the Tarantula",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T17:37:00-05:00",
       "start_ms": 1798407780000,
       "end_ms": 1798411020000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "How to Make a Killing Without Really Trying",
+      "original_title": "How to Make a Killing Without Really Trying",
+      "season": 6,
+      "episode": 14,
+      "time": "5:37 PM",
+      "start_at": "2026-12-27T17:37:00-05:00",
+      "end_at": "2026-12-27T18:30:00-05:00",
+      "start_ms": 1798411020000,
+      "end_ms": 1798414200000,
       "remaining": null,
       "status": "upcoming"
     }
