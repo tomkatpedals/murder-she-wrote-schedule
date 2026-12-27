@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T20:00:24-05:00",
+  "fetched_at": "2026-12-26T20:05:24-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Search for Peter Kerry",
-    "original_title": "The Search for Peter Kerry",
+    "title": "Smooth Operators",
+    "original_title": "Smooth Operators",
     "season": 5,
-    "episode": 11,
-    "time": "7:11 PM",
-    "start_at": "2026-12-26T19:11:00-05:00",
-    "end_at": "2026-12-26T20:05:00-05:00",
-    "start_ms": 1798330260000,
-    "end_ms": 1798333500000,
-    "remaining": "5 min left",
+    "episode": 12,
+    "time": "8:05 PM",
+    "start_at": "2026-12-26T20:05:00-05:00",
+    "end_at": "2026-12-26T20:59:00-05:00",
+    "start_ms": 1798333500000,
+    "end_ms": 1798336740000,
+    "remaining": "54 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Smooth Operators",
-      "original_title": "Smooth Operators",
-      "season": 5,
-      "episode": 12,
-      "time": "8:05 PM",
-      "start_at": "2026-12-26T20:05:00-05:00",
-      "end_at": "2026-12-26T20:59:00-05:00",
-      "start_ms": 1798333500000,
-      "end_ms": 1798336740000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Fire Burn, Cauldron Bubble",
       "original_title": "Fire Burn, Cauldron Bubble",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T03:16:00-05:00",
       "start_ms": 1798356060000,
       "end_ms": 1798359360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Three Strikes, You're Out",
+      "original_title": "Three Strikes, You're Out",
+      "season": 5,
+      "episode": 20,
+      "time": "3:16 AM",
+      "start_at": "2026-12-27T03:16:00-05:00",
+      "end_at": "2026-12-27T04:09:00-05:00",
+      "start_ms": 1798359360000,
+      "end_ms": 1798362540000,
       "remaining": null,
       "status": "upcoming"
     }
