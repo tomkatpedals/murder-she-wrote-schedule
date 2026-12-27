@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T22:45:23-05:00",
+  "fetched_at": "2026-12-26T22:50:23-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "From Russia, with Blood",
-    "original_title": "From Russia, with Blood",
+    "title": "Alma Murder",
+    "original_title": "Alma Murder",
     "season": 5,
-    "episode": 14,
-    "time": "9:52 PM",
-    "start_at": "2026-12-26T21:52:00-05:00",
-    "end_at": "2026-12-26T22:46:00-05:00",
-    "start_ms": 1798339920000,
-    "end_ms": 1798343160000,
-    "remaining": "1 min left",
+    "episode": 15,
+    "time": "10:46 PM",
+    "start_at": "2026-12-26T22:46:00-05:00",
+    "end_at": "2026-12-26T23:39:00-05:00",
+    "start_ms": 1798343160000,
+    "end_ms": 1798346340000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Alma Murder",
-      "original_title": "Alma Murder",
-      "season": 5,
-      "episode": 15,
-      "time": "10:46 PM",
-      "start_at": "2026-12-26T22:46:00-05:00",
-      "end_at": "2026-12-26T23:39:00-05:00",
-      "start_ms": 1798343160000,
-      "end_ms": 1798346340000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Truck Stop",
       "original_title": "Truck Stop",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T05:59:00-05:00",
       "start_ms": 1798365840000,
       "end_ms": 1798369140000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Appointment in Athens",
+      "original_title": "Appointment in Athens",
+      "season": 6,
+      "episode": 1,
+      "time": "5:59 AM",
+      "start_at": "2026-12-27T05:59:00-05:00",
+      "end_at": "2026-12-27T06:52:00-05:00",
+      "start_ms": 1798369140000,
+      "end_ms": 1798372320000,
       "remaining": null,
       "status": "upcoming"
     }
