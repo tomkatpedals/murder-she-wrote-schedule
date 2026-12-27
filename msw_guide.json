@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-26T20:55:24-05:00",
+  "fetched_at": "2026-12-26T21:00:24-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Smooth Operators",
-    "original_title": "Smooth Operators",
+    "title": "Fire Burn, Cauldron Bubble",
+    "original_title": "Fire Burn, Cauldron Bubble",
     "season": 5,
-    "episode": 12,
-    "time": "8:05 PM",
-    "start_at": "2026-12-26T20:05:00-05:00",
-    "end_at": "2026-12-26T20:59:00-05:00",
-    "start_ms": 1798333500000,
-    "end_ms": 1798336740000,
-    "remaining": "4 min left",
+    "episode": 13,
+    "time": "8:59 PM",
+    "start_at": "2026-12-26T20:59:00-05:00",
+    "end_at": "2026-12-26T21:52:00-05:00",
+    "start_ms": 1798336740000,
+    "end_ms": 1798339920000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Fire Burn, Cauldron Bubble",
-      "original_title": "Fire Burn, Cauldron Bubble",
-      "season": 5,
-      "episode": 13,
-      "time": "8:59 PM",
-      "start_at": "2026-12-26T20:59:00-05:00",
-      "end_at": "2026-12-26T21:52:00-05:00",
-      "start_ms": 1798336740000,
-      "end_ms": 1798339920000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "From Russia, with Blood",
       "original_title": "From Russia, with Blood",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T04:09:00-05:00",
       "start_ms": 1798359360000,
       "end_ms": 1798362540000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Mirror, Mirror, on the Wall: Part 1",
+      "original_title": "Mirror, Mirror on the Wall",
+      "season": 5,
+      "episode": 21,
+      "time": "4:09 AM",
+      "start_at": "2026-12-27T04:09:00-05:00",
+      "end_at": "2026-12-27T05:04:00-05:00",
+      "start_ms": 1798362540000,
+      "end_ms": 1798365840000,
       "remaining": null,
       "status": "upcoming"
     }
