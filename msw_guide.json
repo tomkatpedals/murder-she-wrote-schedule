@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T00:30:23-05:00",
+  "fetched_at": "2026-12-27T00:35:24-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Truck Stop",
-    "original_title": "Truck Stop",
+    "title": "The Sins of Castle Cove",
+    "original_title": "The Sins of Castle Cove",
     "season": 5,
-    "episode": 16,
-    "time": "11:39 PM",
-    "start_at": "2026-12-26T23:39:00-05:00",
-    "end_at": "2026-12-27T00:34:00-05:00",
-    "start_ms": 1798346340000,
-    "end_ms": 1798349640000,
-    "remaining": "4 min left",
+    "episode": 17,
+    "time": "12:34 AM",
+    "start_at": "2026-12-27T00:34:00-05:00",
+    "end_at": "2026-12-27T01:27:00-05:00",
+    "start_ms": 1798349640000,
+    "end_ms": 1798352820000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Sins of Castle Cove",
-      "original_title": "The Sins of Castle Cove",
-      "season": 5,
-      "episode": 17,
-      "time": "12:34 AM",
-      "start_at": "2026-12-27T00:34:00-05:00",
-      "end_at": "2026-12-27T01:27:00-05:00",
-      "start_ms": 1798349640000,
-      "end_ms": 1798352820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Trevor Hudson's Legacy",
       "original_title": "Trevor Hudson's Legacy",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-27T07:46:00-05:00",
       "start_ms": 1798372320000,
       "end_ms": 1798375560000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Grand Old Lady",
+      "original_title": "The Grand Old Lady",
+      "season": 6,
+      "episode": 3,
+      "time": "7:46 AM",
+      "start_at": "2026-12-27T07:46:00-05:00",
+      "end_at": "2026-12-27T08:40:00-05:00",
+      "start_ms": 1798375560000,
+      "end_ms": 1798378800000,
       "remaining": null,
       "status": "upcoming"
     }
