@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T15:05:29-05:00",
+  "fetched_at": "2026-12-28T15:10:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Taxman Cometh",
-    "original_title": "The Taxman Cometh",
+    "title": "From the Horse's Mouth",
+    "original_title": "From the Horse's Mouth",
     "season": 7,
-    "episode": 15,
-    "time": "2:13 PM",
-    "start_at": "2026-12-28T14:13:00-05:00",
-    "end_at": "2026-12-28T15:06:00-05:00",
-    "start_ms": 1798485180000,
-    "end_ms": 1798488360000,
-    "remaining": "1 min left",
+    "episode": 16,
+    "time": "3:06 PM",
+    "start_at": "2026-12-28T15:06:00-05:00",
+    "end_at": "2026-12-28T16:00:00-05:00",
+    "start_ms": 1798488360000,
+    "end_ms": 1798491600000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "From the Horse's Mouth",
-      "original_title": "From the Horse's Mouth",
-      "season": 7,
-      "episode": 16,
-      "time": "3:06 PM",
-      "start_at": "2026-12-28T15:06:00-05:00",
-      "end_at": "2026-12-28T16:00:00-05:00",
-      "start_ms": 1798488360000,
-      "end_ms": 1798491600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Prodigal Father",
       "original_title": "The Prodigal Father",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T22:14:00-05:00",
       "start_ms": 1798510860000,
       "end_ms": 1798514040000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Night Fears",
+      "original_title": "Night Fears",
+      "season": 8,
+      "episode": 2,
+      "time": "10:14 PM",
+      "start_at": "2026-12-28T22:14:00-05:00",
+      "end_at": "2026-12-28T23:07:00-05:00",
+      "start_ms": 1798514040000,
+      "end_ms": 1798517220000,
       "remaining": null,
       "status": "upcoming"
     }
