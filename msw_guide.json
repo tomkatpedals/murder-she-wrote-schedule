@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T21:10:29-05:00",
+  "fetched_at": "2026-12-27T21:15:29-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder -- According to Maggie",
-    "original_title": "Murder -- According to Maggie",
+    "title": "O'Malley's Luck",
+    "original_title": "O'Malley's Luck",
     "season": 6,
-    "episode": 17,
-    "time": "8:17 PM",
-    "start_at": "2026-12-27T20:17:00-05:00",
-    "end_at": "2026-12-27T21:12:00-05:00",
-    "start_ms": 1798420620000,
-    "end_ms": 1798423920000,
-    "remaining": "2 min left",
+    "episode": 18,
+    "time": "9:12 PM",
+    "start_at": "2026-12-27T21:12:00-05:00",
+    "end_at": "2026-12-27T22:06:00-05:00",
+    "start_ms": 1798423920000,
+    "end_ms": 1798427160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "O'Malley's Luck",
-      "original_title": "O'Malley's Luck",
-      "season": 6,
-      "episode": 18,
-      "time": "9:12 PM",
-      "start_at": "2026-12-27T21:12:00-05:00",
-      "end_at": "2026-12-27T22:06:00-05:00",
-      "start_ms": 1798423920000,
-      "end_ms": 1798427160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Always a Thief",
       "original_title": "Always a Thief",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T04:21:00-05:00",
       "start_ms": 1798446420000,
       "end_ms": 1798449660000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Hannigan's Wake",
+      "original_title": "Hannigan's Wake",
+      "season": 7,
+      "episode": 4,
+      "time": "4:21 AM",
+      "start_at": "2026-12-28T04:21:00-05:00",
+      "end_at": "2026-12-28T05:14:00-05:00",
+      "start_ms": 1798449660000,
+      "end_ms": 1798452840000,
       "remaining": null,
       "status": "upcoming"
     }
