@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T07:00:28-05:00",
+  "fetched_at": "2026-12-28T07:05:29-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Body to Die For",
-    "original_title": "A Body to Die For",
+    "title": "The Return of Preston Giles",
+    "original_title": "The Return of Preston Giles",
     "season": 7,
-    "episode": 6,
-    "time": "6:08 AM",
-    "start_at": "2026-12-28T06:08:00-05:00",
-    "end_at": "2026-12-28T07:02:00-05:00",
-    "start_ms": 1798456080000,
-    "end_ms": 1798459320000,
-    "remaining": "2 min left",
+    "episode": 7,
+    "time": "7:02 AM",
+    "start_at": "2026-12-28T07:02:00-05:00",
+    "end_at": "2026-12-28T07:55:00-05:00",
+    "start_ms": 1798459320000,
+    "end_ms": 1798462500000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Return of Preston Giles",
-      "original_title": "The Return of Preston Giles",
-      "season": 7,
-      "episode": 7,
-      "time": "7:02 AM",
-      "start_at": "2026-12-28T07:02:00-05:00",
-      "end_at": "2026-12-28T07:55:00-05:00",
-      "start_ms": 1798459320000,
-      "end_ms": 1798462500000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Great Twain Robbery",
       "original_title": "The Great Twain Robbery",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T14:13:00-05:00",
       "start_ms": 1798481940000,
       "end_ms": 1798485180000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Taxman Cometh",
+      "original_title": "The Taxman Cometh",
+      "season": 7,
+      "episode": 15,
+      "time": "2:13 PM",
+      "start_at": "2026-12-28T14:13:00-05:00",
+      "end_at": "2026-12-28T15:06:00-05:00",
+      "start_ms": 1798485180000,
+      "end_ms": 1798488360000,
       "remaining": null,
       "status": "upcoming"
     }
