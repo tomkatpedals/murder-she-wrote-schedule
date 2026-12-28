@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T22:00:28-05:00",
+  "fetched_at": "2026-12-27T22:30:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "O'Malley's Luck",
-    "original_title": "O'Malley's Luck",
+    "title": "Always a Thief",
+    "original_title": "Always a Thief",
     "season": 6,
-    "episode": 18,
-    "time": "9:12 PM",
-    "start_at": "2026-12-27T21:12:00-05:00",
-    "end_at": "2026-12-27T22:06:00-05:00",
-    "start_ms": 1798423920000,
-    "end_ms": 1798427160000,
-    "remaining": "6 min left",
+    "episode": 19,
+    "time": "10:06 PM",
+    "start_at": "2026-12-27T22:06:00-05:00",
+    "end_at": "2026-12-27T22:59:00-05:00",
+    "start_ms": 1798427160000,
+    "end_ms": 1798430340000,
+    "remaining": "29 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Always a Thief",
-      "original_title": "Always a Thief",
-      "season": 6,
-      "episode": 19,
-      "time": "10:06 PM",
-      "start_at": "2026-12-27T22:06:00-05:00",
-      "end_at": "2026-12-27T22:59:00-05:00",
-      "start_ms": 1798427160000,
-      "end_ms": 1798430340000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Shear Madness",
       "original_title": "Shear Madness",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T05:14:00-05:00",
       "start_ms": 1798449660000,
       "end_ms": 1798452840000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Family Jewels",
+      "original_title": "Family Jewels",
+      "season": 7,
+      "episode": 5,
+      "time": "5:14 AM",
+      "start_at": "2026-12-28T05:14:00-05:00",
+      "end_at": "2026-12-28T06:08:00-05:00",
+      "start_ms": 1798452840000,
+      "end_ms": 1798456080000,
       "remaining": null,
       "status": "upcoming"
     }
