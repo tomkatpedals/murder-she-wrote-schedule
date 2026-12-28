@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T05:10:29-05:00",
+  "fetched_at": "2026-12-28T05:15:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Hannigan's Wake",
-    "original_title": "Hannigan's Wake",
+    "title": "Family Jewels",
+    "original_title": "Family Jewels",
     "season": 7,
-    "episode": 4,
-    "time": "4:21 AM",
-    "start_at": "2026-12-28T04:21:00-05:00",
-    "end_at": "2026-12-28T05:14:00-05:00",
-    "start_ms": 1798449660000,
-    "end_ms": 1798452840000,
-    "remaining": "4 min left",
+    "episode": 5,
+    "time": "5:14 AM",
+    "start_at": "2026-12-28T05:14:00-05:00",
+    "end_at": "2026-12-28T06:08:00-05:00",
+    "start_ms": 1798452840000,
+    "end_ms": 1798456080000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Family Jewels",
-      "original_title": "Family Jewels",
-      "season": 7,
-      "episode": 5,
-      "time": "5:14 AM",
-      "start_at": "2026-12-28T05:14:00-05:00",
-      "end_at": "2026-12-28T06:08:00-05:00",
-      "start_ms": 1798452840000,
-      "end_ms": 1798456080000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Body to Die For",
       "original_title": "A Body to Die For",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T12:25:00-05:00",
       "start_ms": 1798475460000,
       "end_ms": 1798478700000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Moving Violation",
+      "original_title": "Moving Violation",
+      "season": 7,
+      "episode": 13,
+      "time": "12:25 PM",
+      "start_at": "2026-12-28T12:25:00-05:00",
+      "end_at": "2026-12-28T13:19:00-05:00",
+      "start_ms": 1798478700000,
+      "end_ms": 1798481940000,
       "remaining": null,
       "status": "upcoming"
     }
