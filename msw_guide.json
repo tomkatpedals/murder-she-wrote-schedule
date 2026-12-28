@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T07:50:29-05:00",
+  "fetched_at": "2026-12-28T07:55:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Return of Preston Giles",
-    "original_title": "The Return of Preston Giles",
+    "title": "The Great Twain Robbery",
+    "original_title": "The Great Twain Robbery",
     "season": 7,
-    "episode": 7,
-    "time": "7:02 AM",
-    "start_at": "2026-12-28T07:02:00-05:00",
-    "end_at": "2026-12-28T07:55:00-05:00",
-    "start_ms": 1798459320000,
-    "end_ms": 1798462500000,
-    "remaining": "5 min left",
+    "episode": 8,
+    "time": "7:55 AM",
+    "start_at": "2026-12-28T07:55:00-05:00",
+    "end_at": "2026-12-28T08:50:00-05:00",
+    "start_ms": 1798462500000,
+    "end_ms": 1798465800000,
+    "remaining": "55 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Great Twain Robbery",
-      "original_title": "The Great Twain Robbery",
-      "season": 7,
-      "episode": 8,
-      "time": "7:55 AM",
-      "start_at": "2026-12-28T07:55:00-05:00",
-      "end_at": "2026-12-28T08:50:00-05:00",
-      "start_ms": 1798462500000,
-      "end_ms": 1798465800000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Ballad for a Blue Lady",
       "original_title": "Ballad for a Blue Lady",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T15:06:00-05:00",
       "start_ms": 1798485180000,
       "end_ms": 1798488360000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "From the Horse's Mouth",
+      "original_title": "From the Horse's Mouth",
+      "season": 7,
+      "episode": 16,
+      "time": "3:06 PM",
+      "start_at": "2026-12-28T15:06:00-05:00",
+      "end_at": "2026-12-28T16:00:00-05:00",
+      "start_ms": 1798488360000,
+      "end_ms": 1798491600000,
       "remaining": null,
       "status": "upcoming"
     }
