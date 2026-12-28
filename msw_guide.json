@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-27T19:20:28-05:00",
+  "fetched_at": "2026-12-27T19:25:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Fixer Upper",
-    "original_title": "Fixer Upper",
+    "title": "The Big Show of 1965",
+    "original_title": "The Big Show of 1965",
     "season": 6,
-    "episode": 15,
-    "time": "6:30 PM",
-    "start_at": "2026-12-27T18:30:00-05:00",
-    "end_at": "2026-12-27T19:24:00-05:00",
-    "start_ms": 1798414200000,
-    "end_ms": 1798417440000,
-    "remaining": "4 min left",
+    "episode": 16,
+    "time": "7:24 PM",
+    "start_at": "2026-12-27T19:24:00-05:00",
+    "end_at": "2026-12-27T20:17:00-05:00",
+    "start_ms": 1798417440000,
+    "end_ms": 1798420620000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Big Show of 1965",
-      "original_title": "The Big Show of 1965",
-      "season": 6,
-      "episode": 16,
-      "time": "7:24 PM",
-      "start_at": "2026-12-27T19:24:00-05:00",
-      "end_at": "2026-12-27T20:17:00-05:00",
-      "start_ms": 1798417440000,
-      "end_ms": 1798420620000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder -- According to Maggie",
       "original_title": "Murder -- According to Maggie",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T02:34:00-05:00",
       "start_ms": 1798440000000,
       "end_ms": 1798443240000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Deadly Misunderstanding",
+      "original_title": "Deadly Misunderstanding",
+      "season": 7,
+      "episode": 2,
+      "time": "2:34 AM",
+      "start_at": "2026-12-28T02:34:00-05:00",
+      "end_at": "2026-12-28T03:27:00-05:00",
+      "start_ms": 1798443240000,
+      "end_ms": 1798446420000,
       "remaining": null,
       "status": "upcoming"
     }
