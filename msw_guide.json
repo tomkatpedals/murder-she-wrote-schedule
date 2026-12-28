@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T11:30:28-05:00",
+  "fetched_at": "2026-12-28T11:35:29-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Family Doctor",
-    "original_title": "Family Doctor",
+    "title": "Suspicion of Murder",
+    "original_title": "Suspicion of Murder",
     "season": 7,
-    "episode": 11,
-    "time": "10:37 AM",
-    "start_at": "2026-12-28T10:37:00-05:00",
-    "end_at": "2026-12-28T11:31:00-05:00",
-    "start_ms": 1798472220000,
-    "end_ms": 1798475460000,
-    "remaining": "1 min left",
+    "episode": 12,
+    "time": "11:31 AM",
+    "start_at": "2026-12-28T11:31:00-05:00",
+    "end_at": "2026-12-28T12:25:00-05:00",
+    "start_ms": 1798475460000,
+    "end_ms": 1798478700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Suspicion of Murder",
-      "original_title": "Suspicion of Murder",
-      "season": 7,
-      "episode": 12,
-      "time": "11:31 AM",
-      "start_at": "2026-12-28T11:31:00-05:00",
-      "end_at": "2026-12-28T12:25:00-05:00",
-      "start_ms": 1798475460000,
-      "end_ms": 1798478700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Moving Violation",
       "original_title": "Moving Violation",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-28T18:41:00-05:00",
       "start_ms": 1798498020000,
       "end_ms": 1798501260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder, Plain and Simple",
+      "original_title": "Murder, Plain and Simple",
+      "season": 7,
+      "episode": 20,
+      "time": "6:41 PM",
+      "start_at": "2026-12-28T18:41:00-05:00",
+      "end_at": "2026-12-28T19:34:00-05:00",
+      "start_ms": 1798501260000,
+      "end_ms": 1798504440000,
       "remaining": null,
       "status": "upcoming"
     }
