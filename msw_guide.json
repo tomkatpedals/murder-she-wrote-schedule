@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T01:40:28-05:00",
+  "fetched_at": "2026-12-29T01:45:29-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Lines of Excellence",
-    "original_title": "Lines of Excellence",
+    "title": "Judge Not",
+    "original_title": "Judge Not",
     "season": 8,
-    "episode": 5,
-    "time": "12:52 AM",
-    "start_at": "2026-12-29T00:52:00-05:00",
-    "end_at": "2026-12-29T01:44:00-05:00",
-    "start_ms": 1798523520000,
-    "end_ms": 1798526640000,
-    "remaining": "4 min left",
+    "episode": 6,
+    "time": "1:44 AM",
+    "start_at": "2026-12-29T01:44:00-05:00",
+    "end_at": "2026-12-29T02:37:00-05:00",
+    "start_ms": 1798526640000,
+    "end_ms": 1798529820000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Judge Not",
-      "original_title": "Judge Not",
-      "season": 8,
-      "episode": 6,
-      "time": "1:44 AM",
-      "start_at": "2026-12-29T01:44:00-05:00",
-      "end_at": "2026-12-29T02:37:00-05:00",
-      "start_ms": 1798526640000,
-      "end_ms": 1798529820000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Terminal Connection",
       "original_title": "Terminal Connection",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T08:43:00-05:00",
       "start_ms": 1798548600000,
       "end_ms": 1798551780000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Monte Carlo Murders",
+      "original_title": "The Monte Carlo Murders",
+      "season": 8,
+      "episode": 14,
+      "time": "8:43 AM",
+      "start_at": "2026-12-29T08:43:00-05:00",
+      "end_at": "2026-12-29T09:36:00-05:00",
+      "start_ms": 1798551780000,
+      "end_ms": 1798554960000,
       "remaining": null,
       "status": "upcoming"
     }
