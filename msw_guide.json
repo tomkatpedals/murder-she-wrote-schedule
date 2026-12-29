@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T11:20:31-05:00",
+  "fetched_at": "2026-12-29T11:25:30-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Ever After",
-    "original_title": "Ever After",
+    "title": "To the Last Will I Grapple With Thee",
+    "original_title": "To the Last Will I Grapple With Thee",
     "season": 8,
-    "episode": 16,
-    "time": "10:29 AM",
-    "start_at": "2026-12-29T10:29:00-05:00",
-    "end_at": "2026-12-29T11:22:00-05:00",
-    "start_ms": 1798558140000,
-    "end_ms": 1798561320000,
-    "remaining": "2 min left",
+    "episode": 17,
+    "time": "11:22 AM",
+    "start_at": "2026-12-29T11:22:00-05:00",
+    "end_at": "2026-12-29T12:14:00-05:00",
+    "start_ms": 1798561320000,
+    "end_ms": 1798564440000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "To the Last Will I Grapple With Thee",
-      "original_title": "To the Last Will I Grapple With Thee",
-      "season": 8,
-      "episode": 17,
-      "time": "11:22 AM",
-      "start_at": "2026-12-29T11:22:00-05:00",
-      "end_at": "2026-12-29T12:14:00-05:00",
-      "start_ms": 1798561320000,
-      "end_ms": 1798564440000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Programmed for Murder",
       "original_title": "Programmed for Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T18:23:00-05:00",
       "start_ms": 1798583460000,
       "end_ms": 1798586580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Mole",
+      "original_title": "The Mole",
+      "season": 9,
+      "episode": 3,
+      "time": "6:23 PM",
+      "start_at": "2026-12-29T18:23:00-05:00",
+      "end_at": "2026-12-29T19:16:00-05:00",
+      "start_ms": 1798586580000,
+      "end_ms": 1798589760000,
       "remaining": null,
       "status": "upcoming"
     }
