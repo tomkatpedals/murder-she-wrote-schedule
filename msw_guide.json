@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T08:40:30-05:00",
+  "fetched_at": "2026-12-29T08:45:31-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Incident in Lot No. 7",
-    "original_title": "Incident in Lot No. 7",
+    "title": "The Monte Carlo Murders",
+    "original_title": "The Monte Carlo Murders",
     "season": 8,
-    "episode": 13,
-    "time": "7:50 AM",
-    "start_at": "2026-12-29T07:50:00-05:00",
-    "end_at": "2026-12-29T08:43:00-05:00",
-    "start_ms": 1798548600000,
-    "end_ms": 1798551780000,
-    "remaining": "3 min left",
+    "episode": 14,
+    "time": "8:43 AM",
+    "start_at": "2026-12-29T08:43:00-05:00",
+    "end_at": "2026-12-29T09:36:00-05:00",
+    "start_ms": 1798551780000,
+    "end_ms": 1798554960000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Monte Carlo Murders",
-      "original_title": "The Monte Carlo Murders",
-      "season": 8,
-      "episode": 14,
-      "time": "8:43 AM",
-      "start_at": "2026-12-29T08:43:00-05:00",
-      "end_at": "2026-12-29T09:36:00-05:00",
-      "start_ms": 1798551780000,
-      "end_ms": 1798554960000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Tinker, Tailor, Liar, Thief",
       "original_title": "Tinker, Tailor, Liar, Thief",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T15:45:00-05:00",
       "start_ms": 1798573920000,
       "end_ms": 1798577100000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder on Madison Avenue",
+      "original_title": "Murder on Madison Avenue",
+      "season": 8,
+      "episode": 22,
+      "time": "3:45 PM",
+      "start_at": "2026-12-29T15:45:00-05:00",
+      "end_at": "2026-12-29T16:38:00-05:00",
+      "start_ms": 1798577100000,
+      "end_ms": 1798580280000,
       "remaining": null,
       "status": "upcoming"
     }
