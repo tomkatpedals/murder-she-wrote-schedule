@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T13:55:30-05:00",
+  "fetched_at": "2026-12-29T14:00:31-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Day of the Dead",
-    "original_title": "Day of the Dead",
+    "title": "Angel of Death",
+    "original_title": "Angel of Death",
     "season": 8,
-    "episode": 19,
-    "time": "1:07 PM",
-    "start_at": "2026-12-29T13:07:00-05:00",
-    "end_at": "2026-12-29T14:00:00-05:00",
-    "start_ms": 1798567620000,
-    "end_ms": 1798570800000,
-    "remaining": "5 min left",
+    "episode": 20,
+    "time": "2:00 PM",
+    "start_at": "2026-12-29T14:00:00-05:00",
+    "end_at": "2026-12-29T14:52:00-05:00",
+    "start_ms": 1798570800000,
+    "end_ms": 1798573920000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Angel of Death",
-      "original_title": "Angel of Death",
-      "season": 8,
-      "episode": 20,
-      "time": "2:00 PM",
-      "start_at": "2026-12-29T14:00:00-05:00",
-      "end_at": "2026-12-29T14:52:00-05:00",
-      "start_ms": 1798570800000,
-      "end_ms": 1798573920000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Badge of Honor",
       "original_title": "Badge of Honor",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T21:03:00-05:00",
       "start_ms": 1798593000000,
       "end_ms": 1798596180000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Night of the Coyote",
+      "original_title": "Night of the Coyote",
+      "season": 9,
+      "episode": 6,
+      "time": "9:03 PM",
+      "start_at": "2026-12-29T21:03:00-05:00",
+      "end_at": "2026-12-29T21:57:00-05:00",
+      "start_ms": 1798596180000,
+      "end_ms": 1798599420000,
       "remaining": null,
       "status": "upcoming"
     }
