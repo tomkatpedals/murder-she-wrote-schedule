@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T05:10:31-05:00",
+  "fetched_at": "2026-12-29T05:15:30-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Committee",
-    "original_title": "The Committee",
+    "title": "The List of Uri Lermentov",
+    "original_title": "The List of Uri Lermentov",
     "season": 8,
-    "episode": 9,
-    "time": "4:21 AM",
-    "start_at": "2026-12-29T04:21:00-05:00",
-    "end_at": "2026-12-29T05:14:00-05:00",
-    "start_ms": 1798536060000,
-    "end_ms": 1798539240000,
-    "remaining": "4 min left",
+    "episode": 10,
+    "time": "5:14 AM",
+    "start_at": "2026-12-29T05:14:00-05:00",
+    "end_at": "2026-12-29T06:06:00-05:00",
+    "start_ms": 1798539240000,
+    "end_ms": 1798542360000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The List of Uri Lermentov",
-      "original_title": "The List of Uri Lermentov",
-      "season": 8,
-      "episode": 10,
-      "time": "5:14 AM",
-      "start_at": "2026-12-29T05:14:00-05:00",
-      "end_at": "2026-12-29T06:06:00-05:00",
-      "start_ms": 1798539240000,
-      "end_ms": 1798542360000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Danse Diabolique",
       "original_title": "Danse Diabolique",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T12:14:00-05:00",
       "start_ms": 1798561320000,
       "end_ms": 1798564440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Programmed for Murder",
+      "original_title": "Programmed for Murder",
+      "season": 8,
+      "episode": 18,
+      "time": "12:14 PM",
+      "start_at": "2026-12-29T12:14:00-05:00",
+      "end_at": "2026-12-29T13:07:00-05:00",
+      "start_ms": 1798564440000,
+      "end_ms": 1798567620000,
       "remaining": null,
       "status": "upcoming"
     }
