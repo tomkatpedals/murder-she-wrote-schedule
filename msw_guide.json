@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T10:25:31-05:00",
+  "fetched_at": "2026-12-29T10:30:31-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Tinker, Tailor, Liar, Thief",
-    "original_title": "Tinker, Tailor, Liar, Thief",
+    "title": "Ever After",
+    "original_title": "Ever After",
     "season": 8,
-    "episode": 15,
-    "time": "9:36 AM",
-    "start_at": "2026-12-29T09:36:00-05:00",
-    "end_at": "2026-12-29T10:29:00-05:00",
-    "start_ms": 1798554960000,
-    "end_ms": 1798558140000,
-    "remaining": "4 min left",
+    "episode": 16,
+    "time": "10:29 AM",
+    "start_at": "2026-12-29T10:29:00-05:00",
+    "end_at": "2026-12-29T11:22:00-05:00",
+    "start_ms": 1798558140000,
+    "end_ms": 1798561320000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Ever After",
-      "original_title": "Ever After",
-      "season": 8,
-      "episode": 16,
-      "time": "10:29 AM",
-      "start_at": "2026-12-29T10:29:00-05:00",
-      "end_at": "2026-12-29T11:22:00-05:00",
-      "start_ms": 1798558140000,
-      "end_ms": 1798561320000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "To the Last Will I Grapple With Thee",
       "original_title": "To the Last Will I Grapple With Thee",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T17:31:00-05:00",
       "start_ms": 1798580280000,
       "end_ms": 1798583460000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Family Secrets",
+      "original_title": "Family Secrets",
+      "season": 9,
+      "episode": 2,
+      "time": "5:31 PM",
+      "start_at": "2026-12-29T17:31:00-05:00",
+      "end_at": "2026-12-29T18:23:00-05:00",
+      "start_ms": 1798583460000,
+      "end_ms": 1798586580000,
       "remaining": null,
       "status": "upcoming"
     }
