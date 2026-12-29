@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-28T23:55:29-05:00",
+  "fetched_at": "2026-12-29T00:00:28-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Unauthorized Obituary",
-    "original_title": "Unauthorized Obituary",
+    "title": "Thicker Than Water",
+    "original_title": "Thicker Than Water",
     "season": 8,
-    "episode": 3,
-    "time": "11:07 PM",
-    "start_at": "2026-12-28T23:07:00-05:00",
-    "end_at": "2026-12-29T00:00:00-05:00",
-    "start_ms": 1798517220000,
-    "end_ms": 1798520400000,
-    "remaining": "5 min left",
+    "episode": 4,
+    "time": "12:00 AM",
+    "start_at": "2026-12-29T00:00:00-05:00",
+    "end_at": "2026-12-29T00:52:00-05:00",
+    "start_ms": 1798520400000,
+    "end_ms": 1798523520000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Thicker Than Water",
-      "original_title": "Thicker Than Water",
-      "season": 8,
-      "episode": 4,
-      "time": "12:00 AM",
-      "start_at": "2026-12-29T00:00:00-05:00",
-      "end_at": "2026-12-29T00:52:00-05:00",
-      "start_ms": 1798520400000,
-      "end_ms": 1798523520000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Lines of Excellence",
       "original_title": "Lines of Excellence",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-29T06:58:00-05:00",
       "start_ms": 1798542360000,
       "end_ms": 1798545480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Witch's Curse",
+      "original_title": "The Witch's Curse",
+      "season": 8,
+      "episode": 12,
+      "time": "6:58 AM",
+      "start_at": "2026-12-29T06:58:00-05:00",
+      "end_at": "2026-12-29T07:50:00-05:00",
+      "start_ms": 1798545480000,
+      "end_ms": 1798548600000,
       "remaining": null,
       "status": "upcoming"
     }
