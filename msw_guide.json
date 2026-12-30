@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-30T11:10:32-05:00",
+  "fetched_at": "2026-12-30T11:15:31-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Survivor",
-    "original_title": "The Survivor",
+    "title": "Love's Deadly Desire",
+    "original_title": "Love's Deadly Desire",
     "season": 9,
-    "episode": 21,
-    "time": "10:18 AM",
-    "start_at": "2026-12-30T10:18:00-05:00",
-    "end_at": "2026-12-30T11:12:00-05:00",
-    "start_ms": 1798643880000,
-    "end_ms": 1798647120000,
-    "remaining": "2 min left",
+    "episode": 22,
+    "time": "11:12 AM",
+    "start_at": "2026-12-30T11:12:00-05:00",
+    "end_at": "2026-12-30T12:04:00-05:00",
+    "start_ms": 1798647120000,
+    "end_ms": 1798650240000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Love's Deadly Desire",
-      "original_title": "Love's Deadly Desire",
-      "season": 9,
-      "episode": 22,
-      "time": "11:12 AM",
-      "start_at": "2026-12-30T11:12:00-05:00",
-      "end_at": "2026-12-30T12:04:00-05:00",
-      "start_ms": 1798647120000,
-      "end_ms": 1798650240000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Death in Hong Kong",
       "original_title": "Death in Hong Kong",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-30T18:11:00-05:00",
       "start_ms": 1798669080000,
       "end_ms": 1798672260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Love and Hate in Cabot Cove",
+      "original_title": "Love and Hate in Cabot Cove",
+      "season": 10,
+      "episode": 8,
+      "time": "6:11 PM",
+      "start_at": "2026-12-30T18:11:00-05:00",
+      "end_at": "2026-12-30T19:05:00-05:00",
+      "start_ms": 1798672260000,
+      "end_ms": 1798675500000,
       "remaining": null,
       "status": "upcoming"
     }
