@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-29T19:00:31-05:00",
+  "fetched_at": "2026-12-29T19:30:30-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Mole",
-    "original_title": "The Mole",
+    "title": "The Wind Around the Tower",
+    "original_title": "The Wind Around the Tower",
     "season": 9,
-    "episode": 3,
-    "time": "6:23 PM",
-    "start_at": "2026-12-29T18:23:00-05:00",
-    "end_at": "2026-12-29T19:16:00-05:00",
-    "start_ms": 1798586580000,
-    "end_ms": 1798589760000,
-    "remaining": "16 min left",
+    "episode": 4,
+    "time": "7:16 PM",
+    "start_at": "2026-12-29T19:16:00-05:00",
+    "end_at": "2026-12-29T20:10:00-05:00",
+    "start_ms": 1798589760000,
+    "end_ms": 1798593000000,
+    "remaining": "40 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Wind Around the Tower",
-      "original_title": "The Wind Around the Tower",
-      "season": 9,
-      "episode": 4,
-      "time": "7:16 PM",
-      "start_at": "2026-12-29T19:16:00-05:00",
-      "end_at": "2026-12-29T20:10:00-05:00",
-      "start_ms": 1798589760000,
-      "end_ms": 1798593000000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Dead File",
       "original_title": "The Dead File",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-30T02:23:00-05:00",
       "start_ms": 1798612200000,
       "end_ms": 1798615380000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Double Jeopardy",
+      "original_title": "Double Jeopardy",
+      "season": 9,
+      "episode": 12,
+      "time": "2:23 AM",
+      "start_at": "2026-12-30T02:23:00-05:00",
+      "end_at": "2026-12-30T03:16:00-05:00",
+      "start_ms": 1798615380000,
+      "end_ms": 1798618560000,
       "remaining": null,
       "status": "upcoming"
     }
