@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-30T18:10:32-05:00",
+  "fetched_at": "2026-12-30T18:15:33-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "A Killing in Cork",
-    "original_title": "A Killing in Cork",
+    "title": "Love and Hate in Cabot Cove",
+    "original_title": "Love and Hate in Cabot Cove",
     "season": 10,
-    "episode": 7,
-    "time": "5:18 PM",
-    "start_at": "2026-12-30T17:18:00-05:00",
-    "end_at": "2026-12-30T18:11:00-05:00",
-    "start_ms": 1798669080000,
-    "end_ms": 1798672260000,
-    "remaining": "1 min left",
+    "episode": 8,
+    "time": "6:11 PM",
+    "start_at": "2026-12-30T18:11:00-05:00",
+    "end_at": "2026-12-30T19:05:00-05:00",
+    "start_ms": 1798672260000,
+    "end_ms": 1798675500000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Love and Hate in Cabot Cove",
-      "original_title": "Love and Hate in Cabot Cove",
-      "season": 10,
-      "episode": 8,
-      "time": "6:11 PM",
-      "start_at": "2026-12-30T18:11:00-05:00",
-      "end_at": "2026-12-30T19:05:00-05:00",
-      "start_ms": 1798672260000,
-      "end_ms": 1798675500000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder at a Discount",
       "original_title": "Murder at a Discount",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T01:13:00-05:00",
       "start_ms": 1798694460000,
       "end_ms": 1798697580000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Time to Die",
+      "original_title": "Time to Die",
+      "season": 10,
+      "episode": 16,
+      "time": "1:13 AM",
+      "start_at": "2026-12-31T01:13:00-05:00",
+      "end_at": "2026-12-31T02:04:00-05:00",
+      "start_ms": 1798697580000,
+      "end_ms": 1798700640000,
       "remaining": null,
       "status": "upcoming"
     }
