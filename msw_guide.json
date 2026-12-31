@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T04:40:33-05:00",
+  "fetched_at": "2026-12-31T04:45:32-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Roadkill",
-    "original_title": "Roadkill",
+    "title": "A Murderous Muse",
+    "original_title": "A Murderous Muse",
     "season": 10,
-    "episode": 19,
-    "time": "3:48 AM",
-    "start_at": "2026-12-31T03:48:00-05:00",
-    "end_at": "2026-12-31T04:41:00-05:00",
-    "start_ms": 1798706880000,
-    "end_ms": 1798710060000,
-    "remaining": "1 min left",
+    "episode": 20,
+    "time": "4:41 AM",
+    "start_at": "2026-12-31T04:41:00-05:00",
+    "end_at": "2026-12-31T05:34:00-05:00",
+    "start_ms": 1798710060000,
+    "end_ms": 1798713240000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "A Murderous Muse",
-      "original_title": "A Murderous Muse",
-      "season": 10,
-      "episode": 20,
-      "time": "4:41 AM",
-      "start_at": "2026-12-31T04:41:00-05:00",
-      "end_at": "2026-12-31T05:34:00-05:00",
-      "start_ms": 1798710060000,
-      "end_ms": 1798713240000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Wheel of Death",
       "original_title": "Wheel of Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T11:41:00-05:00",
       "start_ms": 1798732080000,
       "end_ms": 1798735260000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Fatal Paradise",
+      "original_title": "Fatal Paradise",
+      "season": 11,
+      "episode": 7,
+      "time": "11:41 AM",
+      "start_at": "2026-12-31T11:41:00-05:00",
+      "end_at": "2026-12-31T12:32:00-05:00",
+      "start_ms": 1798735260000,
+      "end_ms": 1798738320000,
       "remaining": null,
       "status": "upcoming"
     }
