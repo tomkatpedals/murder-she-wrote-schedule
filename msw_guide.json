@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-30T21:40:32-05:00",
+  "fetched_at": "2026-12-30T21:45:33-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Northern Explosion",
-    "original_title": "Northern Explosion",
+    "title": "Proof in the Pudding",
+    "original_title": "Proof in the Pudding",
     "season": 10,
-    "episode": 11,
-    "time": "8:51 PM",
-    "start_at": "2026-12-30T20:51:00-05:00",
-    "end_at": "2026-12-30T21:45:00-05:00",
-    "start_ms": 1798681860000,
-    "end_ms": 1798685100000,
-    "remaining": "5 min left",
+    "episode": 12,
+    "time": "9:45 PM",
+    "start_at": "2026-12-30T21:45:00-05:00",
+    "end_at": "2026-12-30T22:36:00-05:00",
+    "start_ms": 1798685100000,
+    "end_ms": 1798688160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Proof in the Pudding",
-      "original_title": "Proof in the Pudding",
-      "season": 10,
-      "episode": 12,
-      "time": "9:45 PM",
-      "start_at": "2026-12-30T21:45:00-05:00",
-      "end_at": "2026-12-30T22:36:00-05:00",
-      "start_ms": 1798685100000,
-      "end_ms": 1798688160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Portrait of Death",
       "original_title": "Portrait of Death",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T04:41:00-05:00",
       "start_ms": 1798706880000,
       "end_ms": 1798710060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "A Murderous Muse",
+      "original_title": "A Murderous Muse",
+      "season": 10,
+      "episode": 20,
+      "time": "4:41 AM",
+      "start_at": "2026-12-31T04:41:00-05:00",
+      "end_at": "2026-12-31T05:34:00-05:00",
+      "start_ms": 1798710060000,
+      "end_ms": 1798713240000,
       "remaining": null,
       "status": "upcoming"
     }
