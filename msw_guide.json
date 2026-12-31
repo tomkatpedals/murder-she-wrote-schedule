@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T17:50:33-05:00",
+  "fetched_at": "2026-12-31T17:55:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death 'n Denial",
-    "original_title": "Death 'n Denial",
+    "title": "Murder in High-C",
+    "original_title": "Murder in High-C",
     "season": 11,
-    "episode": 13,
-    "time": "4:58 PM",
-    "start_at": "2026-12-31T16:58:00-05:00",
-    "end_at": "2026-12-31T17:52:00-05:00",
-    "start_ms": 1798754280000,
-    "end_ms": 1798757520000,
-    "remaining": "2 min left",
+    "episode": 14,
+    "time": "5:52 PM",
+    "start_at": "2026-12-31T17:52:00-05:00",
+    "end_at": "2026-12-31T18:45:00-05:00",
+    "start_ms": 1798757520000,
+    "end_ms": 1798760700000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in High-C",
-      "original_title": "Murder in High-C",
-      "season": 11,
-      "episode": 14,
-      "time": "5:52 PM",
-      "start_at": "2026-12-31T17:52:00-05:00",
-      "end_at": "2026-12-31T18:45:00-05:00",
-      "start_ms": 1798757520000,
-      "end_ms": 1798760700000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Twice Dead",
       "original_title": "Twice Dead",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T00:52:00-05:00",
       "start_ms": 1798779600000,
       "end_ms": 1798782720000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Big Easy Murder",
+      "original_title": "Big Easy Murder",
+      "season": 12,
+      "episode": 4,
+      "time": "12:52 AM",
+      "start_at": "2027-01-01T00:52:00-05:00",
+      "end_at": "2027-01-01T01:44:00-05:00",
+      "start_ms": 1798782720000,
+      "end_ms": 1798785840000,
       "remaining": null,
       "status": "upcoming"
     }
