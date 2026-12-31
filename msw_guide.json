@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T09:00:33-05:00",
+  "fetched_at": "2026-12-31T09:05:33-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "To Kill a Legend",
-    "original_title": "To Kill a Legend",
+    "title": "Death in Hawaii",
+    "original_title": "Death in Hawaii",
     "season": 11,
-    "episode": 3,
-    "time": "8:11 AM",
-    "start_at": "2026-12-31T08:11:00-05:00",
-    "end_at": "2026-12-31T09:05:00-05:00",
-    "start_ms": 1798722660000,
-    "end_ms": 1798725900000,
-    "remaining": "5 min left",
+    "episode": 4,
+    "time": "9:05 AM",
+    "start_at": "2026-12-31T09:05:00-05:00",
+    "end_at": "2026-12-31T09:56:00-05:00",
+    "start_ms": 1798725900000,
+    "end_ms": 1798728960000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death in Hawaii",
-      "original_title": "Death in Hawaii",
-      "season": 11,
-      "episode": 4,
-      "time": "9:05 AM",
-      "start_at": "2026-12-31T09:05:00-05:00",
-      "end_at": "2026-12-31T09:56:00-05:00",
-      "start_ms": 1798725900000,
-      "end_ms": 1798728960000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Dear Deadly",
       "original_title": "Dear Deadly",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T16:06:00-05:00",
       "start_ms": 1798747980000,
       "end_ms": 1798751160000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Scent of Murder",
+      "original_title": "The Scent of Murder",
+      "season": 11,
+      "episode": 12,
+      "time": "4:06 PM",
+      "start_at": "2026-12-31T16:06:00-05:00",
+      "end_at": "2026-12-31T16:58:00-05:00",
+      "start_ms": 1798751160000,
+      "end_ms": 1798754280000,
       "remaining": null,
       "status": "upcoming"
     }
