@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T15:10:33-05:00",
+  "fetched_at": "2026-12-31T15:15:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder of the Month Club",
-    "original_title": "Murder of the Month Club",
+    "title": "An Egg to Die For",
+    "original_title": "An Egg to Die For",
     "season": 11,
-    "episode": 10,
-    "time": "2:20 PM",
-    "start_at": "2026-12-31T14:20:00-05:00",
-    "end_at": "2026-12-31T15:13:00-05:00",
-    "start_ms": 1798744800000,
-    "end_ms": 1798747980000,
-    "remaining": "3 min left",
+    "episode": 11,
+    "time": "3:13 PM",
+    "start_at": "2026-12-31T15:13:00-05:00",
+    "end_at": "2026-12-31T16:06:00-05:00",
+    "start_ms": 1798747980000,
+    "end_ms": 1798751160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "An Egg to Die For",
-      "original_title": "An Egg to Die For",
-      "season": 11,
-      "episode": 11,
-      "time": "3:13 PM",
-      "start_at": "2026-12-31T15:13:00-05:00",
-      "end_at": "2026-12-31T16:06:00-05:00",
-      "start_ms": 1798747980000,
-      "end_ms": 1798751160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Scent of Murder",
       "original_title": "The Scent of Murder",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T22:13:00-05:00",
       "start_ms": 1798770060000,
       "end_ms": 1798773180000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "School for Murder",
+      "original_title": "School for Murder",
+      "season": 11,
+      "episode": 19,
+      "time": "10:13 PM",
+      "start_at": "2026-12-31T22:13:00-05:00",
+      "end_at": "2026-12-31T23:07:00-05:00",
+      "start_ms": 1798773180000,
+      "end_ms": 1798776420000,
       "remaining": null,
       "status": "upcoming"
     }
