@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T03:45:32-05:00",
+  "fetched_at": "2026-12-31T03:50:33-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "The Trouble With Seth",
-    "original_title": "The Trouble With Seth",
+    "title": "Roadkill",
+    "original_title": "Roadkill",
     "season": 10,
-    "episode": 18,
-    "time": "2:56 AM",
-    "start_at": "2026-12-31T02:56:00-05:00",
-    "end_at": "2026-12-31T03:48:00-05:00",
-    "start_ms": 1798703760000,
-    "end_ms": 1798706880000,
-    "remaining": "3 min left",
+    "episode": 19,
+    "time": "3:48 AM",
+    "start_at": "2026-12-31T03:48:00-05:00",
+    "end_at": "2026-12-31T04:41:00-05:00",
+    "start_ms": 1798706880000,
+    "end_ms": 1798710060000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Roadkill",
-      "original_title": "Roadkill",
-      "season": 10,
-      "episode": 19,
-      "time": "3:48 AM",
-      "start_at": "2026-12-31T03:48:00-05:00",
-      "end_at": "2026-12-31T04:41:00-05:00",
-      "start_ms": 1798706880000,
-      "end_ms": 1798710060000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "A Murderous Muse",
       "original_title": "A Murderous Muse",
@@ -118,6 +105,19 @@
       "end_at": "2026-12-31T10:48:00-05:00",
       "start_ms": 1798728960000,
       "end_ms": 1798732080000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "The Murder Channel",
+      "original_title": "The Murder Channel",
+      "season": 11,
+      "episode": 6,
+      "time": "10:48 AM",
+      "start_at": "2026-12-31T10:48:00-05:00",
+      "end_at": "2026-12-31T11:41:00-05:00",
+      "start_ms": 1798732080000,
+      "end_ms": 1798735260000,
       "remaining": null,
       "status": "upcoming"
     }
