@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-01T12:10:34-05:00",
+  "fetched_at": "2027-01-01T12:15:35-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death Goes Double Platinum",
-    "original_title": "Death Goes Double Platinum",
+    "title": "Murder in Tempo",
+    "original_title": "Murder in Tempo",
     "season": 12,
-    "episode": 13,
-    "time": "11:20 AM",
-    "start_at": "2027-01-01T11:20:00-05:00",
-    "end_at": "2027-01-01T12:11:00-05:00",
-    "start_ms": 1798820400000,
-    "end_ms": 1798823460000,
-    "remaining": "1 min left",
+    "episode": 14,
+    "time": "12:11 PM",
+    "start_at": "2027-01-01T12:11:00-05:00",
+    "end_at": "2027-01-01T13:03:00-05:00",
+    "start_ms": 1798823460000,
+    "end_ms": 1798826580000,
+    "remaining": "48 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder in Tempo",
-      "original_title": "Murder in Tempo",
-      "season": 12,
-      "episode": 14,
-      "time": "12:11 PM",
-      "start_at": "2027-01-01T12:11:00-05:00",
-      "end_at": "2027-01-01T13:03:00-05:00",
-      "start_ms": 1798823460000,
-      "end_ms": 1798826580000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "The Dark Side of the Door",
       "original_title": "The Dark Side of the Door",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T19:08:00-05:00",
       "start_ms": 1798845360000,
       "end_ms": 1798848480000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "What You Don't Know Can Kill You",
+      "original_title": "What You Don't Know Can Kill You",
+      "season": 12,
+      "episode": 22,
+      "time": "7:08 PM",
+      "start_at": "2027-01-01T19:08:00-05:00",
+      "end_at": "2027-01-01T20:00:00-05:00",
+      "start_ms": 1798848480000,
+      "end_ms": 1798851600000,
       "remaining": null,
       "status": "upcoming"
     }
