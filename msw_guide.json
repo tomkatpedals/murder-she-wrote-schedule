@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-01T13:00:34-05:00",
+  "fetched_at": "2027-01-01T13:05:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Murder in Tempo",
-    "original_title": "Murder in Tempo",
+    "title": "The Dark Side of the Door",
+    "original_title": "The Dark Side of the Door",
     "season": 12,
-    "episode": 14,
-    "time": "12:11 PM",
-    "start_at": "2027-01-01T12:11:00-05:00",
-    "end_at": "2027-01-01T13:03:00-05:00",
-    "start_ms": 1798823460000,
-    "end_ms": 1798826580000,
-    "remaining": "3 min left",
+    "episode": 15,
+    "time": "1:03 PM",
+    "start_at": "2027-01-01T13:03:00-05:00",
+    "end_at": "2027-01-01T13:56:00-05:00",
+    "start_ms": 1798826580000,
+    "end_ms": 1798829760000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "The Dark Side of the Door",
-      "original_title": "The Dark Side of the Door",
-      "season": 12,
-      "episode": 15,
-      "time": "1:03 PM",
-      "start_at": "2027-01-01T13:03:00-05:00",
-      "end_at": "2027-01-01T13:56:00-05:00",
-      "start_ms": 1798826580000,
-      "end_ms": 1798829760000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder Among Friends",
       "original_title": "Murder Among Friends",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T20:00:00-05:00",
       "start_ms": 1798848480000,
       "end_ms": 1798851600000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Mrs. Parker's Revenge",
+      "original_title": "Mrs. Parker's Revenge",
+      "season": 12,
+      "episode": 23,
+      "time": "8:00 PM",
+      "start_at": "2027-01-01T20:00:00-05:00",
+      "end_at": "2027-01-01T20:52:00-05:00",
+      "start_ms": 1798851600000,
+      "end_ms": 1798854720000,
       "remaining": null,
       "status": "upcoming"
     }
