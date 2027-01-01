@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-01T07:00:33-05:00",
+  "fetched_at": "2027-01-01T07:05:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Nan's Ghost",
-    "original_title": "Nan's Ghost",
+    "title": "Shooting in Rome",
+    "original_title": "Shooting in Rome",
     "season": 12,
-    "episode": 7,
-    "time": "6:10 AM",
-    "start_at": "2027-01-01T06:10:00-05:00",
-    "end_at": "2027-01-01T07:01:00-05:00",
-    "start_ms": 1798801800000,
-    "end_ms": 1798804860000,
-    "remaining": "1 min left",
+    "episode": 8,
+    "time": "7:01 AM",
+    "start_at": "2027-01-01T07:01:00-05:00",
+    "end_at": "2027-01-01T07:54:00-05:00",
+    "start_ms": 1798804860000,
+    "end_ms": 1798808040000,
+    "remaining": "49 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Shooting in Rome",
-      "original_title": "Shooting in Rome",
-      "season": 12,
-      "episode": 8,
-      "time": "7:01 AM",
-      "start_at": "2027-01-01T07:01:00-05:00",
-      "end_at": "2027-01-01T07:54:00-05:00",
-      "start_ms": 1798804860000,
-      "end_ms": 1798808040000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Deadly Bidding",
       "original_title": "Deadly Bidding",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T13:56:00-05:00",
       "start_ms": 1798826580000,
       "end_ms": 1798829760000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder Among Friends",
+      "original_title": "Murder Among Friends",
+      "season": 12,
+      "episode": 16,
+      "time": "1:56 PM",
+      "start_at": "2027-01-01T13:56:00-05:00",
+      "end_at": "2027-01-01T14:48:00-05:00",
+      "start_ms": 1798829760000,
+      "end_ms": 1798832880000,
       "remaining": null,
       "status": "upcoming"
     }
