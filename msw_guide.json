@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-31T19:35:34-05:00",
+  "fetched_at": "2026-12-31T19:40:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Twice Dead",
-    "original_title": "Twice Dead",
+    "title": "Film Flam",
+    "original_title": "Film Flam",
     "season": 11,
-    "episode": 15,
-    "time": "6:45 PM",
-    "start_at": "2026-12-31T18:45:00-05:00",
-    "end_at": "2026-12-31T19:37:00-05:00",
-    "start_ms": 1798760700000,
-    "end_ms": 1798763820000,
-    "remaining": "2 min left",
+    "episode": 16,
+    "time": "7:37 PM",
+    "start_at": "2026-12-31T19:37:00-05:00",
+    "end_at": "2026-12-31T20:31:00-05:00",
+    "start_ms": 1798763820000,
+    "end_ms": 1798767060000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Film Flam",
-      "original_title": "Film Flam",
-      "season": 11,
-      "episode": 16,
-      "time": "7:37 PM",
-      "start_at": "2026-12-31T19:37:00-05:00",
-      "end_at": "2026-12-31T20:31:00-05:00",
-      "start_ms": 1798763820000,
-      "end_ms": 1798767060000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Murder a la Mode",
       "original_title": "Murder a la Mode",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T02:37:00-05:00",
       "start_ms": 1798785840000,
       "end_ms": 1798789020000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Nailed",
+      "original_title": "Nailed",
+      "season": 12,
+      "episode": 1,
+      "time": "2:37 AM",
+      "start_at": "2027-01-01T02:37:00-05:00",
+      "end_at": "2027-01-01T03:30:00-05:00",
+      "start_ms": 1798789020000,
+      "end_ms": 1798792200000,
       "remaining": null,
       "status": "upcoming"
     }
