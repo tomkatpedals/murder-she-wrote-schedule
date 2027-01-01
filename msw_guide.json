@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-01T07:50:33-05:00",
+  "fetched_at": "2027-01-01T07:55:34-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Shooting in Rome",
-    "original_title": "Shooting in Rome",
+    "title": "Deadly Bidding",
+    "original_title": "Deadly Bidding",
     "season": 12,
-    "episode": 8,
-    "time": "7:01 AM",
-    "start_at": "2027-01-01T07:01:00-05:00",
-    "end_at": "2027-01-01T07:54:00-05:00",
-    "start_ms": 1798804860000,
-    "end_ms": 1798808040000,
-    "remaining": "4 min left",
+    "episode": 9,
+    "time": "7:54 AM",
+    "start_at": "2027-01-01T07:54:00-05:00",
+    "end_at": "2027-01-01T08:46:00-05:00",
+    "start_ms": 1798808040000,
+    "end_ms": 1798811160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Deadly Bidding",
-      "original_title": "Deadly Bidding",
-      "season": 12,
-      "episode": 9,
-      "time": "7:54 AM",
-      "start_at": "2027-01-01T07:54:00-05:00",
-      "end_at": "2027-01-01T08:46:00-05:00",
-      "start_ms": 1798808040000,
-      "end_ms": 1798811160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Frozen Stiff",
       "original_title": "Frozen Stiff",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-01T14:48:00-05:00",
       "start_ms": 1798829760000,
       "end_ms": 1798832880000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Something Foul in Flappieville",
+      "original_title": "Something Foul in Flappieville",
+      "season": 12,
+      "episode": 17,
+      "time": "2:48 PM",
+      "start_at": "2027-01-01T14:48:00-05:00",
+      "end_at": "2027-01-01T15:40:00-05:00",
+      "start_ms": 1798832880000,
+      "end_ms": 1798836000000,
       "remaining": null,
       "status": "upcoming"
     }
