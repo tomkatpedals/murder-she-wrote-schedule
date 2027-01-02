@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T07:35:35-05:00",
+  "fetched_at": "2027-01-02T07:40:36-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death Casts a Spell",
-    "original_title": "Death Casts a Spell",
+    "title": "Capitol Offense",
+    "original_title": "Capitol Offense",
     "season": 1,
-    "episode": 11,
-    "time": "6:43 AM",
-    "start_at": "2027-01-02T06:43:00-05:00",
-    "end_at": "2027-01-02T07:38:00-05:00",
-    "start_ms": 1798890180000,
-    "end_ms": 1798893480000,
-    "remaining": "3 min left",
+    "episode": 12,
+    "time": "7:38 AM",
+    "start_at": "2027-01-02T07:38:00-05:00",
+    "end_at": "2027-01-02T08:32:00-05:00",
+    "start_ms": 1798893480000,
+    "end_ms": 1798896720000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Capitol Offense",
-      "original_title": "Capitol Offense",
-      "season": 1,
-      "episode": 12,
-      "time": "7:38 AM",
-      "start_at": "2027-01-02T07:38:00-05:00",
-      "end_at": "2027-01-02T08:32:00-05:00",
-      "start_ms": 1798893480000,
-      "end_ms": 1798896720000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Broadway Malady",
       "original_title": "Broadway Malady",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T14:52:00-05:00",
       "start_ms": 1798916220000,
       "end_ms": 1798919520000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder Takes the Bus",
+      "original_title": "Murder Takes the Bus",
+      "season": 1,
+      "episode": 20,
+      "time": "2:52 PM",
+      "start_at": "2027-01-02T14:52:00-05:00",
+      "end_at": "2027-01-02T15:47:00-05:00",
+      "start_ms": 1798919520000,
+      "end_ms": 1798922820000,
       "remaining": null,
       "status": "upcoming"
     }
