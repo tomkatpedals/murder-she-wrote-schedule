@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T02:10:35-05:00",
+  "fetched_at": "2027-01-02T02:15:36-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Hooray for Homicide",
-    "original_title": "Hooray for Homicide",
+    "title": "It's a Dog's Life",
+    "original_title": "It's a Dog's Life",
     "season": 1,
-    "episode": 5,
-    "time": "1:18 AM",
-    "start_at": "2027-01-02T01:18:00-05:00",
-    "end_at": "2027-01-02T02:12:00-05:00",
-    "start_ms": 1798870680000,
-    "end_ms": 1798873920000,
-    "remaining": "2 min left",
+    "episode": 6,
+    "time": "2:12 AM",
+    "start_at": "2027-01-02T02:12:00-05:00",
+    "end_at": "2027-01-02T03:06:00-05:00",
+    "start_ms": 1798873920000,
+    "end_ms": 1798877160000,
+    "remaining": "51 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "It's a Dog's Life",
-      "original_title": "It's a Dog's Life",
-      "season": 1,
-      "episode": 6,
-      "time": "2:12 AM",
-      "start_at": "2027-01-02T02:12:00-05:00",
-      "end_at": "2027-01-02T03:06:00-05:00",
-      "start_ms": 1798873920000,
-      "end_ms": 1798877160000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Lovers and Other Killers",
       "original_title": "Lovers and Other Killers",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T09:26:00-05:00",
       "start_ms": 1798896720000,
       "end_ms": 1798899960000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder to a Jazz Beat",
+      "original_title": "Murder to a Jazz Beat",
+      "season": 1,
+      "episode": 14,
+      "time": "9:26 AM",
+      "start_at": "2027-01-02T09:26:00-05:00",
+      "end_at": "2027-01-02T10:20:00-05:00",
+      "start_ms": 1798899960000,
+      "end_ms": 1798903200000,
       "remaining": null,
       "status": "upcoming"
     }
