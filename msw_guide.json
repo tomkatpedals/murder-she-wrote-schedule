@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T06:40:36-05:00",
+  "fetched_at": "2027-01-02T06:45:35-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Death Takes a Curtain Call",
-    "original_title": "Death Takes a Curtain Call",
+    "title": "Death Casts a Spell",
+    "original_title": "Death Casts a Spell",
     "season": 1,
-    "episode": 10,
-    "time": "5:49 AM",
-    "start_at": "2027-01-02T05:49:00-05:00",
-    "end_at": "2027-01-02T06:43:00-05:00",
-    "start_ms": 1798886940000,
-    "end_ms": 1798890180000,
-    "remaining": "3 min left",
+    "episode": 11,
+    "time": "6:43 AM",
+    "start_at": "2027-01-02T06:43:00-05:00",
+    "end_at": "2027-01-02T07:38:00-05:00",
+    "start_ms": 1798890180000,
+    "end_ms": 1798893480000,
+    "remaining": "53 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Death Casts a Spell",
-      "original_title": "Death Casts a Spell",
-      "season": 1,
-      "episode": 11,
-      "time": "6:43 AM",
-      "start_at": "2027-01-02T06:43:00-05:00",
-      "end_at": "2027-01-02T07:38:00-05:00",
-      "start_ms": 1798890180000,
-      "end_ms": 1798893480000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Capitol Offense",
       "original_title": "Capitol Offense",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T13:57:00-05:00",
       "start_ms": 1798912980000,
       "end_ms": 1798916220000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Footnote to Murder",
+      "original_title": "Footnote to Murder",
+      "season": 1,
+      "episode": 19,
+      "time": "1:57 PM",
+      "start_at": "2027-01-02T13:57:00-05:00",
+      "end_at": "2027-01-02T14:52:00-05:00",
+      "start_ms": 1798916220000,
+      "end_ms": 1798919520000,
       "remaining": null,
       "status": "upcoming"
     }
