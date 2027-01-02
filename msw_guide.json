@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T13:00:37-05:00",
+  "fetched_at": "2027-01-02T13:05:37-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Tough Guys Don't Die",
-    "original_title": "Tough Guys Don't Die",
+    "title": "Sudden Death",
+    "original_title": "Sudden Death",
     "season": 1,
-    "episode": 17,
-    "time": "12:09 PM",
-    "start_at": "2027-01-02T12:09:00-05:00",
-    "end_at": "2027-01-02T13:03:00-05:00",
-    "start_ms": 1798909740000,
-    "end_ms": 1798912980000,
-    "remaining": "3 min left",
+    "episode": 18,
+    "time": "1:03 PM",
+    "start_at": "2027-01-02T13:03:00-05:00",
+    "end_at": "2027-01-02T13:57:00-05:00",
+    "start_ms": 1798912980000,
+    "end_ms": 1798916220000,
+    "remaining": "52 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Sudden Death",
-      "original_title": "Sudden Death",
-      "season": 1,
-      "episode": 18,
-      "time": "1:03 PM",
-      "start_at": "2027-01-02T13:03:00-05:00",
-      "end_at": "2027-01-02T13:57:00-05:00",
-      "start_ms": 1798912980000,
-      "end_ms": 1798916220000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Footnote to Murder",
       "original_title": "Footnote to Murder",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T20:24:00-05:00",
       "start_ms": 1798936140000,
       "end_ms": 1798939440000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Joshua Peabody Died Here ... Possibly",
+      "original_title": "Joshua Peabody Died Here ... Possibly",
+      "season": 2,
+      "episode": 2,
+      "time": "8:24 PM",
+      "start_at": "2027-01-02T20:24:00-05:00",
+      "end_at": "2027-01-02T21:18:00-05:00",
+      "start_ms": 1798939440000,
+      "end_ms": 1798942680000,
       "remaining": null,
       "status": "upcoming"
     }
