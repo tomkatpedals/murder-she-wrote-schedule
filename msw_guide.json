@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T09:25:35-05:00",
+  "fetched_at": "2027-01-02T09:30:35-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Broadway Malady",
-    "original_title": "Broadway Malady",
+    "title": "Murder to a Jazz Beat",
+    "original_title": "Murder to a Jazz Beat",
     "season": 1,
-    "episode": 13,
-    "time": "8:32 AM",
-    "start_at": "2027-01-02T08:32:00-05:00",
-    "end_at": "2027-01-02T09:26:00-05:00",
-    "start_ms": 1798896720000,
-    "end_ms": 1798899960000,
-    "remaining": "1 min left",
+    "episode": 14,
+    "time": "9:26 AM",
+    "start_at": "2027-01-02T09:26:00-05:00",
+    "end_at": "2027-01-02T10:20:00-05:00",
+    "start_ms": 1798899960000,
+    "end_ms": 1798903200000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Murder to a Jazz Beat",
-      "original_title": "Murder to a Jazz Beat",
-      "season": 1,
-      "episode": 14,
-      "time": "9:26 AM",
-      "start_at": "2027-01-02T09:26:00-05:00",
-      "end_at": "2027-01-02T10:20:00-05:00",
-      "start_ms": 1798899960000,
-      "end_ms": 1798903200000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "My Johnny Lies Over the Ocean",
       "original_title": "My Johnny Lies Over the Ocean",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T16:41:00-05:00",
       "start_ms": 1798922820000,
       "end_ms": 1798926060000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Murder at the Oasis",
+      "original_title": "Murder at the Oasis",
+      "season": 1,
+      "episode": 22,
+      "time": "4:41 PM",
+      "start_at": "2027-01-02T16:41:00-05:00",
+      "end_at": "2027-01-02T17:35:00-05:00",
+      "start_ms": 1798926060000,
+      "end_ms": 1798929300000,
       "remaining": null,
       "status": "upcoming"
     }
