@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-02T03:05:35-05:00",
+  "fetched_at": "2027-01-02T03:10:36-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "It's a Dog's Life",
-    "original_title": "It's a Dog's Life",
+    "title": "Lovers and Other Killers",
+    "original_title": "Lovers and Other Killers",
     "season": 1,
-    "episode": 6,
-    "time": "2:12 AM",
-    "start_at": "2027-01-02T02:12:00-05:00",
-    "end_at": "2027-01-02T03:06:00-05:00",
-    "start_ms": 1798873920000,
-    "end_ms": 1798877160000,
-    "remaining": "1 min left",
+    "episode": 7,
+    "time": "3:06 AM",
+    "start_at": "2027-01-02T03:06:00-05:00",
+    "end_at": "2027-01-02T04:00:00-05:00",
+    "start_ms": 1798877160000,
+    "end_ms": 1798880400000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "Lovers and Other Killers",
-      "original_title": "Lovers and Other Killers",
-      "season": 1,
-      "episode": 7,
-      "time": "3:06 AM",
-      "start_at": "2027-01-02T03:06:00-05:00",
-      "end_at": "2027-01-02T04:00:00-05:00",
-      "start_ms": 1798877160000,
-      "end_ms": 1798880400000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Hit, Run and Homicide",
       "original_title": "Hit, Run and Homicide",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T10:20:00-05:00",
       "start_ms": 1798899960000,
       "end_ms": 1798903200000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "My Johnny Lies Over the Ocean",
+      "original_title": "My Johnny Lies Over the Ocean",
+      "season": 1,
+      "episode": 15,
+      "time": "10:20 AM",
+      "start_at": "2027-01-02T10:20:00-05:00",
+      "end_at": "2027-01-02T11:15:00-05:00",
+      "start_ms": 1798903200000,
+      "end_ms": 1798906500000,
       "remaining": null,
       "status": "upcoming"
     }
