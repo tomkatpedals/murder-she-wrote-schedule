@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2027-01-01T19:05:36-05:00",
+  "fetched_at": "2027-01-01T19:10:35-05:00",
   "source": "https://www.primevideo.com/livetv",
   "parser": "structured_schedule",
   "timezone": "America/New_York",
   "now": {
-    "title": "Race to Death",
-    "original_title": "Race to Death",
+    "title": "What You Don't Know Can Kill You",
+    "original_title": "What You Don't Know Can Kill You",
     "season": 12,
-    "episode": 21,
-    "time": "6:16 PM",
-    "start_at": "2027-01-01T18:16:00-05:00",
-    "end_at": "2027-01-01T19:08:00-05:00",
-    "start_ms": 1798845360000,
-    "end_ms": 1798848480000,
-    "remaining": "3 min left",
+    "episode": 22,
+    "time": "7:08 PM",
+    "start_at": "2027-01-01T19:08:00-05:00",
+    "end_at": "2027-01-01T20:00:00-05:00",
+    "start_ms": 1798848480000,
+    "end_ms": 1798851600000,
+    "remaining": "50 min left",
     "status": "now"
   },
   "upcoming": [
-    {
-      "title": "What You Don't Know Can Kill You",
-      "original_title": "What You Don't Know Can Kill You",
-      "season": 12,
-      "episode": 22,
-      "time": "7:08 PM",
-      "start_at": "2027-01-01T19:08:00-05:00",
-      "end_at": "2027-01-01T20:00:00-05:00",
-      "start_ms": 1798848480000,
-      "end_ms": 1798851600000,
-      "remaining": null,
-      "status": "upcoming"
-    },
     {
       "title": "Mrs. Parker's Revenge",
       "original_title": "Mrs. Parker's Revenge",
@@ -118,6 +105,19 @@
       "end_at": "2027-01-02T02:12:00-05:00",
       "start_ms": 1798870680000,
       "end_ms": 1798873920000,
+      "remaining": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "It's a Dog's Life",
+      "original_title": "It's a Dog's Life",
+      "season": 1,
+      "episode": 6,
+      "time": "2:12 AM",
+      "start_at": "2027-01-02T02:12:00-05:00",
+      "end_at": "2027-01-02T03:06:00-05:00",
+      "start_ms": 1798873920000,
+      "end_ms": 1798877160000,
       "remaining": null,
       "status": "upcoming"
     }
